@@ -29,16 +29,18 @@ div.logo-cinepop > img {
 }
 
 div.button-nav {
-  display: flex;
-  flex-direction: column;
+  position: absolute;
+  right: 8%;
+  top: 22px;
 }
 
 div.button-nav > button {
-  position: absolute;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
   width: 131px;
   height: 30px;
-  right: 8%;
-  top: 18px;
   border: 1px solid #DCD7C929;
   border-radius: 99px;
   background-color: #DCD7C914;
@@ -46,7 +48,6 @@ div.button-nav > button {
 }
 
 div.button-nav > button > img {
-  margin-top: 6px;
   margin-right: 6px;
 }
 
