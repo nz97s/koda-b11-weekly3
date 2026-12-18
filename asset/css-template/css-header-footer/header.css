@@ -1,0 +1,45 @@
+header {
+  position: relative;
+  height: 72px;
+  border-bottom: 1px solid #DCD7C929;
+  color: #e4e4e4;
+}
+
+div.logo-cinepop {
+  display: flex;
+  flex-direction: row;
+  gap: 15px;
+  margin-left: 35px;
+}
+
+div.logo-cinepop > h1 {
+  font-size: 35px;
+  margin-top: 10px;
+}
+
+div.logo-cinepop > img {
+  margin-top: -10px;
+}
+
+div.button-nav {
+  position: absolute;
+  right: 8%;
+  top: 22px;
+}
+
+div.button-nav > button {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 131px;
+  height: 30px;
+  border: 1px solid #DCD7C929;
+  border-radius: 99px;
+  background-color: #DCD7C914;
+  color: #e4e4e4;
+}
+
+div.button-nav > button > img {
+  margin-right: 6px;
+}

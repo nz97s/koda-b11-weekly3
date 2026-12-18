@@ -34,7 +34,7 @@ div.button-nav {
   top: 22px;
 }
 
-div.button-nav > button {
+div.button-nav > a >  button {
   position: relative;
   display: flex;
   align-items: center;
@@ -47,9 +47,14 @@ div.button-nav > button {
   color: #e4e4e4;
 }
 
-div.button-nav > button > img {
+div.button-nav > a > button > img {
   margin-right: 6px;
 }
+
+div.button-nav > a > button > img > a {
+  text-decoration: none;
+}
+
 
 div.main {
   display: flex;

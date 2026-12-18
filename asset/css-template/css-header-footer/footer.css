@@ -1,0 +1,88 @@
+footer {
+  display: flex;
+  flex-direction: row;
+  position: relative;
+  height: 283.77px;
+  background-color: #20282A;
+  justify-content: space-around;
+  margin-top: 72px;
+}
+
+div.footer {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  width: 1180px;
+  height: 177.44px;
+  border-bottom: 1px solid #DCD7C929;
+}
+
+div.content {
+  display: flex;
+  flex-direction: column;
+}
+
+div.content > div.logo-cinepop > img {
+  position: absolute;
+  width: 38px;
+  height: 38px;
+  top: 10%;
+}
+
+div.content > div.logo-cinepop > h1 {
+  font-size: 21.6px;
+  color: #DCD7C9;
+  margin-left: 50px;
+  margin-top: 25px;
+}
+div.content > div.logo-cinepop > h1 > span {
+  font-size: 21.6px;
+  color: #D9C8B5;
+}
+
+div.content > p {
+  font-size: 14.1px;
+  color: #C1C4BC;
+  margin-left: 30px;
+}
+
+nav.menu-1 {
+  display: flex;
+  flex-direction: column;
+  width: 262.27px;
+  height: 148.44px;
+}
+
+nav.menu-1 > a {
+  font-family: 'Space Grotesk',bold;
+  font-size: 11.5px;
+  letter-spacing: 1.38px;
+  margin: 10px 0px;
+  text-decoration: none;
+  color: #C1C4BC;
+}
+
+nav.menu-2 {
+  display: flex;
+  flex-direction: column;
+  width: 262.27px;
+  height: 148.44px;
+  
+}
+
+nav.menu-2 > a {
+  font-family: 'Space Grotesk',bold;
+  font-size: 11.5px;
+  letter-spacing: 1.38px;
+  margin: 10px 0px;
+  text-decoration: none;
+  color: #C1C4BC;
+}
+
+footer > p {
+  position: absolute;
+  top: 60%;
+  left: 10%;
+  color: #9DA5A0;
+}
+
