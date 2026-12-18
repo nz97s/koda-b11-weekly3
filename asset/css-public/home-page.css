@@ -134,6 +134,7 @@ div.stat {
   display: grid;
   grid-template-columns: 158.78px 146.84px 104.7px;
   gap: 12px;
+  margin-top: 39px;
 }
 
 div.stat > div.marque,div.stat > div.ready, div.stat > div.upcoming {
@@ -144,14 +145,21 @@ div.stat > div.marque,div.stat > div.ready, div.stat > div.upcoming {
   border: 1px solid #DCD7C929;
   border-radius: 14px;
   color: #D9C8B5;
+  justify-content: center;
+  justify-items: center;
 }
 
 div.stat > div.marque > h3,div.stat > div.ready > h3,div.stat > div.upcoming > h3 {
   font-family: 'Baloo 2',bold;
   font-size: 24px;
+  margin: 0 0 0 16px;
+  padding-top: 11px;
+  line-height: 1.2;
 }
 
 div.stat > div.marque > p,div.stat > div.ready > p,div.stat > div.upcoming > p {
   font-family: 'Space Grotesk',bold;
   font-size: 11.8px;
+  margin-left: 16px;
+  line-height: 1.2;
 }
