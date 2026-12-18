@@ -1,12 +1,11 @@
 header {
+  display: flex;
   height: 72px;
+  background-color: #2C3639F7;
+  align-items: center;
+  justify-content: space-between;
 }
 
-nav.header {
-  display: flex;
-  flex-direction: row;
-  background-color: #2C3639F7;
-}
 
 .logo-cinepop {
   display: flex;
@@ -21,4 +20,10 @@ nav.header {
 .logo-cinepop > img {
   width: 40px;
   height: 40px;
+}
+
+nav.header {
+  display: flex;
+  flex-direction: row;
+  background-color: #2C3639F7;
 }

@@ -1,4 +1,4 @@
-/* * {
+* {
   font-family: 'Baloo 2',bold;
 }
 
@@ -8,36 +8,150 @@ body {
   background-color: #2C3639F7;
 }
 
+/* CSS Header */
+
 nav.header {
   justify-content: end;
 }
 
-nav > a {
+nav.header > a {
   text-decoration: none;
-  margin-top: 18px;
-  margin-right: 10px;
 }
 
-nav > a > button {
+nav.header > a > button {
   width: 141.17px;
   height: 40.31px;
   background: none;
   border: none;
   color: #C1C4BC;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
 }
 
-nav > a > button > img {
-  margin-right: 8px;
-}
-
-button.now-showing {
+nav.header > a > button.now-showing {
   background-color: #A27B5C42;
   border: 0px solid #D9C8B5;
   border-radius: 33px;
 }
 
-button.sign-up {
+nav.header > a > button.sign-up {
   background-color: #A27B5C;
   border-radius: 33px;
   color: #20282A;
-} */
+}
+
+/* END OF CSS HEADER */
+
+/* CSS main content */
+
+div.main-content {
+  height: 576.02px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  margin-top: 64px;
+  margin-left: 42.5px;
+}
+
+dic.text-content {
+  display: flex;
+  flex-direction: column;
+}
+
+div.text-content > button {
+  width: 212.13px;
+  height: 28.21px;
+  display: flex;
+  font-family: 'Space Grotesk',bold;
+  font-size: 11.8px;
+  letter-spacing: 1.18px;
+  border: 1px solid #A27B5C29;
+  border-radius: 99px;
+  background-color: #A27B5C29;
+  color: #D9C8B5;
+  gap: 8px;
+  justify-content: center;
+  align-items: center;
+}
+
+div.text-content > button > img {
+  width: 13.02px;
+  height: 13.02px;
+}
+
+div.text-content > h1 {
+  font-size: 69,6px;
+  font-family: 'Baloo 2',bold;
+  color: #DCD7C9;
+}
+
+.big {
+  color: #D9C8B5;
+}
+
+.pop {
+  color: #A27B5C;
+}
+
+div.text-content > p {
+  width: 490.63px;
+  height: 78.05px ;
+  font-family: 'Space Grotesk';
+  font-size: 17.6px;
+  color: #C1C4BC;
+}
+
+div.two-button {
+  display: flex;
+  flex-direction: row;
+  gap: 12px;
+}
+
+div.two-button > button {
+  display: flex;
+  width: 193.63px;
+  height: 50.44px;
+  color: #2C3639;
+  font-size: 16.3px;
+  font-family: 'Space Grotesk',bold ;
+  border: none;
+  border-radius: 99px;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+}
+
+div.two-button > button.browse {
+  background-color: #A27B5C;
+}
+
+div.two-button > button.how {
+  background-color: #C9C2B3;
+}
+
+div.stat {
+  display: grid;
+  grid-template-columns: 158.78px 146.84px 104.7px;
+  gap: 12px;
+}
+
+div.stat > div.marque,div.stat > div.ready, div.stat > div.upcoming {
+  display: flex;
+  height: 67.55px;
+  flex-direction: column;
+  background-color: #DCD7C90F;
+  border: 1px solid #DCD7C929;
+  border-radius: 14px;
+  color: #D9C8B5;
+}
+
+div.stat > div.marque > h3,div.stat > div.ready > h3,div.stat > div.upcoming > h3 {
+  font-family: 'Baloo 2',bold;
+  font-size: 24px;
+}
+
+div.stat > div.marque > p,div.stat > div.ready > p,div.stat > div.upcoming > p {
+  font-family: 'Space Grotesk',bold;
+  font-size: 11.8px;
+}
