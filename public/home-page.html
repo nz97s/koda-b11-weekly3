@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link rel="stylesheet" href="../asset/css-template/css-header-footer/header.css">
   <link rel="stylesheet" href="../asset/css-template/css-header-footer/footer.css">
+  <link rel="stylesheet" href="../asset/css-public/home-page.css">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet">
@@ -15,18 +16,24 @@
 </head>
 <body>
   <header>
-    <nav>
+    <nav class="header">
       <div class="logo-cinepop">
         <img src="../asset/icons/logo-header.svg" alt="cinepop-logo">
         <h1>CinePop</h1>
       </div>
-      <div class="button-nav"><button><img src="../asset/icons/icon-arrow-left-sm.svg" alt="">Back to home</button></div>
+      <a href=""><button class="now-showing"><img src="../asset/icons/icon-now-showing.svg" alt="now-showing-icon">Now Showing</button></a>
+      <a href=""><button><img src="../asset/icons/icon-search-real.svg" alt="search-icon">Search movies</button></a>
+      <a href="../auth-page/auth-login.html"><button><img src="../asset/icons/icon-login.svg" alt="">Log in</button></a>
+      <a href="../auth-page/auth-register.html"><button class="sign-up"><img src="../asset/icons/icon-search.svg" alt="">Sign up</button></a>
     </nav>
   </header>
+  <div class="main">
+
+  </div>
   <footer>
     <div class="footer">
-      <div class="content">
-        <div class="logo-cinepop">
+      <div class="content-footer">
+        <div class="logo-cinepop-footer">
             <img src="../asset/icons/logo-header.svg" alt="cinepop-logo">
             <h1>Cine<span>Pop</span></h1>
           </div>
@@ -45,7 +52,7 @@
           <a href="">Schedules</a>
         </nav>
     </div>
-      <p>© 2026 CinePop.</p>
+      <p class="copyright">© 2026 CinePop.</p>
   </footer>
 </body>
 </html>
