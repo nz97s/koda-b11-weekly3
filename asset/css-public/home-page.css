@@ -1,6 +1,13 @@
 * {
   font-family: 'Baloo 2',bold;
 }
+button.rating {
+  color: #2C3639;
+  background-color: #DCD7C9;
+  border-radius: 99px;
+  position: absolute;
+  border: none;
+}
 
 body {
   margin: 0;
@@ -47,7 +54,6 @@ nav.header > a > button.sign-up {
 /* CSS main content */
 
 div.main-content {
-  height: 576.02px;
   display: grid;
   grid-template-columns: 1fr 1fr;
   margin-top: 64px;
@@ -162,4 +168,330 @@ div.stat > div.marque > p,div.stat > div.ready > p,div.stat > div.upcoming > p {
   font-size: 11.8px;
   margin-left: 16px;
   line-height: 1.2;
+}
+
+div.poster {
+position: relative;
+}
+
+div.poster > img.top{
+  position: absolute;
+  top: -40px;
+  left: 40px;
+  z-index: 1;
+}
+
+div.poster > img.bottom {
+  position: absolute;
+  bottom: 20px;
+  right: 22%;
+  z-index: 1;
+}
+
+.dooms {
+  left: 6%;
+  position: absolute;
+  width: 228.01px;
+  display: flex;
+  flex-direction: column;
+  background-color: #3F4E4F;
+  align-items: start;
+  border-radius: 18px;
+  transform: rotate(-6deg);
+}
+.dune {
+  top: 25px;
+  left: 25%;
+  position: absolute;
+  width: 228.01px;
+  display: flex;
+  flex-direction: column;
+  background-color: #3F4E4F;
+  align-items: start;
+  border-radius: 18px;    
+  z-index: 1;
+}
+.project {
+  right: 25%;
+  position: absolute;
+  width: 228.01px;
+  display: flex;
+  flex-direction: column;
+  background-color: #3F4E4F;
+  align-items: start;
+  border-radius: 18px;
+  transform: rotate(6deg);
+}
+
+.dooms > img, .dune > img, .project > img {
+  border-top-left-radius: 18px;
+  border-top-right-radius: 18px;
+  width: 228.01px;
+  height: 342px;
+}
+
+.dooms > button.rating, .dune > button.rating, .project > button.rating {
+  top: 12px;
+  left: 12px;
+}
+
+.dooms > h1, .dune > h1, .project > h1 {
+  font-size: 15.7px;
+  font-family: 'Baloo 2',bold;
+  color: #DCD7C9;
+  margin: 5px 0 0 13.1px;
+}
+
+.dooms > button.hours, .dune > button.hours, .project > button.hours {
+  gap: 0.42px;
+  color: #C1C4BC;
+  margin: 0 0 0 5px;
+}
+
+/* END MAIN HEADER CONTENT */
+/* HOW TO CONTENT */
+
+div.flow {
+  display: flex;
+  flex-direction: column;
+  height: 303.43px;
+  margin-left: 42.5px;
+  margin-top: 18px;
+}
+
+div.flow > h1 {
+  font-size: 37.6px;
+  font-family: 'Baloo 2',bold;
+  color: #DCD7C9;
+  margin: 0;
+}
+
+div.flow > p {
+  font-size: 15.2px;
+  font-family: 'Space Grotesk';
+  color: #C1C4BC;
+  margin: 5.74px 0   0  ;
+}
+
+div.step {
+  display: grid;
+  grid-template-columns: repeat(3,381.34px);
+  justify-content: space-evenly;
+  margin-top: 22px;
+}
+
+div.step > div.one,div.step > div.two,div.step > div.three {
+  display: flex;
+  height: 208.63px;
+  flex-direction: column;
+  background-color: #DCD7C9;
+  border-radius: 20px;
+  border: none;
+}
+
+div.one > img,div.two > img,div.three > img {
+  width: 42px;
+  height: 42px;
+  margin-left: 22px;
+  margin-top: 22px;
+}
+
+div.one > h2,div.two > h2,div.three > h2 {
+  color: #2C3639;
+  font-size: 18.7px;
+  font-family: 'Baloo 2',bold;
+  margin: 10px 0 0 22px;
+}
+
+div.one > p, div.two > p ,div.three > p {
+  font-size: 16px;
+  font-family: 'Space Grotesk';
+  margin-left: 22px;
+}
+
+div.now-showing {
+  display: flex;
+  flex-direction: column;
+  margin-top: 80px;
+  margin-left: 42.5px;
+  margin-bottom: 62px;
+}
+
+div.now-showing  > h1 {
+  font-family: 'Baloo 2',bold;
+  font-size: 37.6px;
+  color: #DCD7C9;;
+}
+
+div.small-text {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between ;
+}
+
+div.small-text > p {
+  font-size: 15.2px;
+  font-family: 'Space Grotesk';
+  color: #C1C4BC;
+}
+
+div.small-text > button {
+  width: 145.34px;
+  gap: 8px;
+  justify-content: center;
+  align-items: center;
+  height: 30.42px;
+  display: flex;
+  font-size: 13.1px;
+  font-family: 'Space Grotesk',bold;
+  color: #DCD7C9;
+  background-color: #DCD7C914;
+  border: 1px solid #DCD7C947;
+  border-radius: 99px;
+  margin-right: 25px;
+}
+
+div.small-text > button > img {
+  width: 13.77px;
+  height: 13.77px;
+}
+
+div.movie-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 275.5px) ;
+  justify-content: space-evenly;
+  gap: 26px;
+}
+
+div.movie-grid > div {
+  display: flex;
+  flex-direction: column;
+  height: 678.4px;
+  background-color: #DCD7C9;
+  border-radius: 20px;
+  border: none;
+}
+
+div.banner {
+  position: relative;
+}
+
+div.banner > img {
+  width: 275.5px;
+  height: 413.25px;
+  border-top-left-radius: 20px;
+  border-top-right-radius: 20px;
+  border: none;
+}
+
+div.banner > button.schedule {
+  position: absolute;
+  left: 12px;
+  bottom: 12px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #DCD7C9;
+  background-color: #20282AD1;
+  border: none;
+  border-radius: 99px
+}
+
+div.banner > button.rating {
+  top: 12px;
+  right: 12px;
+}
+
+div.genre {
+  display: flex;
+  flex-direction: row;
+  gap: 6px;
+  margin-left: 17px;
+  margin-top: 16px  ;
+}
+
+div.genre > button {
+  border: 1px solid transparent;
+  border-radius: 99px;
+  font-family: 'Space Grotesk',bold;
+  color: #2C3639;
+}
+
+button.sci-fi,button.adventure {
+  background-color: #D2DBD2;
+}
+
+button.action {
+  background-color: #D9C8B5;
+}
+
+button.plus {
+  background-color: #C9C2B3;
+}
+
+div.detail > h3 {
+  margin-top: 5px;
+  margin-left: 17px;
+  font-size: 19.5px;
+  font-family: 'Baloo 2',bold;
+}
+
+button.hours {
+  display: flex;
+  border: none;
+  background-color: transparent;
+  justify-content: center;
+  align-items: center;
+  margin-left: 17px;
+}
+
+div.detail > p {
+  font-size: 13.8px;
+  font-family: 'Space Grotesk',bold;
+  color: #4E5B5B;
+  margin-left: 17px;
+}
+
+div.order {
+  display: flex;
+  flex-direction: row;
+  border-top: 1px dashed #2C363929;
+  width: 241.5px;
+  margin-left: 17px;
+  gap: 45px;
+}
+
+div.price {
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+}
+
+div.price > h5 {
+  letter-spacing: 0.85px;
+  font-size: 10.6px;
+  font-family: 'Space Grotesk',bold;
+  color: #4E5B5B; 
+  margin: 13px 0 0 0;
+}
+
+div.price > h6 {
+  font-size: 17.3px;
+  font-family: 'Baloo 2',bold;
+  color: #2C3639;
+  margin: 0;
+}
+
+div.order > button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 112.56px;
+  height: 30.42px;
+  color: #20282A;
+  background-color: #A27B5C;
+  font-family: 'Space Grotesk',bold;
+  border: none;
+  border-radius: 99px;
+  margin-top: 13.8px;
 }
