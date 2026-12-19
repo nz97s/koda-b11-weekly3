@@ -4,6 +4,7 @@ header {
   background-color: #2C3639F7;
   align-items: center;
   justify-content: space-between;
+  border-bottom: 1px solid #DCD7C929;
 }
 
 
@@ -25,5 +26,4 @@ header {
 nav.header {
   display: flex;
   flex-direction: row;
-  background-color: #2C3639F7;
 }

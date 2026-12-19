@@ -1,0 +1,12 @@
+div.genre {
+  display: flex;
+  flex-direction: row;
+  gap: 6px;
+}
+
+div.genre > button {
+  border: 1px solid transparent;
+  border-radius: 99px;
+  font-family: 'Space Grotesk',bold;
+  color: #2C3639;
+}
