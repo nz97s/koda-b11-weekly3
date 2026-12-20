@@ -5,8 +5,27 @@ div.genre {
 }
 
 div.genre > button {
-  border: 1px solid transparent;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: 1px solid #2C363929;
   border-radius: 99px;
   font-family: 'Space Grotesk',bold;
   color: #2C3639;
+}
+
+button.sci-fi,button.adventure {
+  background-color: #D2DBD2;
+}
+
+button.action {
+  background-color: #D9C8B5;
+}
+
+button.plus {
+  background-color: #C9C2B3;
+}
+
+button.animation {
+  background-color: #E7D7CF;
 }

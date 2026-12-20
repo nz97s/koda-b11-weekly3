@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="../asset/css-template/css-header-footer/header.css">
+  <link rel="stylesheet" href="../asset/css-template/css-header-footer/footer.css">
+  <link rel="stylesheet" href="../asset/css-template/css-header-footer/genre.css">
+  <link rel="stylesheet" href="../asset/css-public/browse-movie.css">  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400..800&family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet">
+  <title>Detail Showtime</title>
+</head>
+<body>
+    <header>
+    <div class="logo-cinepop">
+      <img src="../asset/icons/logo-header.svg" alt="cinepop-logo">
+      <h1>CinePop</h1>
+    </div>
+    <nav class="header">
+      <a href="./home-page.html"><button class="now-showing"><img src="../asset/icons/icon-now-showing.svg" alt="now-showing-icon">Now Showing</button></a>
+      <a href=""><button class="search"><img src="../asset/icons/icon-search-real.svg" alt="search-icon">Search movies</button></a>
+      <a href="../auth-page/auth-login.html"><button><img src="../asset/icons/icon-login.svg" alt="">Log in</button></a>
+      <a href="../auth-page/auth-register.html"><button class="sign-up"><img src="../asset/icons/icon-search.svg" alt="">Sign up</button></a>
+    </nav>
+  </header>
+  <div class="main">
+    <div class="main-content">
+      <button class="finder"><img src="../asset/icons/icon-movie-finder.svg" alt="finder.icon">MOVIE FINDER</button>
+      <h1>Browse all movies</h1>
+      <p>Search every film in the catalog, combine filters, and sort the results. Pick a movie to see its showtimes.</p>
+      <button class="reset"><img src="../asset/icons/icon-clear.svg" alt="clear-icon">Clear filters</button>
+      <div class="search">
+        <div class="filter">
+          <div class="navi-filter">
+              <button class="filter-icon"><img src="../asset/icons/icon-filters.svg" alt="filter-icon">Filters</button>
+              <button class="collapse">Collapse <img src="../asset/icons/icon-navi-up.svg" alt="navi-up"></button>
+          </div>
+          <p>All active movies are included. Hidden movies never appear.</p>
+          <label for="title">Search movies</label>
+            <input type="text" name="title" id="title" placeholder="Title, genre, or rating">
+          <label for="age-rating">Age rating</label>
+          <select name="age-rating" id="age-rating">
+            <option value="all-raitng">All ratings</option>
+          </select>
+          <label for="age-runtime">Age runtime</label>
+          <select name="age-runtime" id="age-runtime">
+            <option value="all-runtime">All runtime</option>
+          </select>
+          <label for="price">Max price</label>
+          <select name="price" id="price">
+            <option value="price">Any price</option>
+          </select>
+        <label for="sort-by">Sort by</label>
+        <select name="sort-by" id="sort-by">
+          <option value="sort-by">Featured</option>
+        </select>
+        <div class="genre-filters">
+          <h4>Genres</h4>
+          <div class="list-genre">
+            <button><img src="../asset/icons/icon-admin-movies.svg" alt="movies-icon">All genres</button>
+            <button><img src="../asset/icons/icon-action-tag.svg" alt="action-icon">Action</button>
+            <button><img src="../asset/icons/icon-comedy.svg" alt="comedy-icon">Comedy</button>
+            <button><img src="../asset/icons/icon-scifi-tag.svg" alt="sci-fi-icon">Sci-Fi</button>
+            <button><img src="../asset/icons/icon-drama.svg" alt="drama-icon">Drama</button>
+            <button><img src="../asset/icons/icon-horror.svg" alt="horror-icon">Horror</button>
+            <button><img src="../asset/icons/icon-animation.svg" alt="animation-icon">Animation</button>
+            <button><img src="../asset/icons/icon-adventure.svg" alt="adventure-icon">Adventure</button>
+            <button><img src="../asset/icons/icon-romance.svg" alt="romance-icon">Romance</button>
+            <button><img src="../asset/icons/icon-thriller.svg" alt="thriller-icon">Thriller</button>
+            <button><img src="../asset/icons/icon-crime.svg" alt="crime-icon">Crime</button>
+          </div>
+          <p>Select one or more genres. Results include movies that match any selected genre.</p>
+        </div>
+        </div>
+        <div class="movie-grid">
+           <div> <!-- Dooms Day -->
+             <div class="banner">
+               <img src="../asset/images/avengers-doomsday.jpg" alt="doomsday-banner">
+               <button class="schedule"><img src="../asset/icons/icon-clock.svg" alt="clock-icon">Next: Tue, 22 Dec</button>
+               <button class="rating">PG-13</button>
+             </div>
+             <div class="detail">
+               <div class="genre">
+                 <button class="sci-fi"><img src="../asset/icons/icon-scifi-tag.svg" alt="scifi-icon">Sci-Fi</button>
+                 <button class="action"><img src="../asset/icons/icon-action-tag.svg" alt="action-icon">Action</button>
+                 <button class="plus"><img src="../asset/icons/icon-plus-one.svg" alt="plus-icon"></button>
+               </div>
+               <h3>Avengers: Doomsday</h3>
+               <button class="hours"><img src="../asset/icons/icon-clock-new.svg" alt="clock-icon">2h 32m</button>
+                 <p>
+                   Beloved heroes from three distinct
+                   universes are set on a deadly collision
+                   course and face an existential threat…
+                 </p>
+                 <div class="order">
+                   <div class="price">
+                     <h5>FROM</h5>
+                     <h6>Rp 40.000</h6>
+                   </div>
+                   <a href="../public/detail-showtime.html"><button><img src="../asset/icons/icon-arrow-r.svg" alt="arrow-icon">Get tickets</button></a>
+                 </div>
+               </div>
+           </div>
+           <div> <!-- Dune PT3-->
+             <div class="banner">
+               <img src="../asset/images/dune-part-three.jpg" alt="dune-pt3-banner">
+               <button class="schedule"><img src="../asset/icons/icon-clock.svg" alt="clock-icon">Next: Tue, 22 Dec</button>
+               <button class="rating">PG-13</button>
+             </div>
+             <div class="detail">
+               <div class="genre">
+                 <button class="sci-fi"><img src="../asset/icons/icon-scifi-tag.svg" alt="scifi-icon">Sci-Fi</button>
+                 <button class="adventure"><img src="../asset/icons/icon-adventure.svg" alt="action-icon">Adventure</button>
+               </div>
+               <h3>Dune: Part Three</h3>
+               <button class="hours"><img src="../asset/icons/icon-clock-new.svg" alt="clock-icon">2h 31m</button>
+                 <p>
+                   Nearly two decades after he seized
+                   control of the Imperium, Paul Atreides
+                   is now a ruthless Emperor, and must…
+                 </p>
+                 <div class="order">
+                   <div class="price">
+                     <h5>FROM</h5>
+                     <h6>Rp 40.000</h6>
+                   </div>
+                   <a href=""><button><img src="../asset/icons/icon-arrow-r.svg" alt="arrow-icon">Get tickets</button></a>
+                 </div>
+               </div>
+           </div>
+           <div> <!-- Spiderman-->
+             <div class="banner">
+               <img src="../asset/images/spider-man-brand-new-day.jpg" alt="spidy-banner">
+               <button class="schedule"><img src="../asset/icons/icon-clock.svg" alt="clock-icon">No showtimes yet</button>
+               <button class="rating">PG-13</button>
+             </div>
+             <div class="detail">
+               <div class="genre">
+                 <button class="sci-fi"><img src="../asset/icons/icon-scifi-tag.svg" alt="scifi-icon">Sci-Fi</button>
+                 <button class="action"><img src="../asset/icons/icon-action-tag.svg" alt="action-icon">Action</button>
+                 <button class="plus"><img src="../asset/icons/icon-plus-one.svg" alt="plus-icon"></button>
+               </div>
+               <h3>Spider-Man: Brand New Day</h3>
+               <button class="hours"><img src="../asset/icons/icon-clock-new.svg" alt="clock-icon">2h 25m</button>
+                 <p>
+                Fighting crime full-time as Spider-Man
+                in a world that doesn't remember
+                him-and the pressure of seeing his old
+                 </p>
+                 <div class="order">
+                   <div class="price">
+                     <h5>FROM</h5>
+                     <h6>-</h6>
+                   </div>
+                   <a href="./no-detail-showtime.html"><button><img src="../asset/icons/icon-arrow-r.svg" alt="arrow-icon">Get tickets</button></a>
+                 </div>
+               </div>
+           </div>
+           <div> <!-- Project Hail Mary-->
+             <div class="banner">
+               <img src="../asset/images/project-hail-mary.jpg" alt="doomsday-banner">
+               <button class="schedule"><img src="../asset/icons/icon-clock.svg" alt="clock-icon">Next: Tue, 22 Dec</button>
+               <button class="rating">PG-13</button>
+             </div>
+             <div class="detail">
+               <div class="genre">
+                 <button class="sci-fi"><img src="../asset/icons/icon-scifi-tag.svg" alt="scifi-icon">Sci-Fi</button>
+                 <button class="adventure"><img src="../asset/icons/icon-adventure.svg" alt="action-icon">Adventure</button>
+                 <button class="plus"><img src="../asset/icons/icon-plus-one.svg" alt="plus-icon"></button>
+               </div>
+               <h3>Project Hail Mary</h3>
+               <button class="hours"><img src="../asset/icons/icon-clock-new.svg" alt="clock-icon">2h 37m</button>
+                 <p>
+                  Science teacher Ryland Grace wakes
+                  up on a spaceship light years from
+                  home with no recollection of who he…
+                 </p>
+                 <div class="order">
+                   <div class="price">
+                     <h5>FROM</h5>
+                     <h6>Rp 50.000</h6>
+                   </div>
+                   <a href="#"><button><img src="../asset/icons/icon-arrow-r.svg" alt="arrow-icon">Get tickets</button></a>
+                 </div>
+               </div>
+           </div>
+           <div> <!-- The Odyssey-->
+             <div class="banner">
+               <img src="../asset/images/the-odyssey.jpg" alt="odyssey-banner">
+               <button class="schedule"><img src="../asset/icons/icon-clock.svg" alt="clock-icon">No showtimes yet</button>
+               <button class="rating">R</button>
+             </div>
+             <div class="detail">
+               <div class="genre">
+                 <button class="action"><img src="../asset/icons/icon-action-tag.svg" alt="action-icon">Action</button>
+                 <button class="adventure"><img src="../asset/icons/icon-adventure.svg" alt="adv-icon">Adventure</button>
+               </div>
+               <h3>Project Hail Mary</h3>
+               <button class="hours"><img src="../asset/icons/icon-clock-new.svg" alt="clock-icon">2h 37m</button>
+                 <p>
+                  Science teacher Ryland Grace wakes
+                  up on a spaceship light years from
+                  home with no recollection of who he…
+                 </p>
+                 <div class="order">
+                   <div class="price">
+                     <h5>FROM</h5>
+                     <h6>-</h6>
+                   </div>
+                   <a href="#"><button><img src="../asset/icons/icon-arrow-r.svg" alt="arrow-icon">Get tickets</button></a>
+                 </div>
+               </div>
+           </div>
+           <div> <!-- Wildwood-->
+             <div class="banner">
+               <img src="../asset/images/wildwood.jpg" alt="wildwood-banner">
+               <button class="schedule"><img src="../asset/icons/icon-clock.svg" alt="clock-icon">1 show today</button>
+               <button class="rating">PG-13</button>
+             </div>
+             <div class="detail">
+               <div class="genre">
+                 <button class="animation"><img src="../asset/icons/icon-animation.svg" alt="anim-icon">Animation</button>
+                 <button class="adventure"><img src="../asset/icons/icon-adventure.svg" alt="action-icon">Adventure</button>
+               </div>
+               <h3>Wildwood</h3>
+               <button class="hours"><img src="../asset/icons/icon-clock-new.svg" alt="clock-icon">2h 12m</button>
+                 <p>
+                  Prue and her classmate Curtis are 
+                  drawn into a magical forest filled with
+                  enchanted creatures, loyal allies, and
+                 </p>
+                 <div class="order">
+                   <div class="price">
+                     <h5>FROM</h5>
+                     <h6>Rp 55.000</h6>
+                   </div>
+                   <a href="#"><button><img src="../asset/icons/icon-arrow-r.svg" alt="arrow-icon">Get tickets</button></a>
+                 </div>
+               </div>
+           </div>
+         </div>
+      </div>
+    </div>
+    <div class="navi-page">
+      <button><img src="../asset/icons/icon-arrow-left.svg" alt="arrow-prev"></button>
+      <button>1</button>
+      <button>2</button>
+      <button>9</button>
+      <p>...</p>
+      <button><img src="../asset/icons/icon-arrow-right.svg" alt="arrow-next"></button>
+    </div>
+  </div>
+  <footer>
+    <div class="footer">
+      <div class="content-footer">
+        <div class="logo-cinepop-footer">
+            <img src="../asset/icons/logo-header.svg" alt="cinepop-logo">
+            <h1>Cine<span>Pop</span></h1>
+          </div>
+          <p>Pick tonight's movie, choose your seat, and walk in with a ticket already in your pocket.</p>
+      </div>
+        <nav class="menu-1">
+          <a href="">EXPLORE</a>
+          <a href="">Now Showing</a>
+          <a href="">Browse all movies</a>
+          <a href="../auth-page/auth-login.html">Login in</a>
+          <a href="../auth-page/auth-register.html">Sign up</a>
+        </nav>
+        <nav class="menu-2">
+          <a href=""> BOX OFFICE</a>
+          <a href="">Admin Panel</a>
+          <a href="">Schedules</a>
+        </nav>
+    </div>
+      <p class="copyright">© 2026 CinePop.</p>
+  </footer>
+</body>
+</html>
