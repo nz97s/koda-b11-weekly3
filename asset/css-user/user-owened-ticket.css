@@ -1,0 +1,676 @@
+a {
+  text-decoration: none;
+}
+
+body {
+  margin: 0;
+  background-color: #2C3639;
+}
+
+nav.header {
+  align-items: center;
+  justify-content: end;
+  padding-right: 42px;
+  gap: 4px;
+}
+
+nav.header > a {
+  text-decoration: none;
+}
+
+nav.header > a > button {
+  height: 40px;
+  min-width: 141px;
+  padding: 0 18px;
+  border: none;
+  border-radius: 33px;
+  background: transparent;
+  color: #C1C4BC;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-family: 'Space Grotesk', sans-serif;
+  cursor: pointer;
+}
+
+.header .my-ticket {
+  background-color: #A27B5C42;
+  border: none;
+  border-radius: 99px;
+  color: #D9C8B5;
+  font-family: 'Space Grotesk',bold;
+  font-size: 14.4px;
+}
+
+.account-menu {
+  position: relative;
+  margin-left: 8px;
+}
+
+.account-button {
+  width: 143.6px;
+  height: 44px;
+  box-sizing: border-box;
+  border: 1px solid #A27B5C;
+  border-radius: 32px;
+  background: #A27B5C42;
+  display: flex;
+  align-items: center;
+  padding: 7px 14px 7px 8px;
+  gap: 12px;
+  color: #DCD7C9;
+  cursor: pointer;
+  list-style: none;
+  font-family: 'Space Grotesk', sans-serif;
+}
+
+.account-button::-webkit-details-marker {
+  display: none;
+}
+
+.avatar {
+  width: 34px;
+  height: 34px;
+  flex: 0 0 34px;
+  border-radius: 50%;
+  background: #A27B5C;
+  color: #20282A;
+  display: grid;
+  place-items: center;
+  font-size: 13.1px;
+  font-weight: 700;
+}
+
+.account-text {
+  display: flex;
+  font-family: 'Space Grotesk',bold;
+  font-weight: 600;
+  flex-direction: column;
+  text-align: left;
+}
+
+.account-text strong {
+  font-size: 13.4px;
+}
+
+.account-text small {
+  margin-top: 6px;
+  color: #C1C4BC;
+  font-size: 10px;
+  letter-spacing: 1px;
+}
+
+.account-icon {
+  width: 16px;
+}
+
+.account-menu[open]  .account-icon {
+  transform: rotate(180deg);
+}
+
+.account-dropdown {
+  position: absolute;
+  top: 72px;
+  right: 0;
+  width: 322px;
+  box-sizing: border-box;
+  padding: 16px 16px;
+  border: 1px solid #A27B5C42;
+  border-radius: 16px;
+  background: #20282A;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  z-index: 1;
+}
+
+.account-dropdown > a {
+  height: 44px;
+  padding: 0 12px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  color: #DCD7C9;
+  text-decoration: none;
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 18px;
+}
+
+.account-dropdown > img {
+  width: 20px;
+  height: 20px;
+}
+
+.main {
+  width: 1180px;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  margin-top: 34px;
+  margin-left: 42.5px;
+  margin-bottom: 72px;
+  justify-content: center;
+}
+
+.main > button {
+  width: 122.6px;
+  height: 28.2px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #A27B5C29;
+  border: 1px solid #A27B5C70;
+  border-radius: 99px;
+  color: #D9C8B5;
+  font-family: 'Space Grotesk',bold;
+  font-size: 11.8px;
+  font-weight: 600;
+  gap: 8px;
+}
+
+.main > h1 {
+  font-family: 'Baloo 2',bold;
+  font-size: 43.2px;
+  font-weight: 700px;
+  color: #DCD7C9;
+  margin: 0;
+}
+
+.main > p {
+  color: #C1C4BC;
+  font-family: 'Space Grotesk';
+  font-size: 15.2px;
+  font-weight: 400;
+  margin: 2px;
+}
+
+.category {
+  display: flex;
+  flex-wrap: nowrap;
+  justify-content: stretch;
+  align-items: center;
+  position: absolute;
+  top: 100px;
+  right: 0px;
+  width: 230.1px;
+  height: 35px;
+  box-sizing: border-box;
+  border: 1px solid #DCD7C938;
+  border-radius: 99px;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+}
+
+.category > button {
+  flex: 1;
+  color: #C1C4BC;
+  font-family: 'Space Grotesk',bold;
+  font-size: 13px;
+  font-weight: 600;
+  background-color: transparent;
+  text-align: center;
+  border: none;
+  border-right: 1px solid #DCD7C938;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+.category > button:first-child {
+  color: #20282A;
+  background-color: #A27B5C;
+  border-top-left-radius: 99px;
+  border-bottom-left-radius: 99px;
+}
+
+.category > button:last-child {
+  border: none;
+}
+
+.main > h5 {
+  color: #C1C4BC;
+  font-family: 'Space Grotesk',bold;
+  font-size: 13.6px;
+  font-weight: 500;
+  margin: 24px 0px;
+}
+
+.ticket-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.ticket-grid > div {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  width: 378.7px;
+  height: 276.8px;
+  background-color: #DCD7C9;
+  border: none;
+  border-radius: 20px;
+}
+
+.top {
+  width: 92%;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #3F4E4F;
+  font-family: 'Cascadia Mono',bold;
+  font-size: 13.4px;
+  font-weight: 700;
+  color: #DCD7C9;
+  border: none;
+  border-top-left-radius: 20px;
+  border-top-right-radius: 20px;
+  padding: 0 16px;
+}
+
+button.confirm {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 96.5px;
+  height: 21.8px;
+  background-color: #DCD7C9EB;
+  color: #2C3639;
+  font-family: 'Space Grotesk',bold;
+  font-size: 11.5px;
+  font-weight: 700;
+  border: none;
+  border-radius: 99px;
+}
+
+.ticket-grid > div > h3 {
+  color: #2C3639;
+  font-family: 'Baloo 2',bold;
+  font-size: 19.8px;
+  font-weight: 700;
+  margin-left: 16px;
+  margin-top: 10px;
+  margin-bottom: 0;
+}
+
+.ticket-grid > div > button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: transparent;
+  color: #4E5B5B;
+  font-family: 'Space Grotesk',bold;
+  font-size: 13.4px;
+  font-weight: 500;
+  border: none;
+  margin-top: 10px;
+  margin-left: 16px;
+  gap: 8px;
+}
+
+.seat {
+  display: flex;
+  flex-direction: row;
+  margin-top: 10px;
+  margin-left: 16px;
+  margin-bottom: 10px;
+  gap: 5px;
+}
+
+.seat > button {
+  width: 35.8px;
+  height: 24.4px;
+  background-color: #2C3639;
+  color: #DCD7C9;
+  font-family: 'Space Grotesk',bold;
+  font-size: 11.8px;
+  font-weight: 600;
+  letter-spacing: 0.35px;
+  border: none;
+  border-radius: 99px;
+}
+
+.order {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  width: 346.7px;
+  height: 46.3px;
+  border-top: 1px dashed #2C36393D;
+  gap: 6px;
+  margin-left: 16px;
+  margin-bottom: 16px;
+  padding-top: 14.43px;
+}
+
+.total-paid {
+  display: flex;
+  flex-direction: column;
+} 
+
+.total-paid > h2 {
+  color: #4E5B5B;
+  font-family: 'Space Grotesk',bold;
+  font-size: 10.6px;
+  font-weight: 600;
+  letter-spacing: 0.74px;
+  margin: 0;
+}
+.total-paid > h3 {
+  color: #2C3639;
+  font-family: 'Baloo 2',bold;
+  font-size: 18.2px;
+  font-weight: 700;
+  margin: 0;
+}
+
+.order > a > button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 30.4px;
+  font-family: 'Space Grotesk',bold;
+  font-size: 13.1px;
+  font-weight: 600;
+  border-radius: 99px;
+  border: none;
+  gap: 8px;
+}
+
+.order > a > button.view {
+  width: 114.8px;
+  background-color: #C9C2B3;
+  border: 1px solid #2C36392E;
+  color: #2C3639;
+}
+
+.order > a > button.close {
+  width: 89px;
+  background-color: #8A4B3C;
+  color: #DCD7C9;
+  border: none;
+}
+
+.detail-ticket {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  width: 560px;
+  height: 730px;
+  background-color: #DCD7C9;
+  border-radius: 23px;
+}
+
+
+
+.tops {
+  position: relative;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  padding: 17px 22px;
+  border-bottom: 1px solid #2C363929;
+}
+
+.tops > button:first-child {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: transparent;
+  color: #2C3639;
+  font-family: 'Baloo 2',bold;
+  font-size: 20.5px;
+  font-weight: 700;
+  border: none;
+}
+
+.tops > button:last-child {
+  width: 36px;
+  height: 36px;
+  background-color: #C9C2B3;
+  border: none;
+  border-radius: 18px;
+}
+
+.content {
+  width: 501px;
+  height: 545.8px;
+  background-color: #DCD7C9;
+  box-shadow: 0px 12px 28px 0px #20282A42;
+  margin-top: 22px;
+  margin-left: 22px;
+  border-radius: 22px;
+}
+
+.title {
+  width: 501px;
+  height: 83.2px;
+  background-color: #3F4E4F;
+  border-top-left-radius: 15px;
+  border-top-right-radius: 15px;
+  border-bottom: 2px dashed #2C363959;
+}
+
+.title > h1 {
+  color: #DCD7C9;
+  font-family: 'Baloo 2',bold;
+  font-size: 21.6px;
+  font-size: 700;
+  padding-top: 18px;
+  padding-left: 22px;
+  margin: 0;
+}
+
+.title > p {
+  color: #C1C4BC;
+  font-family: 'Space Grotesk',bold;
+  font-size: 11.8px;
+  font-weight: 500;
+  margin-top: 3px;
+  margin-left: 22px;
+}
+
+.title > button.confirm {
+  position: absolute;
+  background-color: #D2DBD2;
+  right: 65px;
+  top: 17%;;
+}
+
+.book-code {
+  display: flex;
+  flex-direction: column;
+  gap: 3.5px;
+}
+
+.book-code > button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 115px;
+  height: 14px;
+  background-color: transparent;
+  border: none;
+  color: #4E5B5B;
+  font-size: 10.7px;
+  font-family: 'Space Grotesk',bold;
+  font-weight: 600;
+  margin-top: 21px;
+  margin-left: 22px;
+  gap: 5px;
+}
+
+.book-code > h1 {
+  color: #2C3639;
+  font-family: 'Cascadia Mono',bold;
+  font-size: 22.4px;
+  font-weight: 700;
+  margin-top: 3.6px;
+  margin-left: 30px;
+}
+
+.details {
+  display: grid;
+  grid-template-columns: repeat(2,213.6px);
+  grid-template-rows: repeat(2,1fr);
+  margin-left: 22px;
+  gap: 8px;
+}
+
+.details > div > button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #4E5B5B;
+  background-color: transparent;
+  border: none;
+  font-family: 'Space Grotesk',bold;
+  font-size: 10.7px;
+  gap: 5px;
+}
+
+.details > div > button > img {
+  width: 10.2px;
+  height: 10.2px;
+}
+
+.details > div > h2 {
+  color: #2C3639;
+  font-family: 'Space Grotesk',bold;
+  font-size: 15.7px;
+  font-weight: 600;
+  margin-top: 1.6px ;
+}
+
+.content > .seat {
+  display: flex;
+  flex-direction: column;
+  font-size: 10.7px;
+  margin-left: 22px;
+  margin-bottom: 14px;
+}
+
+button.text-seat {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: 1.6px;
+  background-color: transparent;
+  color: #4E5B5B;
+  font-family: 'Space Grotesk',bold;
+  font-size: 10.7px;
+  font-weight: 600;
+}
+
+.seat > div > button {
+  width: 35.8px;
+  height: 24.4px;
+  background-color: #2C3639;
+  color: #DCD7C9;
+  font-family: 'Space Grotesk',bold;
+  font-size: 11.8px;
+  border: none;
+  border-radius: 99px;
+}
+
+.short-detail {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  width: 457px;
+  height: 39.3px;
+  background-color: transparent;
+  border-top: 1px dashed #2C363947;
+  margin-left: 22px;
+}
+
+.short-detail > p {
+  color: #2C3639;
+  font-size: 13.8px;
+  font-family: 'Space Grotesk',bold;
+}
+
+.short-detail > h4 {
+  color: #2C3639;
+  font-size: 19.5px;
+  font-family: 'Baloo 2',bold;
+  font-weight: 900;
+}
+
+.bar-code {
+  margin-left: 22px;
+}
+
+.content > p {
+  color: #4E5B5B;
+  font-family: 'Space Grotesk';
+  text-align: center;
+  font-size: 11.8px;
+  font-weight: 400;
+}
+
+.bottom {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  width: 560px;
+  height: 69.2px;
+  background-color: #E9E5DC;
+  border-top: 1px solid #2C363929;
+  margin-top: 21px;
+  border-bottom-left-radius: 15px;
+  border-bottom-right-radius: 15px;
+  gap: 8px;
+}
+
+.bottom > a {
+  text-decoration: none;
+}
+
+.bottom > a > button {
+  font-family: 'Space Grotesk',bold;
+  font-weight: 600;
+  font-size: 14.7px;
+  border-radius: 99px;
+  margin-right: 10px;
+  color: #20282A;
+}
+
+.bottom > a > button:first-child {
+  width: 75.9px;
+  height: 40.9px;
+  background-color: #C9C2B3;
+  border: 1px solid #2C36392E;
+}
+
+.bottom > a > button:last-child {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 136px;
+  height: 40.2px;
+  background-color: #A27B5C;
+  gap: 5px;
+}
+
+.overlay-ticket {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.65);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  opacity: 0;
+  visibility: hidden;
+}
+
+.overlay-ticket:target {
+  opacity: 1;
+  visibility: visible;
+}

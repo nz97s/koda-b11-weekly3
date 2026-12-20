@@ -289,7 +289,7 @@ div.banner > img {
 div.banner > button.schedule {
   position: absolute;
   left: 12px;
-  bottom: 40px;
+  bottom: 20px;
   display: flex;
   justify-content: center;
   align-items: center;
