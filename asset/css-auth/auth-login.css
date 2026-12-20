@@ -382,7 +382,7 @@ div.password > img {
   top: 60%;
 }
 
-div.login-ident > button {
+div.login-ident > a > button {
   width: 565px;
   height: 44.72px;
   background-color: #A27B5C;

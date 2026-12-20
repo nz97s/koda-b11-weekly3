@@ -1,0 +1,226 @@
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #2C3639F7;
+}
+
+.header .now-showing {
+  background-color: #A27B5C42;
+  border: none;
+  border-radius: 99px;
+  color: #D9C8B5;
+  font-family: 'Space Grotesk',bold;
+  font-size: 14.4px;
+}
+
+.movie-banner {
+  position: relative;
+  width: 818px;
+  height: 172px;
+  display: flex;
+  flex-direction: row;
+  background-color: #DCD7C9;
+  border: none;
+  border-radius: 20px;
+  margin-left: 42.5px;
+  margin-top: 28px;
+  margin-bottom: 20px;
+}
+
+.movie-banner > img {
+  width: 86px;
+  height: 128px;
+  border-radius: 15px;
+  margin-left: 22px;
+  margin-top: 22px;
+}
+
+.schdule-movie {
+  display: flex;
+  flex-direction: column;
+}
+
+.date {
+  display: flex;
+  flex-direction: row;
+  margin-top: 43.5px;
+  margin-left: 18px;
+  gap: 6px;
+}
+
+.date > button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 21.8px;
+  font-family: 'Space Grotesk',bold;
+  font-size: 11.5px;
+  font-weight: 700;
+  letter-spacing: 0.35px;
+  border: none;
+  border-radius: 99px;
+  gap: 5px;
+}
+
+.date > button:first-child {
+  width: 101.9px;
+  background-color: #D9C8B5;
+  color: #2C3639;
+}
+
+.data > button:nth-child(2) {
+  width: 67.3px;
+  background-color: #C9C2B3;
+  color: #4E5B5B;
+}
+
+.data > button:nth-last-child {
+  width: 54.9px;
+  background-color: #2C36391A;
+  color: #4E5B5B;
+}
+
+.schdule-movie > h1 {
+  color: #2C3639;
+  font-size: 26.4px;
+  font-family: 'Baloo 2',bold;
+  letter-spacing: 0.13px;
+  margin: 6px 0 6px 18px  ;
+}
+
+.location {
+  display: flex;
+  flex-direction: row;
+  margin-left: 18px;
+}
+
+.location > button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 20.8px;
+  color: #4E5B5B;
+  font-size: 13.4px;
+  font-family: 'Space Grotesk',bold;
+  font-weight: 500;
+  background-color: transparent;
+  border: none;
+  gap: 6px;
+}
+
+.movie-banner > button {
+  display: flex;
+  position: absolute;
+  justify-content: center;
+  align-items: center;
+  width: 86.8px;
+  height: 30.4px;
+  background-color: transparent;
+  border: 1px solid #2C36393D;
+  border-radius: 99px;
+  font-size: 13.1px;
+  font-family: 'Space Grotesk',bold;
+  font-weight: 600;
+  gap: 8px;
+  right: 22px;
+  top: 22px;
+}
+
+.seat-choice {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 818px;
+  height: 439.2px;
+  background-color: #20282A;
+  border: none;
+  border-radius: 20px;
+  margin-left: 42.5px;
+}
+
+.legend {
+  display: flex;
+  flex-direction: row;
+  margin-top: 38px;
+  gap: 15.5px;
+}
+
+.legend > button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #C1C4BC;
+  font-size: 12.8px;
+  font-family: 'Space Grotesk',bold;
+  font-weight: 500;
+  background-color: transparent;
+  border: none;
+  gap: 7px;
+}
+
+.screen {
+  background: linear-gradient(180deg, #DCD7C9 0%, #C9C2B3 100%);
+  border: 1px solid #DCD7C973;
+  width: 540px;
+  height: 24px;
+  border-top-left-radius: 255px;
+  border-top-right-radius: 255px;
+  border-bottom-right-radius: 15px;
+  border-bottom-left-radius: 15px;
+  margin-top: 34.42px;
+  margin-bottom: 24px;
+}
+
+.screen > h1 {
+  color: #20282A;
+  font-family: 'Space Grotesk',bold;
+  font-weight: 700;
+  font-size: 10.2px;
+  line-height: 15.87px;
+  letter-spacing: 3.07px;
+  text-align: center;
+  vertical-align: middle;
+
+}
+
+.seat {
+  display: grid;
+  gap: 10px;
+}
+
+.row-seat {
+  display: grid;
+  grid-template-columns: 24px repeat(5, 48px) 24px repeat(5, 48px);
+  gap: 8px;
+}
+
+.row-seat > button {
+  width: 32px;
+  height: 32px;
+  background: url(../icons/icon-seat-ava.svg) center / 100% 100% no-repeat;
+  border: none;
+  border-width: 1px;
+  border-top-left-radius: 9px;
+  border-top-right-radius: 9px;
+  border-bottom-right-radius: 5px;
+  border-bottom-left-radius: 5px;
+
+}
+
+.row-seat > button.taken {
+   background: url(../icons/icon-seat-taken.svg) center / 100% 100% no-repeat;
+}
+
+.rows , .row-seat > button {
+  color: #DCD7C9C7;
+  font-size: 10.2px;
+  font-family: 'Space Grotesk',bold;
+  font-weight: 600;
+}
+.seat-choice > p {
+  color: #9DA5A0;
+  font-weight: 500;
+  font-size: 12.5px;
+  font-family: 'Space Grotesk',bold;
+}
+

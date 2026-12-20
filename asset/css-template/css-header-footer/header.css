@@ -27,3 +27,129 @@ nav.header {
   display: flex;
   flex-direction: row;
 }
+
+nav.header {
+  align-items: center;
+  justify-content: end;
+  padding-right: 42px;
+  gap: 4px;
+}
+
+nav.header > a {
+  text-decoration: none;
+}
+
+nav.header > a > button {
+  height: 40px;
+  min-width: 141px;
+  padding: 0 18px;
+  border: none;
+  border-radius: 33px;
+  background: transparent;
+  color: #C1C4BC;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-family: 'Space Grotesk', sans-serif;
+  cursor: pointer;
+}
+.account-menu {
+  position: relative;
+  margin-left: 8px;
+}
+
+.account-button {
+  width: 143.6px;
+  height: 44px;
+  box-sizing: border-box;
+  border: 1px solid #A27B5C;
+  border-radius: 32px;
+  background: #A27B5C42;
+  display: flex;
+  align-items: center;
+  padding: 7px 14px 7px 8px;
+  gap: 12px;
+  color: #DCD7C9;
+  cursor: pointer;
+  list-style: none;
+  font-family: 'Space Grotesk', sans-serif;
+}
+
+.account-button::-webkit-details-marker {
+  display: none;
+}
+
+.avatar {
+  width: 34px;
+  height: 34px;
+  flex: 0 0 34px;
+  border-radius: 50%;
+  background: #A27B5C;
+  color: #20282A;
+  display: grid;
+  place-items: center;
+  font-size: 13.1px;
+  font-weight: 700;
+}
+
+.account-text {
+  display: flex;
+  font-family: 'Space Grotesk',bold;
+  font-weight: 600;
+  flex-direction: column;
+  text-align: left;
+}
+
+.account-text strong {
+  font-size: 13.4px;
+}
+
+.account-text small {
+  margin-top: 6px;
+  color: #C1C4BC;
+  font-size: 10px;
+  letter-spacing: 1px;
+}
+
+.account-icon {
+  width: 16px;
+}
+
+.account-menu[open]  .account-icon {
+  transform: rotate(180deg);
+}
+
+.account-dropdown {
+  position: absolute;
+  top: 72px;
+  right: 0;
+  width: 322px;
+  box-sizing: border-box;
+  padding: 16px 16px;
+  border: 1px solid #A27B5C42;
+  border-radius: 16px;
+  background: #20282A;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  z-index: 1;
+}
+
+.account-dropdown > a {
+  height: 44px;
+  padding: 0 12px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  color: #DCD7C9;
+  text-decoration: none;
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 18px;
+}
+
+.account-dropdown > img {
+  width: 20px;
+  height: 20px;
+}
