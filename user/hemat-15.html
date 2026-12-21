@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="../asset/css-template/css-header-footer/header.css">
+  <link rel="stylesheet" href="../asset/css-template/css-header-footer/footer.css">
+  <link rel="stylesheet" href="../asset/css-template/css-header-footer/genre.css">
+  <link rel="stylesheet" href="../asset/css-user/user-seat.css">  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400..800&family=Cascadia+Mono:ital,wght@0,200..700;1,200..700&family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400..800&family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet">
+  <title>Two Seat Selection</title>
+</head>
+<body>
+  <header>
+    <div class="logo-cinepop">
+      <img src="../asset/icons/logo-header.svg" alt="cinepop-logo">
+      <h1>CinePop</h1>
+    </div>
+    <nav class="header">
+      <a href="../public/home-page.html"><button class="now-showing"><img src="../asset/icons/icon-now-showing.svg" alt="now-showing-icon">Now Showing</button></a>
+      <a href="../public/browse-movie.html"><button class="search"><img src="../asset/icons/icon-search-real.svg" alt="search-icon">Search movies</button></a>
+      <a href="../auth-page/auth-login.html"><button class="my-ticket"><img src="../asset/icons/icon-login.svg" alt="">My Tickets</button></a>
+      <details class="account-menu">
+        <summary class="account-button">
+          <span class="avatar">B</span>
+          <span class="account-text">
+            <strong>Bruce</strong>
+            <small>CUSTOMER</small>
+          </span>
+          <img class="account-icon" src="../asset/icons/icon-chevron-down.svg" alt="account-icon">
+        </summary>
+
+        <div class="account-dropdown">
+          <a href="">
+            <img src="../asset/icons/icon-admin-users.svg" alt="">
+            Profile
+          </a>
+          <a href="../auth-page/auth-login.html">
+            <img src="../asset/icons/icon-login.svg" alt="">
+            Log out
+          </a>
+        </div>
+      </details>
+    </nav>
+  </header>
+  <div class="main">
+    <div class="movie-book">
+      <div class="movie-banner">
+          <img src="../asset/images/avengers-doomsday.jpg" alt="">
+          <div class="schdule-movie">
+            <div class="date">
+              <button><img src="../asset/icons/icon-admin-schedules.svg" alt="">Tue, 22 Dec</button>
+              <button><img src="../asset/icons/icon-clock-new.svg" alt="">12:30</button>
+              <button>PG-13</button>
+            </div>
+            <h1>Avengers: Doomsday</h1>
+            <div class="location">
+              <button><img src="../asset/icons/icon-admin-studios.svg" alt="">Studio 2 - Velvet Room</button>
+              <button><img src="../asset/icons/icon-clock-new.svg" alt="">2h 32m</button>
+              <button><img src="../asset/icons/icon-cards-b.svg" alt="">Rp 40.000 / seat</button>
+            </div>
+          </div>
+          <button><img src="../asset/icons/icon-arrow-left-b.svg" alt="">Movie</button>
+      </div>
+      <div class="seat-choice">
+        <div class="legend">
+          <button><img src="../asset/icons/icon-seat-ava.svg" alt="">Available</button>
+          <button><img src="../asset/icons/icon-seat-select.svg" alt="">Selected</button>
+          <button><img src="../asset/icons/icon-seat-taken.svg" alt="">Taken</button>
+          <button><img src="../asset/icons/icon-admin-categories.svg" alt="">Max 8 seats</button>
+        </div>
+        <div class="screen"><h1>SCREEN</h1></div>
+        <div class="seat">
+          <div class="row-seat">
+            <span class="rows">A</span>
+              <a href=""><button>1</button></a>
+              <a href=""><button>2</button></a>
+              <a href=""><button>3</button></a>
+              <a href=""><button>4</button></a>
+            <a href=""><button class="taken"></button></a>
+            <span class="empty-space"></span>
+              <a href=""><button class="taken"></button></a>
+              <a href=""><button>2</button></a>
+              <a href=""><button>3</button></a>
+              <a href=""><button>4</button></a>
+              <a href=""><button>5</button></a>
+          </div>
+          <div class="row-seat">
+            <span class="rows">B</span>
+              <a href=""><button>1</button></a>
+              <a href=""><button>2</button></a>
+              <a href=""><button>3</button></a>
+              <a href=""><button>4</button></a>
+              <a href=""><button>5</button></a>
+            <span class="empty-space"></span>
+              <a href=""><button>6</button></a>
+              <a href=""><button>7</button></a>
+              <a href=""><button>8</button></a>
+              <a href=""><button>9</button></a>
+              <a href=""><button>10</button></a>
+          </div>
+          <div class="row-seat">
+            <span class="rows">C</span>
+              <a href=""><button>1</button></a>
+              <a href=""><button>2</button></a>
+              <a href=""><button>3</button></a>
+              <a href=""><button>4</button></a>
+              <a href=""><button>5</button></a>
+            <span class="empty-space"></span>
+              <a href=""><button>6</button></a>
+              <a href=""><button>7</button></a>
+              <a href=""><button>8</button></a>
+              <a href=""><button>9</button></a>
+              <a href=""><button>10</button></a>
+          </div>
+          <div class="row-seat">
+            <span class="rows">D</span>
+              <a href=""><button>1</button></a>
+              <a href=""><button>2</button></a>
+              <a href=""><button>3</button></a>
+              <a href="./one-seat-select.html"><button class="selected">4</button></a>
+              <a href="./two-seat-select.html"><button class="selected">5</button></a>
+            <span class="empty-space"></span>
+              <a href=""><button>6</button></a>
+              <a href=""><button>7</button></a>
+              <a href=""><button>8</button></a>
+              <a href=""><button>9</button></a>
+              <a href=""><button>10</button></a>
+          </div>
+          <div class="row-seat">
+            <span class="rows">E</span>
+              <a href=""><button>1</button></a>
+              <a href=""><button>2</button></a>
+              <a href=""><button>3</button></a>
+              <a href=""><button>4</button></a>
+              <a href=""><button>5</button></a>
+            <span class="empty-space"></span>
+              <a href=""><button>6</button></a>
+              <a href=""><button>7</button></a>
+              <a href=""><button>8</button></a>
+              <a href=""><button>9</button></a>
+              <a href=""><button>10</button></a>
+          </div>
+          <div class="row-seat">
+            <span class="rows">F</span>
+              <a href=""><button>1</button></a>
+              <a href=""><button>2</button></a>
+              <a href=""><button>3</button></a>
+              <a href=""><button>4</button></a>
+              <a href=""><button>5</button></a>
+            <span class="empty-space"></span>
+              <a href=""><button>6</button></a>
+              <a href=""><button>7</button></a>
+              <a href=""><button>8</button></a>
+              <a href=""><button>9</button></a>
+              <a href=""><button>10</button></a>
+          </div>
+        </div>
+        <p>Tap a seat to pick it. Swipe or use arrow keys to move around the map.</p>
+      </div>
+    </div>
+    <div class="order-detail">
+      <button><img src="../asset/icons/icon-tickets-new.svg" alt="">Your order</button>
+      <div class="selected-seat">
+        <button>D4</button>
+      </div>
+      <div class="list-order">
+        <div class="row-list">
+          <h3>Seats (2 x Rp 40.000)</h3>
+          <span class="empty-space"></span>
+          <h3>Rp 80.000</h3>
+        <div class="row-list">
+          <h3>Promo discount</h3>
+          <span class="empty-space"></span>
+          <h3>-Rp 15.000</h3>
+        </div>
+      </div>
+    </div>
+    <div class="total-order">
+      <p>Total</p>
+      <p>Rp 65.000</p>
+    </div>
+    <div class="promo-box">
+      <div class="promo-input">
+        <input type="text" name="promo-code" id="promo-code" value="HEMAT15">
+        <button>Apply</button>
+      </div>
+      <div class="promo-clue">
+        <p>Try:</p>
+        <a href="../user/popcorn-10.html"><button><img src="../asset/icons/icon-admin-promos.svg" alt="">POPCORN10</button></a>
+        <a href="../user/hemat-15.html"><button><img src="../asset/icons/icon-tickets-new.svg" alt="">HEMAT15</button></a>
+      </div>
+      <div class="overlay">
+        <button><img src="../asset/icons/icon-checklist-new.svg" alt="">HEMAT15 applied, saving Rp 15.000</button>
+      </div>
+    </div>
+     <button class="button-payment">
+      <img src="../asset/icons/icon-cards-b.svg" alt="">
+      Continue to payment
+    </button>
+    <div class="footer-order">
+      <img src="../asset/icons/icon-crime.svg" alt="">
+      <p>Payment comes next: choose a payment method on the payment page.</p>
+    </div>
+    </div>
+  </div>
+  <footer>
+    <div class="footer">
+      <div class="content-footer">
+        <div class="logo-cinepop-footer">
+            <img src="../asset/icons/logo-header.svg" alt="cinepop-logo">
+            <h1>Cine<span>Pop</span></h1>
+          </div>
+          <p>Pick tonight's movie, choose your seat, and walk in with a ticket already in your pocket.</p>
+      </div>
+        <nav class="menu-1">
+          <a href="">EXPLORE</a>
+          <a href="">Now Showing</a>
+          <a href="">Browse all movies</a>
+          <a href="../auth-page/auth-login.html">Login in</a>
+          <a href="../auth-page/auth-register.html">Sign up</a>
+        </nav>
+        <nav class="menu-2">
+          <a href=""> BOX OFFICE</a>
+          <a href="">Admin Panel</a>
+          <a href="">Schedules</a>
+        </nav>
+    </div>
+      <p class="copyright">© 2026 CinePop.</p>
+  </footer>
+</body>
+</html>
