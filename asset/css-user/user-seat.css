@@ -251,7 +251,10 @@ body {
   gap: 8px;
 }
 
-.row-seat > a >button {
+.row-seat > a {
+  display: flex;
+  justify-content: center;
+  align-items: center;
   width: 32px;
   height: 32px;
   background: url(../icons/icon-seat-ava.svg) center / 100% 100% no-repeat;
@@ -264,16 +267,16 @@ body {
 
 }
 
-.row-seat > a > button.taken {
+.row-seat > a.taken {
    background: url(../icons/icon-seat-taken.svg) center / 100% 100% no-repeat;
 }
 
-.row-seat > a > button.selected {
+.row-seat > a.selected {
   background: url(../icons/icon-seat-select.svg) center / 100% 100% no-repeat;
   color: #20282A;
 }
 
-.rows , .row-seat > a > button {
+.rows , .row-seat > a {
   color: #DCD7C9C7;
   font-size: 10.2px;
   font-family: 'Space Grotesk',bold;
@@ -426,7 +429,7 @@ body {
   padding-left: 14px;
 }
 
-.promo-input::placeholder {
+.promo-input > input::placeholder {
   color: #6F7B79;
   font-family: 'Space Grotesk';
   font-weight: 600;
@@ -473,8 +476,9 @@ body {
   margin-right: 2.2px;
 }
 
-.promo-clue > a > button {
+.promo-clue > a {
   display: flex;
+  box-sizing: border-box;
   justify-content: center;
   align-items: center;
   height: 25.5px;
@@ -494,11 +498,11 @@ body {
   margin-right: 6px;
 }
 
-.promo-clue > a > button:first-child {
+.promo-clue > a:first-of-type {
   width: 102.9px;
 }
 
-.promo-box > a > button:last-child {
+.promo-clue > a:last-of-type {
   width: 87.3px;
 }
 
@@ -514,10 +518,11 @@ button.button-select {
   opacity: 50%;
 }
 
-a > button.button-payment {
+a.button-payment {
   display: flex;
   justify-content: center;
   align-items: center;
+  box-sizing: border-box;
   width: 300px;
   height: 49.9px;
   font-family: 'Space Grotesk';
@@ -537,7 +542,7 @@ a > button.button-payment {
   gap: 8px;
 }
 
-button.button-payment > img {
+.button-payment > img {
   width: 17.1px;
   height: 17.1px;
 }
@@ -633,14 +638,14 @@ div.payment-banner > p {
   color: #4E5B5B;
 }
 
-div.payment-method {
+form.payment-method {
   display: grid;
   grid-template-columns: repeat(2, 381px);
   grid-template-rows: repeat((2, 66px));
   gap: 12px;
 }
 
-div.payment-method > label {
+form.payment-method > label {
   display: flex;
   flex-direction: row;
   background-color: #E9E5DC;
@@ -652,7 +657,7 @@ div.payment-method > label {
   gap: 0;
 }
 
-div.payment-method > label:first-child {
+form.payment-method > label:first-child {
   background-color: #D9C8B5;
   border: 1px solid #6F523A
 }
@@ -669,14 +674,15 @@ label > img:last-child {
 }
 
 
-div.payment-method > label > input:checked {
+form.payment-method > label > input:checked {
   background-color: #6F523A;
 }
 
-.footer-order > a > button {
+.footer-order > a {
   display: flex;
   justify-content: center;
   align-items: center;
+  box-sizing: border-box;
   background-color: transparent;
   margin-left: 20px;
   width: 300px;
@@ -685,6 +691,7 @@ div.payment-method > label > input:checked {
   border-radius: 999px;
   border: 1px solid #2C36393D;
   gap: 8px;
+  color: #2C3639;
 }
 
 .detail-ticket {
@@ -937,31 +944,33 @@ button.text-seat {
     margin-top: 22px;
 }
 
-.ticket-nav > button {
+.ticket-nav > a {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-sizing: border-box;
     height: 40.6px;
     opacity: 1;
     border-radius: 999px;
     border: none;
+    text-decoration: none;
 }
 
-.ticket-nav > button:first-child {
+.ticket-nav > a:first-child {
     width: 136px;
     background-color: #A27B5C;
 }
-.ticket-nav > button:nth-child(2) {
+.ticket-nav > a:nth-child(2) {
     width: 136px;
     background-color: #C9C2B3;
 }
 
-.ticket-nav > button:last-child {
+.ticket-nav > a:last-child {
     background-color: transparent;
     color: #DCD7C9;
 }
 
-.ticket-nav > button > a {
-    display: flex;
-    justify-content: center;
-    align-items: center;
+.ticket-nav > a {
     text-decoration: none;
     font-family: 'Space Grotesk';
     font-weight: 600;
@@ -975,6 +984,6 @@ button.text-seat {
     gap: 8px;
 }
 
-.ticket-nav > button:last-child > a {
+.ticket-nav > a:last-child {
     color: #DCD7C9;
 }

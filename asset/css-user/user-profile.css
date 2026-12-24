@@ -12,8 +12,10 @@
   position: relative;
 }
 
-.header-main > button {
+.header-main > button,
+.header-main > a.back-to-home {
   display: flex;
+  box-sizing: border-box;
   justify-content: center;
   align-items: center;
   border-radius: 999px;
@@ -33,7 +35,8 @@
   color: #D9C8B5;
 }
 
-.header-main > button:last-child {
+.header-main > a.back-to-home {
+  display: flex;
   position: absolute;
   top: 115px;
   left: 1050px;
@@ -45,7 +48,7 @@
   font-size: 14.7px;
 }
 
-.header-main > button:last-child > a {
+.header-main > a.back-to-home {
   text-decoration: none;
   color: #DCD7C9;
 }

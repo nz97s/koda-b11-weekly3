@@ -25,9 +25,9 @@
       <h1>CinePop</h1>
     </div>
     <nav class="header">
-      <a href="../public/home-page.html"><button class="now-showing"><img src="../asset/icons/icon-now-showing.svg" alt="now-showing-icon">Now Showing</button></a>
-      <a href="../public/browse-movie.html"><button class="search"><img src="../asset/icons/icon-search-real.svg" alt="search-icon">Search movies</button></a>
-      <a href="../auth-page/auth-login.html"><button class="my-ticket"><img src="../asset/icons/icon-login.svg" alt="">My Tickets</button></a>
+      <a href="../public/home-page.html" class="now-showing"><img src="../asset/icons/icon-now-showing.svg" alt="now-showing-icon">Now Showing</a>
+      <a href="../public/browse-movie.html" class="search"><img src="../asset/icons/icon-search-real.svg" alt="search-icon">Search movies</a>
+      <a href="../auth-page/auth-login.html" class="my-ticket"><img src="../asset/icons/icon-login.svg" alt="">My Tickets</a>
       <details class="account-menu">
         <summary class="account-button">
           <span class="avatar">B</span>
@@ -39,7 +39,7 @@
         </summary>
 
         <div class="account-dropdown">
-          <a href="">
+          <a href="../user/user-profile.html">
             <img src="../asset/icons/icon-admin-users.svg" alt="">
             Profile
           </a>
@@ -73,7 +73,7 @@
       <div class="payment-banner">
         <h1>Choose a payment method</h1>
         <p>Select how you want to pay for these seats.</p>
-        <div class="payment-method">
+        <form class="payment-method">
             <label for="cards">
               <input type="radio" name="radio" id="cards">
               <img src="../asset/icons/icon-payment-card.svg" alt="">
@@ -107,7 +107,7 @@
                 <p>GoPay, OVO, DANA, or ShopeePay</p>
               </div>
             </label>
-        </div>
+        </form>
       </div>
     </div>
     <div class="order-detail">
@@ -133,14 +133,14 @@
       <p>Rp 72.000</p>
     </div>
     <div class="promo-box">
-      <div class="promo-input">
+      <form class="promo-input">
         <input type="text" name="promo-code" id="promo-code" value="POPCORN10">
-        <button>Apply</button>
-      </div>
+        <button type="button">Apply</button>
+      </form>
       <div class="promo-clue">
         <p>Try:</p>
-        <a href="../user/popcorn-10.html"><button><img src="../asset/icons/icon-admin-promos.svg" alt="">POPCORN10</button></a>
-        <a href="../user/hemat-15.html"><button><img src="../asset/icons/icon-tickets-new.svg" alt="">HEMAT15</button></a>
+        <a href="../user/popcorn-10.html"><img src="../asset/icons/icon-admin-promos.svg" alt="">POPCORN10</a>
+        <a href="../user/hemat-15.html"><img src="../asset/icons/icon-tickets-new.svg" alt="">HEMAT15</a>
       </div>
       <div class="overlay">
         <button>
@@ -150,17 +150,15 @@
         </button>
       </div>
     </div>
-     <a href="./payment-successfull.html">
-       <button class="button-payment">
-        <img src="../asset/icons/icon-cards-b.svg" alt="">
-        Confirm payment
-           </button>
+     <a href="./payment-successfull.html" class="button-payment">
+       <img src="../asset/icons/icon-cards-b.svg" alt="">
+       Confirm payment
      </a>
     <div class="footer-order">
-      <a href="../user/seat-selection.html"><button>
+      <a href="../user/seat-selection.html">
         <img src="../asset/icons/icon-arrow-left-b.svg" alt="">
         Back to seats
-      </button></a>
+      </a>
     </div>
     </div>
   </div>

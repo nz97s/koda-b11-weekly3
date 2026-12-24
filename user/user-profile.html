@@ -25,9 +25,9 @@
       <h1>CinePop</h1>
     </div>
     <nav class="header">
-      <a href="../public/home-page.html"><button class="now-showing"><img src="../asset/icons/icon-now-showing.svg" alt="now-showing-icon">Now Showing</button></a>
-      <a href="../public/browse-movie.html"><button class="search"><img src="../asset/icons/icon-search-real.svg" alt="search-icon">Search movies</button></a>
-      <a href="../auth-page/auth-login.html"><button class="my-ticket"><img src="../asset/icons/icon-login.svg" alt="">My Tickets</button></a>
+      <a href="../public/home-page.html" class="now-showing"><img src="../asset/icons/icon-now-showing.svg" alt="now-showing-icon">Now Showing</a>
+      <a href="../public/browse-movie.html" class="search"><img src="../asset/icons/icon-search-real.svg" alt="search-icon">Search movies</a>
+      <a href="../auth-page/auth-login.html" class="my-ticket"><img src="../asset/icons/icon-login.svg" alt="">My Tickets</a>
       <details class="account-menu">
         <summary class="account-button">
           <span class="avatar">B</span>
@@ -39,7 +39,7 @@
         </summary>
 
         <div class="account-dropdown">
-          <a href="">
+          <a href="../user/user-profile.html">
             <img src="../asset/icons/icon-admin-users.svg" alt="">
             Profile
           </a>
@@ -56,12 +56,10 @@
       <button><img src="../asset/icons/icon-user.svg" alt="">MY ACCOUNT</button>
       <h1>Your profile</h1>
       <p>Update your personal details, photo, email address, and password.</p>
-      <button class="back-to-home">
-        <a href="../public/home-page.html">
-          <img src="../asset/icons/icon-arrow-left.svg" alt="">
-          Back to movies
-        </a>
-      </button>
+      <a href="../public/home-page.html" class="back-to-home">
+        <img src="../asset/icons/icon-arrow-left.svg" alt="">
+        Back to movies
+      </a>
     </div>
     <div class="user-profile">
       <div class="profile-banner">
@@ -96,24 +94,24 @@
               </div>
             </div>
           </div>
-          <div class="change-name">
+          <form class="change-name">
             <label for="full-name">
               Full name
-              <input type="text" name="name" id="name" placeholder="Bruce">
+              <input type="text" name="full-name" id="full-name" placeholder="Bruce">
               <p>Between 2 and 60 characters.</p>
             </label>
             <label for="phone-number">
               Phone number(optional)
-              <input type="text" name="name" id="name" placeholder="e.g. +62 812-3456-7890">
+              <input type="text" name="phone-number" id="phone-number" placeholder="e.g. +62 812-3456-7890">
               <p>Digits, spaces, + and - are allowed. Leave empty to remove it.</p>
             </label>
-          </div>
+          </form>
           <button><img src="../asset/icons/icon-save.svg" alt="">Save personal info</button>
         </div>
         <div class="details"> <!-- Email address-->
           <button><img src="../asset/icons/icon-emial.svg" alt="">Email address</button>
           <p>Change the email address you use to sign in.</p>
-          <div class="change-name">
+          <form class="change-name">
             <label for="email">
               Current email
               <input type="text" name="email" id="email" placeholder="bruce@cinepop.net">
@@ -123,20 +121,20 @@
               <input type="text" name="new-email" id="new-email" placeholder="you@example.com">
               <p>You will use this email to log in from now on.</p>
             </label>
-            <label for="current-password">
+            <label for="email-current-password">
               Current password
-              <input type="password" name="current-password" id="current-passwordl" placeholder="Your current password">
+              <input type="password" name="current-password" id="email-current-password" placeholder="Your current password">
             </label>
-          </div>
+          </form>
           <button><img src="../asset/icons/icon-emial-b.svg" alt="">Update email</button>
         </div>
         <div class="details"> <!-- password -->
           <button><img src="../asset/icons/icon-lock.svg" alt="">Password</button>
           <p>Choose a new password for your account.</p>
-          <div class="change-name">
-            <label for="current-password">
+          <form class="change-name">
+            <label for="password-current-password">
               Current password
-              <input type="password" name="current-password" id="current-password" placeholder="Your current password">
+              <input type="password" name="current-password" id="password-current-password" placeholder="Your current password">
             </label>
             <label for="new-password">
               New password
@@ -147,7 +145,7 @@
               Confirm new password
               <input type="password" name="confirm-new-password" id="confirm-new-password" placeholder="Repeat your new password">
             </label>
-          </div>
+          </form>
           <button><img src="../asset/icons/icon-movie-b.svg" alt="">Update password</button>
         </div>
       </div>

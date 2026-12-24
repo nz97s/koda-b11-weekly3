@@ -12,7 +12,8 @@ nav.header > a {
   text-decoration: none;
 }
 
-nav.header > a > button {
+nav.header > a {
+  box-sizing: border-box;
   width: 141.17px;
   height: 40.31px;
   background: none;
@@ -24,13 +25,13 @@ nav.header > a > button {
   gap: 8px;
 }
 
-nav.header > a > button.now-showing {
+nav.header > a.now-showing {
   background-color: #A27B5C42;
   border: 0px solid #D9C8B5;
   border-radius: 33px;
 }
 
-nav.header > a > button.sign-up {
+nav.header > a.sign-up {
   background-color: #A27B5C;
   border-radius: 33px;
   color: #20282A;
@@ -91,7 +92,7 @@ nav.header > a > button.sign-up {
   text-decoration: none;
 }
 
-.desc > a > button {
+.desc > a {
   display: flex;
   justify-content: center;
   align-items: center;
@@ -162,7 +163,8 @@ div.genre > button {
    text-decoration: none;
 }
 
-.navi > a > button {
+.navi > a {
+  box-sizing: border-box;
   width: 202.59px;
   height: 49.95px;
   display: flex;
@@ -174,13 +176,13 @@ div.genre > button {
   gap: 8px;
 }
 
-.navi > a.pick > button {
+.navi > a.pick {
   border: none;
   background-color: #A27B5C;
   color: #20282A;
 }
 
-.navi > a.all-movie  > button {
+.navi > a.all-movie {
   border: 1px solid #DCD7C947;
   background-color: transparent;
   color: #DCD7C9;
@@ -247,7 +249,7 @@ div.genre > button {
   text-decoration: none;
 }
 
-.schdule > a > button {
+.schdule > a {
   width: 163.1px;
   height: 40.2px;
   display: flex;
@@ -264,7 +266,7 @@ div.genre > button {
   margin-bottom: 44px;
 }
 
-.schdule > a > button > img {
+.schdule > a > img {
   width: 15.45px;
   height: 15.45px;
 }
@@ -343,7 +345,7 @@ div.genre > button {
   text-decoration: none;
 }
 
-.more-detail > a > button {
+.more-detail > a {
   display: flex;
   justify-content: center;
   align-items: center;

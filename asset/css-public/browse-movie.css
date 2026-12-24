@@ -12,7 +12,8 @@ nav.header > a {
   text-decoration: none;
 }
 
-nav.header > a > button {
+nav.header > a {
+  box-sizing: border-box;
   width: 141.17px;
   height: 40.31px;
   background: none;
@@ -24,13 +25,13 @@ nav.header > a > button {
   gap: 8px;
 }
 
-nav.header > a > button.search {
+nav.header > a.search {
   background-color: #A27B5C42;
   border: 0px solid #D9C8B5;
   border-radius: 33px;
 }
 
-nav.header > a > button.sign-up {
+nav.header > a.sign-up {
   background-color: #A27B5C;
   border-radius: 33px;
   color: #20282A;
@@ -114,6 +115,12 @@ button.finder {
   background-color: #DCD7C9;
   border: none;
   border-radius: 20px;
+}
+
+form.filter-fields {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
 }
 
 .navi-filter {
@@ -385,7 +392,7 @@ div.order > a {
   text-decoration: none;
 }
 
-div.order > a > button {
+div.order > a {
   display: flex;
   justify-content: center;
   align-items: center;

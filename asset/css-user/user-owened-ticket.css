@@ -18,7 +18,8 @@ nav.header > a {
   text-decoration: none;
 }
 
-nav.header > a > button {
+nav.header > a {
+  box-sizing: border-box;
   height: 40px;
   min-width: 141px;
   padding: 0 18px;
@@ -368,7 +369,7 @@ button.confirm {
   margin: 0;
 }
 
-.order > a > button {
+.order > a {
   display: flex;
   justify-content: center;
   align-items: center;
@@ -381,14 +382,14 @@ button.confirm {
   gap: 8px;
 }
 
-.order > a > button.view {
+.order > a.view {
   width: 114.8px;
   background-color: #C9C2B3;
   border: 1px solid #2C36392E;
   color: #2C3639;
 }
 
-.order > a > button.close {
+.order > a.close {
   width: 89px;
   background-color: #8A4B3C;
   color: #DCD7C9;
@@ -631,7 +632,11 @@ button.text-seat {
   text-decoration: none;
 }
 
-.bottom > a > button {
+.bottom > a {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-sizing: border-box;
   font-family: 'Space Grotesk',bold;
   font-weight: 600;
   font-size: 14.7px;
@@ -640,14 +645,14 @@ button.text-seat {
   color: #20282A;
 }
 
-.bottom > a > button:first-child {
+.bottom > a:first-child {
   width: 75.9px;
   height: 40.9px;
   background-color: #C9C2B3;
   border: 1px solid #2C36392E;
 }
 
-.bottom > a > button:last-child {
+.bottom > a:last-child {
   display: flex;
   justify-content: center;
   align-items: center;

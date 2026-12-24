@@ -21,10 +21,8 @@
       </div>
       <div class="button-nav">        
         <a href="../public/home-page.html">
-          <button>
-            <img src="../asset/icons/icon-arrow-left-sm.svg" alt="">
-            Back to home
-          </button>
+          <img src="../asset/icons/icon-arrow-left-sm.svg" alt="">
+          Back to home
         </a>
       </div>
     </nav>
@@ -70,10 +68,10 @@
       </div>
     </div>
       <div class="register-form">
-        <h1>MEMBER ACCESS</h1>
-        <h2>Log In</h2>
-        <p>Good to see you again. Enter your details to continue.</p>
-        <div class="register-ident">
+        <h1>New membership</h1>
+        <h2>Create your account</h2>
+        <p>It takes less than a minute. No credit card needed.</p>
+        <form class="register-ident">
           <div class="full-name">
             <label for="full-name">Full Name</label>
             <input type="text" name="full-name" id="full-name">
@@ -88,12 +86,12 @@
             <img src="../asset/icons/icon-eye.svg" alt="eye-icon">
           </div>
           <div class="password">
-            <label for="password">Confirm Password</label>
-            <input type="password" name="password" id="password">
+            <label for="confirm-password">Confirm Password</label>
+            <input type="password" name="confirm-password" id="confirm-password">
             <p>Use at least 6 characters</p>
           </div>
-          <button>Create Account</button>
-        </div>
+          <button type="button">Create Account</button>
+        </form>
         <div class="create">
           <p>Already have an account?</p> <a href="../auth-page/auth-login.html"><strong>Log in instead</strong></a>
         </div>

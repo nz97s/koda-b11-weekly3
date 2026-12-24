@@ -34,27 +34,25 @@ div.button-nav {
   top: 22px;
 }
 
-div.button-nav > a >  button {
+div.button-nav > a {
   position: relative;
   display: flex;
   align-items: center;
   justify-content: center;
   width: 131px;
   height: 30px;
+  box-sizing: border-box;
   border: 1px solid #DCD7C929;
   border-radius: 99px;
   background-color: #DCD7C914;
   color: #e4e4e4;
-}
-
-div.button-nav > a > button > img {
-  margin-right: 6px;
-}
-
-div.button-nav > a > button > img > a {
+  font-size: 13.333px;
   text-decoration: none;
 }
 
+div.button-nav > a > img {
+  margin-right: 6px;
+}
 
 div.main {
   display: flex;
@@ -330,7 +328,7 @@ div.register-form > p {
   color: #4E5B5B;
 }
 
-div.register-ident {
+form.register-ident {
   display: flex;
   flex-direction: column;
   gap: 8px;
@@ -402,7 +400,7 @@ div.password > img {
   top: 60%;
 }
 
-div.register-ident > button {
+form.register-ident > button {
   width: 565px;
   height: 44.72px;
   background-color: #A27B5C;
@@ -518,5 +516,189 @@ footer > p {
   top: 60%;
   left: 10%;
   color: #9DA5A0;
+}
+
+@media (max-width: 1100px) {
+  div.main {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  div.form {
+    width: calc(100% - 40px);
+    max-width: 531px;
+    height: auto;
+    min-height: 486.23px;
+    margin-left: 0;
+    box-sizing: border-box;
+  }
+
+  div.welcome {
+    margin-top: 35px;
+  }
+
+  div.register-form {
+    position: relative;
+    top: auto;
+    right: auto;
+    width: calc(100% - 40px);
+    max-width: 649px;
+    height: auto;
+    min-height: 675.57px;
+    margin-top: 24px;
+    border-radius: 35px;
+    box-sizing: border-box;
+  }
+
+  form.register-ident {
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  div.email > input,
+  div.full-name > input,
+  div.password > input {
+    width: calc(100% - 42px);
+    box-sizing: border-box;
+  }
+
+  form.register-ident > button {
+    width: calc(100% - 84px);
+    box-sizing: border-box;
+  }
+
+  footer {
+    height: auto;
+    margin-top: 48px;
+    padding: 24px 16px;
+    box-sizing: border-box;
+  }
+
+  div.footer {
+    width: 100%;
+    max-width: 1180px;
+    height: auto;
+    flex-wrap: wrap;
+    gap: 16px;
+    box-sizing: border-box;
+  }
+
+  div.content {
+    width: 100%;
+  }
+}
+
+@media (max-width: 600px) {
+  div.logo-cinepop {
+    gap: 8px;
+    margin-left: 16px;
+  }
+
+  div.logo-cinepop > h1 {
+    font-size: 28px;
+  }
+
+  div.button-nav {
+    right: 16px;
+  }
+
+  div.form,
+  div.register-form {
+    width: calc(100% - 24px);
+  }
+
+  div.text {
+    margin-left: 22px;
+    margin-right: 16px;
+  }
+
+  div.text > h1 {
+    font-size: 32px;
+  }
+
+  div.ticket {
+    width: calc(100% - 40px);
+    margin-left: 20px;
+  }
+
+  div.big-1 {
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  div.small-1 {
+    margin-left: calc(100% - 104px);
+  }
+
+  div.register-form {
+    min-height: 0;
+    padding-bottom: 20px;
+  }
+
+  div.register-form > h1,
+  div.register-form > h2,
+  div.register-form > p {
+    margin-left: 20px;
+    margin-right: 20px;
+  }
+
+  div.full-name,
+  div.email,
+  div.password {
+    margin-left: 20px;
+  }
+
+  div.full-name > input,
+  div.email > input,
+  div.password > input {
+    width: calc(100% - 20px);
+  }
+
+  form.register-ident > button {
+    width: calc(100% - 40px);
+    margin-left: 20px;
+  }
+
+  div.create {
+    flex-wrap: wrap;
+    padding: 0 12px;
+  }
+
+  footer {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  div.footer {
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  div.content > div.logo-cinepop {
+    margin-left: 0;
+  }
+
+  div.content > div.logo-cinepop > img {
+    position: static;
+  }
+
+  div.content > div.logo-cinepop > h1 {
+    margin-left: 0;
+  }
+
+  div.content > p {
+    margin-left: 0;
+  }
+
+  nav.menu-1,
+  nav.menu-2 {
+    width: 100%;
+    height: auto;
+  }
+
+  footer > p {
+    position: static;
+    margin: 16px 0 0;
+  }
 }
 

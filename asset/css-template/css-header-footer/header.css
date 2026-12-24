@@ -39,7 +39,8 @@ nav.header > a {
   text-decoration: none;
 }
 
-nav.header > a > button {
+nav.header > a {
+  box-sizing: border-box;
   height: 40px;
   min-width: 141px;
   padding: 0 18px;
