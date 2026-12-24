@@ -29,6 +29,46 @@ body {
   flex-direction: row;
 }
 
+.main-payment {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.main-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin-top: 28px;
+  margin-bottom: 68px;
+}
+
+.main-content > h1  {
+  color: #DCD7C9;
+  font-family: 'Baloo 2';
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 35.2px;
+  line-height: 40.48px;
+  letter-spacing: 0.18px;
+  text-align: center;
+  vertical-align: middle;
+}
+
+.main-content > p {
+  font-family: 'Space Grotesk';
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 16px;
+  leading-trim: NONE;
+  line-height: 24.8px;
+  letter-spacing: 0%;
+  text-align: center;
+  vertical-align: middle;
+  color: #C1C4BC;
+}
+
 .movie-banner {
   position: relative;
   width: 818px;
@@ -474,15 +514,27 @@ button.button-select {
   opacity: 50%;
 }
 
-button.button-payment {
+a > button.button-payment {
+  display: flex;
+  justify-content: center;
+  align-items: center;
   width: 300px;
   height: 49.9px;
+  font-family: 'Space Grotesk';
+  font-weight: 600;
+  font-style: Bold;
+  font-size: 16.3px;
+  line-height: 17.95px;
+  letter-spacing: 0%;
+  text-align: center;
+  vertical-align: middle;
   left: 20px;
   border-radius: 99px;
   background-color: #A27B5C;
   color: #20282A;
   margin-top: 28px;
   margin-left: 20px;
+  gap: 8px;
 }
 
 button.button-payment > img {
@@ -545,4 +597,384 @@ button.button-payment > img {
 .overlay > button > img {
   width: 14.4px;
   height: 14.4px;
+}
+
+div.payment-banner {
+  display: flex;
+  flex-direction: column;
+  width: 818px;
+  height: 286.3px;
+  border-radius: 20px;
+  background-color: #DCD7C9;
+  box-shadow: 0px 12px 28px 0px #20282A42;
+  margin-left: 42.5px;
+  padding-left: 22px;
+}
+
+div.payment-banner > h1 {
+  font-family: 'Baloo 2';
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 20.8px;
+  line-height: 23.92px;
+  letter-spacing: 0.1px;
+  vertical-align: middle;
+  color: #2C3639;
+  }
+
+div.payment-banner > p {
+  font-family: 'Space Grotesk';
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 13.6px;
+  line-height: 21.08px;
+  letter-spacing: 0%;
+  vertical-align: middle;
+  color: #4E5B5B;
+}
+
+div.payment-method {
+  display: grid;
+  grid-template-columns: repeat(2, 381px);
+  grid-template-rows: repeat((2, 66px));
+  gap: 12px;
+}
+
+div.payment-method > label {
+  display: flex;
+  flex-direction: row;
+  background-color: #E9E5DC;
+  border: 1px solid #2C363938;
+  border-radius: 14px;
+  justify-content: space-around;
+  align-items: center;
+  font-family: 'Space Grotesk';
+  gap: 0;
+}
+
+div.payment-method > label:first-child {
+  background-color: #D9C8B5;
+  border: 1px solid #6F523A
+}
+
+label > img {
+
+  width: 38px;
+  height: 38px;
+}
+
+label > img:last-child {
+  width: 19.2px;
+  height: 19.2px;
+}
+
+
+div.payment-method > label > input:checked {
+  background-color: #6F523A;
+}
+
+.footer-order > a > button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: transparent;
+  margin-left: 20px;
+  width: 300px;
+  height: 40.6px;
+  opacity: 1;
+  border-radius: 999px;
+  border: 1px solid #2C36393D;
+  gap: 8px;
+}
+
+.detail-ticket {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  width: 560px;
+  background-color: transparent;
+  border-radius: 23px;
+}
+
+
+.tops {
+  position: relative;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  padding: 17px 22px;
+  border-bottom: 1px solid #2C363929;
+}
+
+.tops > button:first-child {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: transparent;
+  color: #2C3639;
+  font-family: 'Baloo 2',bold;
+  font-size: 20.5px;
+  font-weight: 700;
+  border: none;
+}
+
+.tops > button:last-child {
+  width: 36px;
+  height: 36px;
+  background-color: #C9C2B3;
+  border: none;
+  border-radius: 18px;
+}
+
+.content {
+  width: 501px;
+  height: 545.8px;
+  background-color: #DCD7C9;
+  box-shadow: 0px 12px 28px 0px #20282A42;
+  margin-top: 22px;
+  margin-left: 22px;
+  border-radius: 22px;
+}
+
+.title {
+  width: 501px;
+  height: 83.2px;
+  background-color: #3F4E4F;
+  border-top-left-radius: 15px;
+  border-top-right-radius: 15px;
+  border-bottom: 2px dashed #2C363959;
+}
+
+.title > h1 {
+  color: #DCD7C9;
+  font-family: 'Baloo 2',bold;
+  font-size: 21.6px;
+  font-size: 700;
+  padding-top: 18px;
+  padding-left: 22px;
+  margin: 0;
+}
+
+.title > p {
+  color: #C1C4BC;
+  font-family: 'Space Grotesk',bold;
+  font-size: 11.8px;
+  font-weight: 500;
+  margin-top: 3px;
+  margin-left: 22px;
+}
+
+.title > button.confirm {
+  position: absolute;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #D2DBD2;
+  border-radius: 99px;
+  border: none;
+  right: 65px;
+  top: 7.6%;
+  font-family: 'Space Grotesk';
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 11.5px;
+  line-height: 13.82px;
+  letter-spacing: 0.35px;
+  vertical-align: middle;
+  gap: 5px;
+}
+
+.book-code {
+  display: flex;
+  flex-direction: column;
+  gap: 3.5px;
+}
+
+.book-code > button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 115px;
+  height: 14px;
+  background-color: transparent;
+  border: none;
+  color: #4E5B5B;
+  font-size: 10.7px;
+  font-family: 'Space Grotesk',bold;
+  font-weight: 600;
+  margin-top: 21px;
+  margin-left: 22px;
+  gap: 5px;
+}
+
+.book-code > h1 {
+  color: #2C3639;
+  font-family: 'Cascadia Mono',bold;
+  font-size: 22.4px;
+  font-weight: 700;
+  margin-top: 3.6px;
+  margin-left: 30px;
+}
+
+.details {
+  display: grid;
+  grid-template-columns: repeat(2,213.6px);
+  grid-template-rows: repeat(2,1fr);
+  margin-left: 22px;
+  gap: 8px;
+}
+
+.details > div > button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #4E5B5B;
+  background-color: transparent;
+  border: none;
+  font-family: 'Space Grotesk',bold;
+  font-size: 10.7px;
+  gap: 5px;
+}
+
+.details > div > button > img {
+  width: 10.2px;
+  height: 10.2px;
+}
+
+.details > div > h2 {
+  color: #2C3639;
+  font-family: 'Space Grotesk',bold;
+  font-size: 15.7px;
+  font-weight: 600;
+  margin-top: 1.6px ;
+}
+
+.content > .seat {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  font-size: 10.7px;
+  margin-left: 22px;
+  margin-bottom: 14px;
+}
+
+button.text-seat {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  gap: 1.6px;
+  background-color: transparent;
+  color: #4E5B5B;
+  font-family: 'Space Grotesk',bold;
+  font-size: 10.7px;
+  font-weight: 600;
+  border: none;
+}
+
+.seat > div > button {
+  width: 35.8px;
+  height: 24.4px;
+  background-color: #2C3639;
+  color: #DCD7C9;
+  font-family: 'Space Grotesk',bold;
+  font-size: 11.8px;
+  border: none;
+  border-radius: 99px;
+}
+
+.short-detail {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  width: 457px;
+  height: 39.3px;
+  background-color: transparent;
+  border-top: 1px dashed #2C363947;
+  margin-left: 22px;
+}
+
+.short-detail > p {
+  color: #2C3639;
+  font-family: 'Space Grotesk';
+  font-weight: 600;
+  font-style: Bold;
+  font-size: 13.8px;
+  line-height: 21.33px;
+  letter-spacing: 0%;
+  vertical-align: middle;
+}
+
+.short-detail > p > span {
+  color: #3D5646;
+}
+
+.short-detail > h4 {
+  color: #2C3639;
+  font-size: 19.5px;
+  font-family: 'Baloo 2',bold;
+  font-weight: 900;
+}
+
+.bar-code {
+  margin-left: 22px;
+}
+
+.content > p {
+  color: #4E5B5B;
+  font-family: 'Space Grotesk';
+  text-align: center;
+  font-size: 11.8px;
+  font-weight: 400;
+}
+
+.ticket-nav {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 22px;
+}
+
+.ticket-nav > button {
+    height: 40.6px;
+    opacity: 1;
+    border-radius: 999px;
+    border: none;
+}
+
+.ticket-nav > button:first-child {
+    width: 136px;
+    background-color: #A27B5C;
+}
+.ticket-nav > button:nth-child(2) {
+    width: 136px;
+    background-color: #C9C2B3;
+}
+
+.ticket-nav > button:last-child {
+    background-color: transparent;
+    color: #DCD7C9;
+}
+
+.ticket-nav > button > a {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    font-family: 'Space Grotesk';
+    font-weight: 600;
+    font-style: Bold;
+    font-size: 14.7px;
+    line-height: 16.19px;
+    letter-spacing: 0%;
+    text-align: center;
+    vertical-align: middle;
+    color: #20282A;
+    gap: 8px;
+}
+
+.ticket-nav > button:last-child > a {
+    color: #DCD7C9;
 }
