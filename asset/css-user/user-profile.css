@@ -2,8 +2,10 @@
   width: 1180px;
   display: flex;
   flex-direction: column;
-  align-items: center;
+  align-items: start;
   margin-top: 34px;
+  margin-left: 42.5px;
+  margin-bottom: 72px;
 }
 
 .header-main {
@@ -33,7 +35,8 @@
 
 .header-main > button:last-child {
   position: absolute;
-  right: 0;
+  top: 115px;
+  left: 1050px;
   width: 164.1px;
   height: 40.6px;
   opacity: 1;
@@ -203,6 +206,7 @@
 .profile-detail {
   display: flex;
   flex-direction: column;
+  gap: 20px;
 }
 
 .details {
@@ -215,7 +219,7 @@
   padding: 24px;
 }
 
-.details > button {
+.details > button:first-child {
   display: flex;
   justify-content: center;
   align-items: center;
@@ -232,6 +236,7 @@
   line-height: 23.92px;
   letter-spacing: 0.1px;
   vertical-align: middle;
+  margin-left: -60px;
 }
 
 .details > button:first-child > img {
@@ -259,7 +264,9 @@
   opacity: 1;
   border-radius: 16px;
   background-color: #E9E5DC;
-  border: 1px solid #2C363929
+  border: 1px solid #2C363929;
+  padding-left: 17px;
+  gap: 20px ;
 }
 
 .photo > button {
@@ -269,6 +276,15 @@
   box-shadow: 0px 0px 0px 3px #DCD7C9;
   border: none;
   border-radius: 100%;
+  font-family: 'Space Grotesk';
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 24px;
+  line-height: 37.2px;
+  letter-spacing: 0%;
+  text-align: center;
+  vertical-align: middle;
+
 }
 
 .change-photo {
@@ -285,6 +301,7 @@
   line-height: 21.33px;
   letter-spacing: 0%;
   vertical-align: middle;
+  margin: 0;
 }
 
 .change-photo > p {
@@ -300,6 +317,7 @@
 .save-del {
   display: flex;
   flex-direction: row;
+  gap: 8px;
 }
 
 .save-del > button {
@@ -313,5 +331,95 @@
   opacity: 1;
   border-radius: 999px;
   border-width: 1px;
-
+  font-family: 'Space Grotesk';
+  font-weight: 600;
+  font-style: Bold;
+  font-size: 13.1px;
+  line-height: 14.43px;
+  letter-spacing: 0%;
+  text-align: center;
+  vertical-align: middle;
+  gap: 5px;
 }
+
+.save-del > button:first-child {
+  background-color: #A27B5C;
+  border: none
+}
+
+.save-del > button:last-child {
+  background-color: #C9C2B3;
+  border: 1px solid #2C36392E
+}
+
+.change-name {
+  display: flex;
+  flex-direction: column;
+  margin-top: 20px;
+}
+
+.change-name > label {
+  display: flex;
+  flex-direction: column;
+  font-family: 'Space Grotesk';
+  font-weight: 600;
+  font-style: Bold;
+  font-size: 13.8px;
+  line-height: 21.33px;
+  letter-spacing: 0%;
+  vertical-align: middle;
+  margin-bottom: 10px;
+  gap: 6px;
+}
+
+.change-name > label > input {
+  width: 788px;
+  height: 43.5px;
+  background-color: #E9E5DC;
+  border: 1px solid #2C363938;
+  border-radius: 10px;
+  padding-left: 14px;
+}
+
+.change-name > label > input::placeholder {
+  font-family: 'Space Grotesk';
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 14.7px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  vertical-align: middle;
+}
+
+.change-name > label > p {
+  font-family: 'Space Grotesk';
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 12.3px;
+  line-height: 19.1px;
+  letter-spacing: 0%;
+  vertical-align: middle;
+  color: #4E5B5B;
+  margin: 0;
+}
+
+.details > button:last-child {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 186.2px;
+  height: 40.6px;
+  border-radius: 99px;
+  background-color: #A27B5C;
+  border: none;
+  font-family: 'Space Grotesk';
+  font-weight: 600;
+  font-style: Bold;
+  font-size: 14.7px;
+  line-height: 16.19px;
+  letter-spacing: 0%;
+  text-align: center;
+  vertical-align: middle;
+  gap: 8px;
+}
+

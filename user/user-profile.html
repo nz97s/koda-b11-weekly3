@@ -80,7 +80,7 @@
         </div>
       </div>
       <div class="profile-detail">
-        <div class="details">
+        <div class="details"> <!-- personal info-->
           <button><img src="../asset/icons/icon-user-n.svg" alt="">Personal info</button>
           <p>Your name, phone number, and profile photo.</p>
           <div class="profile-photo">
@@ -103,12 +103,52 @@
               <p>Between 2 and 60 characters.</p>
             </label>
             <label for="phone-number">
-              Phone number<span>(optional)</span>
+              Phone number(optional)
               <input type="text" name="name" id="name" placeholder="e.g. +62 812-3456-7890">
               <p>Digits, spaces, + and - are allowed. Leave empty to remove it.</p>
             </label>
           </div>
           <button><img src="../asset/icons/icon-save.svg" alt="">Save personal info</button>
+        </div>
+        <div class="details"> <!-- Email address-->
+          <button><img src="../asset/icons/icon-emial.svg" alt="">Email address</button>
+          <p>Change the email address you use to sign in.</p>
+          <div class="change-name">
+            <label for="email">
+              Current email
+              <input type="text" name="email" id="email" placeholder="bruce@cinepop.net">
+            </label>
+            <label for="new-email">
+              New email address
+              <input type="text" name="new-email" id="new-email" placeholder="you@example.com">
+              <p>You will use this email to log in from now on.</p>
+            </label>
+            <label for="current-password">
+              Current password
+              <input type="password" name="current-password" id="current-passwordl" placeholder="Your current password">
+            </label>
+          </div>
+          <button><img src="../asset/icons/icon-emial-b.svg" alt="">Update email</button>
+        </div>
+        <div class="details"> <!-- password -->
+          <button><img src="../asset/icons/icon-lock.svg" alt="">Password</button>
+          <p>Choose a new password for your account.</p>
+          <div class="change-name">
+            <label for="current-password">
+              Current password
+              <input type="password" name="current-password" id="current-password" placeholder="Your current password">
+            </label>
+            <label for="new-password">
+              New password
+              <input type="password" name="new-password" id="new-password" placeholder="At least 6 characters">
+              <p>Use at least 6 characters.</p>
+            </label>
+            <label for="confirm-new-password">
+              Confirm new password
+              <input type="password" name="confirm-new-password" id="confirm-new-password" placeholder="Repeat your new password">
+            </label>
+          </div>
+          <button><img src="../asset/icons/icon-movie-b.svg" alt="">Update password</button>
         </div>
       </div>
     </div>
