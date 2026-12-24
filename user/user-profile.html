@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="../asset/css-template/css-header-footer/header.css">
+  <link rel="stylesheet" href="../asset/css-template/css-header-footer/footer.css">
+  <link rel="stylesheet" href="../asset/css-template/css-header-footer/genre.css">
+  <link rel="stylesheet" href="../asset/css-user/user-profile.css">  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400..800&family=Cascadia+Mono:ital,wght@0,200..700;1,200..700&family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400..800&family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet">
+  <title>User Profile</title>
+</head>
+<body>
+  <header>
+    <div class="logo-cinepop">
+      <img src="../asset/icons/logo-header.svg" alt="cinepop-logo">
+      <h1>CinePop</h1>
+    </div>
+    <nav class="header">
+      <a href="../public/home-page.html"><button class="now-showing"><img src="../asset/icons/icon-now-showing.svg" alt="now-showing-icon">Now Showing</button></a>
+      <a href="../public/browse-movie.html"><button class="search"><img src="../asset/icons/icon-search-real.svg" alt="search-icon">Search movies</button></a>
+      <a href="../auth-page/auth-login.html"><button class="my-ticket"><img src="../asset/icons/icon-login.svg" alt="">My Tickets</button></a>
+      <details class="account-menu">
+        <summary class="account-button">
+          <span class="avatar">B</span>
+          <span class="account-text">
+            <strong>Bruce</strong>
+            <small>CUSTOMER</small>
+          </span>
+          <img class="account-icon" src="../asset/icons/icon-chevron-down.svg" alt="account-icon">
+        </summary>
+
+        <div class="account-dropdown">
+          <a href="">
+            <img src="../asset/icons/icon-admin-users.svg" alt="">
+            Profile
+          </a>
+          <a href="../auth-page/auth-login.html">
+            <img src="../asset/icons/icon-login.svg" alt="">
+            Log out
+          </a>
+        </div>
+      </details>
+    </nav>
+  </header>
+  <div class="main">
+    <div class="header-main">
+      <button><img src="../asset/icons/icon-user.svg" alt="">MY ACCOUNT</button>
+      <h1>Your profile</h1>
+      <p>Update your personal details, photo, email address, and password.</p>
+      <button class="back-to-home">
+        <a href="../public/home-page.html">
+          <img src="../asset/icons/icon-arrow-left.svg" alt="">
+          Back to movies
+        </a>
+      </button>
+    </div>
+    <div class="user-profile">
+      <div class="profile-banner">
+        <div class="profile-ava">
+          <button>B</button>
+          <h1>Bruce</h1>
+          <p>bruce@cinepop.net</p>
+          <button class="grade-user"><img src="../asset/icons/icon-user-n.svg" alt="">Customer</button>
+        </div>
+        <div class="member-since">
+          <button>
+            <img src="../asset/icons/icon-admin-schedules.svg" alt="">
+            MEMBER SINCE
+          </button>
+          <h1>Thu, 17 Dec 2026</h1>
+        </div>
+      </div>
+    </div>
+  </div>
+  <footer>
+    <div class="footer">
+      <div class="content-footer">
+        <div class="logo-cinepop-footer">
+            <img src="../asset/icons/logo-header.svg" alt="cinepop-logo">
+            <h1>Cine<span>Pop</span></h1>
+          </div>
+          <p>Pick tonight's movie, choose your seat, and walk in with a ticket already in your pocket.</p>
+      </div>
+        <nav class="menu-1">
+          <a href="">EXPLORE</a>
+          <a href="">Now Showing</a>
+          <a href="">Browse all movies</a>
+          <a href="../auth-page/auth-login.html">Login in</a>
+          <a href="../auth-page/auth-register.html">Sign up</a>
+        </nav>
+        <nav class="menu-2">
+          <a href=""> BOX OFFICE</a>
+          <a href="">Admin Panel</a>
+          <a href="">Schedules</a>
+        </nav>
+    </div>
+      <p class="copyright">© 2026 CinePop.</p>
+  </footer>
+</body>
+</html>
