@@ -52,7 +52,6 @@
   font-weight: 700;
   font-style: Bold;
   font-size: 43.2px;
-  leading-trim: NONE;
   line-height: 49.68px;
   letter-spacing: 0.22px;
   vertical-align: middle;
@@ -73,6 +72,7 @@
 .user-profile {
   display: flex;
   flex-direction: row;
+  gap: 24px;
 }
 
 .profile-banner {
@@ -198,4 +198,120 @@
   letter-spacing: 0%;
   vertical-align: middle;
   color: #2C3639;
+}
+
+.profile-detail {
+  display: flex;
+  flex-direction: column;
+}
+
+.details {
+  display: flex;
+  flex-direction: column;
+  width: 836px;
+  opacity: 1;
+  border-radius: 20px;
+  background-color: #DCD7C9;
+  padding: 24px;
+}
+
+.details > button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 274.3px;
+  height: 23.9px;
+  opacity: 1;
+  background-color: transparent;
+  border: none;
+  gap: 8px;
+  font-family: 'Baloo 2';
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 20.8px;
+  line-height: 23.92px;
+  letter-spacing: 0.1px;
+  vertical-align: middle;
+}
+
+.details > button:first-child > img {
+  width: 21.8px;
+  height: 21.8px;
+}
+
+.details > p {
+  font-family: 'Space Grotesk';
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 13.6px;
+  line-height: 21.08px;
+  letter-spacing: 0%;
+  vertical-align: middle;
+  color: #4E5B5B;
+}
+
+.profile-photo {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  width: 788px;
+  height: 125.8px;
+  opacity: 1;
+  border-radius: 16px;
+  background-color: #E9E5DC;
+  border: 1px solid #2C363929
+}
+
+.photo > button {
+  width: 72px;
+  height: 72px;
+  background-color: #A27B5C;
+  box-shadow: 0px 0px 0px 3px #DCD7C9;
+  border: none;
+  border-radius: 100%;
+}
+
+.change-photo {
+  display: flex;
+  flex-direction: column;
+}
+
+.change-photo > h1 {
+  color: #2C3639;
+  font-family: 'Space Grotesk';
+  font-weight: 600;
+  font-style: Bold;
+  font-size: 13.8px;
+  line-height: 21.33px;
+  letter-spacing: 0%;
+  vertical-align: middle;
+}
+
+.change-photo > p {
+  font-family: 'Space Grotesk';
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 12.3px;
+  line-height: 19.1px;
+  letter-spacing: 0%;
+  vertical-align: middle;
+}
+
+.save-del {
+  display: flex;
+  flex-direction: row;
+}
+
+.save-del > button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 136.4px;
+  height: 30.4px;
+  top: 73.41px;
+  left: 248.59px;
+  opacity: 1;
+  border-radius: 999px;
+  border-width: 1px;
+
 }
