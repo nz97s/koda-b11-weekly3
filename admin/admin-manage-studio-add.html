@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400..800&family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../asset/css-template/css-header-footer/header.css">
+  <link rel="stylesheet" href="../asset/css-template/css-header-footer/footer.css">
+  <link rel="stylesheet" href="../asset/css-admin/admin-movie.css">
+  <link rel="stylesheet" href="../asset/css-admin/admin-dashboard.css">
+  <link rel="stylesheet" href="../asset/css-admin/admin-manage-studio.css">
+  <title>Studios | CinePop Admin</title>
+</head>
+<body>
+  <header class="admin-header">
+    <a class="logo-cinepop" href="../public/home-page.html">
+      <img src="../asset/icons/logo-header.svg" alt="CinePop logo">
+      <h1>CinePop</h1>
+    </a>
+    <nav class="header">
+      <a href="../public/home-page.html"><img src="../asset/icons/icon-now-showing.svg" alt="">Now Showing</a>
+      <a href="../public/browse-movie.html"><img src="../asset/icons/icon-search-real.svg" alt="">Search movies</a>
+      <a href="./admin-dashboard.html" class="pill"><img src="../asset/icons/icon-admin-nav.svg" alt="">Admin panel</a>
+    </nav>
+    <details class="account-menu">
+      <summary class="account-button">
+        <span class="avatar">A</span>
+        <span class="account-text"><strong>Administrator</strong><small>ADMIN</small></span>
+        <img class="account-icon" src="../asset/icons/icon-chevron-down.svg" alt="">
+      </summary>
+      <div class="account-dropdown">
+        <a href="../user/user-profile.html"><img src="../asset/icons/icon-user-n.svg" alt="">Profile</a>
+        <a href="../auth-page/auth-login.html"><img src="../asset/icons/icon-login.svg" alt="">Log out</a>
+      </div>
+    </details>
+  </header>
+
+  <input class="studio-dialog-state" type="radio" name="studio-dialog" id="studio-dialog-close" checked>
+  <input class="studio-dialog-state" type="radio" name="studio-dialog" id="studio-dialog-add">
+  <input class="studio-dialog-state" type="radio" name="studio-dialog" id="studio-dialog-edit-2">
+
+  <div class="admin-layout studios-layout">
+    <aside class="sidebar">
+      <div class="sidebar-brand"><span>Box office</span><strong>CinePop</strong></div>
+      <nav class="side-nav" aria-label="Admin navigation">
+        <a href="./admin-dashboard.html"><img src="../asset/icons/icon-admin-dashboard-n.svg" alt="">Dashboard</a>
+        <a href="./admin-movie.html"><img src="../asset/icons/icon-admin-movies.svg" alt="">Movies<span class="count">51</span></a>
+        <a href="./admin-categories.html"><img src="../asset/icons/icon-admin-categories.svg" alt="">Categories<span class="count">10</span></a>
+        <a href="./admin-manage-studio.html" class="active"><img src="../asset/icons/icon-admin-studio-n.svg" alt="">Studios<span class="count">2</span></a>
+        <a href="#"><img src="../asset/icons/icon-admin-schedule.svg" alt="">Schedules<span class="count">38</span></a>
+        <a href="#"><img src="../asset/icons/icon-admin-promo-n.svg" alt="">Promos<span class="count">2</span></a>
+        <a href="#"><img src="../asset/icons/icon-admin-bookings.svg" alt="">Bookings<span class="count">4</span></a>
+        <a href="#"><img src="../asset/icons/icon-admin-users.svg" alt="">Users<span class="count">2</span></a>
+      </nav>
+      <p class="signed-as"><img src="../asset/icons/icon-sign-admin.svg" alt="">Signed in as admin</p>
+    </aside>
+
+    <main class="content">
+      <div class="page-head">
+        <div>
+          <h2>Studios</h2>
+          <p>Set up screens, their seat layouts. Customers pick seats from these maps.</p>
+        </div>
+        <label class="add-movie add-studio" for="studio-dialog-add"><span aria-hidden="true">+</span> Add studio</label>
+      </div>
+
+      <section class="studio-panel" aria-labelledby="studio-list-title">
+        <div class="panel-head">
+          <div>
+            <h3 id="studio-list-title">All studios</h3>
+            <p>2 screens configured</p>
+          </div>
+        </div>
+        <div class="table-wrap">
+          <table class="studio-table">
+            <thead>
+              <tr>
+                <th scope="col">Studio</th>
+                <th scope="col">Capacity</th>
+                <th scope="col">Showtimes</th>
+                <th scope="col">Actions</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>
+                  <div class="studio-info">
+                    <strong>Studio 1 - Popcorn Hall</strong>
+                    <span>8 rows x 10 seats · aisle after seat 5</span>
+                  </div>
+                </td>
+                <td><span class="tag tan">80 seats</span></td>
+                <td><span class="tag tan">12 upcoming</span></td>
+                <td>
+                  <div class="studio-actions">
+                    <label class="studio-action edit" for=""><svg viewBox="0 0 14 14" aria-hidden="true"><path d="M9.6 2.1a1.3 1.3 0 0 1 1.84 1.84L4.9 10.48 2.5 11.1l.62-2.4z"/><path d="M8.6 3.1l1.84 1.84"/></svg>Edit</label>
+                    <a href="#" class="studio-action delete"><img src="../asset/icons/icon-delete.svg" alt="">Delete</a>
+                  </div>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <div class="studio-info">
+                    <strong>Studio 2 - Velvet Room</strong>
+                    <span>6 rows x 10 seats · aisle after seat 5</span>
+                  </div>
+                </td>
+                <td><span class="tag tan">60 seats</span></td>
+                <td><span class="tag tan">18 upcoming</span></td>
+                <td>
+                  <div class="studio-actions">
+                    <label class="studio-action edit" for="studio-dialog-edit-2"><svg viewBox="0 0 14 14" aria-hidden="true"><path d="M9.6 2.1a1.3 1.3 0 0 1 1.84 1.84L4.9 10.48 2.5 11.1l.62-2.4z"/><path d="M8.6 3.1l1.84 1.84"/></svg>Edit</label>
+                    <a href="#" class="studio-action delete"><img src="../asset/icons/icon-delete.svg" alt="">Delete</a>
+                  </div>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <div class="studio-info">
+                    <strong>Studio 3 - Koda</strong>
+                    <span>8 rows x 8 seats · aisle after seat 4</span>
+                  </div>
+                </td>
+                <td><span class="tag tan">64 seats</span></td>
+                <td><span class="tag tan no-showtime">No Showtimes</span></td>
+                <td>
+                  <div class="studio-actions">
+                    <label class="studio-action edit" for="studio-dialog-edit-2"><svg viewBox="0 0 14 14" aria-hidden="true"><path d="M9.6 2.1a1.3 1.3 0 0 1 1.84 1.84L4.9 10.48 2.5 11.1l.62-2.4z"/><path d="M8.6 3.1l1.84 1.84"/></svg>Edit</label>
+                    <a href="#" class="studio-action delete"><img src="../asset/icons/icon-delete.svg" alt="">Delete</a>
+                  </div>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <div class="studio-overlay studio-overlay-add">
+    <label class="studio-backdrop" for="studio-dialog-close" aria-label="Close edit studio dialog"></label>
+    <section class="studio-dialog" role="dialog" aria-modal="true" aria-labelledby="add-studio-title">
+      <div class="studio-form">
+        <div class="studio-dialog-head">
+          <h2 id="add-studio-title"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 4.5A1.5 1.5 0 0 1 3.5 3h3L8 4.5h4.5A1.5 1.5 0 0 1 14 6v5.5A1.5 1.5 0 0 1 12.5 13h-9A1.5 1.5 0 0 1 2 11.5z"/></svg>Edit studio</h2>
+          <label class="studio-close" for="studio-dialog-close" aria-label="Close dialog">×</label>
+        </div>
+        <div class="studio-field studio-field-name">
+          <label for="studio-name">Studio name</label>
+          <input id="studio-name" type="text" maxlength="40" placeholder="e.g. Studio 3 - Rooftop">
+        </div>
+        <div class="studio-field-row">
+          <div class="studio-field">
+            <label for="studio-rows">Rows</label>
+            <input id="studio-rows" type="number" min="1" max="26" value="8">
+          </div>
+          <div class="studio-field">
+            <label for="studio-seats">Seats per row</label>
+            <input id="studio-seats" type="number" min="1" max="30" value="10">
+          </div>
+          <div class="studio-field">
+            <label for="studio-aisle">Aisle after seat <svg class="studio-label-icon" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="2.2"/><path d="M8 1.8v1.7M8 12.5v1.7M1.8 8h1.7M12.5 8h1.7M3.6 3.6l1.2 1.2M11.2 11.2l1.2 1.2M3.6 12.4l1.2-1.2M11.2 4.8l1.2-1.2"/></svg></label>
+            <input id="studio-aisle" type="number" min="0" max="30" value="5">
+            <small class="studio-field-hint">0 = no aisle</small>
+          </div>
+        </div>
+        <div class="studio-field">
+          <span class="studio-label">Seat layout preview</span>
+          <!-- i = seat, b = aisle gap -->
+          <div class="seat-map" aria-hidden="true">
+          <div class="seat-row"><span>A</span><i></i><i></i><i></i><i></i><i></i><b></b><i></i><i></i><i></i><i></i><i></i></div>
+          <div class="seat-row"><span>B</span><i></i><i></i><i></i><i></i><i></i><b></b><i></i><i></i><i></i><i></i><i></i></div>
+          <div class="seat-row"><span>C</span><i></i><i></i><i></i><i></i><i></i><b></b><i></i><i></i><i></i><i></i><i></i></div>
+          <div class="seat-row"><span>D</span><i></i><i></i><i></i><i></i><i></i><b></b><i></i><i></i><i></i><i></i><i></i></div>
+          <div class="seat-row"><span>E</span><i></i><i></i><i></i><i></i><i></i><b></b><i></i><i></i><i></i><i></i><i></i></div>
+          <div class="seat-row"><span>F</span><i></i><i></i><i></i><i></i><i></i><b></b><i></i><i></i><i></i><i></i><i></i></div>
+          <div class="seat-row for-studio-1"><span>G</span><i></i><i></i><i></i><i></i><i></i><b></b><i></i><i></i><i></i><i></i><i></i></div>
+          <div class="seat-row for-studio-1"><span>H</span><i></i><i></i><i></i><i></i><i></i><b></b><i></i><i></i><i></i><i></i><i></i></div>
+          </div>
+        </div>
+        <p class="studio-preview-hint">8 rows × 10 seats · 80 seats total · aisle after seat 5</p>
+        <div class="studio-actions-bar">
+          <label class="studio-cancel" for="studio-dialog-close">Cancel</label>
+          <label class="studio-save" for="studio-dialog-close"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 2.8A.8.8 0 0 1 3.8 2h7.84L14 4.36v8.84a.8.8 0 0 1-.8.8H3.8a.8.8 0 0 1-.8-.8z"/><path d="M5.2 2v3.6h5V2M5.2 14v-4.4h5.6V14"/></svg>Save changes</label>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <div class="studio-overlay studio-overlay-edit">
+    <label class="studio-backdrop" for="studio-dialog-close" aria-label="Close edit studio dialog"></label>
+    <section class="studio-dialog" role="dialog" aria-modal="true" aria-labelledby="edit-studio-title">
+      <div class="studio-form">
+        <div class="studio-dialog-head">
+          <h2 id="edit-studio-title"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 4.5A1.5 1.5 0 0 1 3.5 3h3L8 4.5h4.5A1.5 1.5 0 0 1 14 6v5.5A1.5 1.5 0 0 1 12.5 13h-9A1.5 1.5 0 0 1 2 11.5z"/></svg>Edit studio</h2>
+          <label class="studio-close" for="studio-dialog-close" aria-label="Close dialog">×</label>
+        </div>
+        <div class="studio-field studio-field-name for-studio-1">
+          <label for="edit-name-1">Studio name</label>
+          <input id="edit-name-1" type="text" maxlength="40" value="Studio 1 - Popcorn Hall">
+        </div>
+        <div class="studio-field studio-field-name for-studio-2">
+          <label for="edit-name-2">Studio name</label>
+          <input id="edit-name-2" type="text" maxlength="40" value="Studio 2 - Velvet Room">
+        </div>
+        <div class="for-studio-1">
+        <div class="studio-field-row">
+          <div class="studio-field">
+            <label for="edit-1-rows">Rows</label>
+            <input id="edit-1-rows" type="number" min="1" max="26" value="8">
+          </div>
+          <div class="studio-field">
+            <label for="edit-1-seats">Seats per row</label>
+            <input id="edit-1-seats" type="number" min="1" max="30" value="10">
+          </div>
+          <div class="studio-field">
+            <label for="edit-1-aisle">Aisle after seat <svg class="studio-label-icon" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="2.2"/><path d="M8 1.8v1.7M8 12.5v1.7M1.8 8h1.7M12.5 8h1.7M3.6 3.6l1.2 1.2M11.2 11.2l1.2 1.2M3.6 12.4l1.2-1.2M11.2 4.8l1.2-1.2"/></svg></label>
+            <input id="edit-1-aisle" type="number" min="0" max="30" value="5">
+            <small class="studio-field-hint">0 = no aisle</small>
+          </div>
+        </div>
+        </div>
+        <div class="for-studio-2">
+        <div class="studio-field-row">
+          <div class="studio-field">
+            <label for="edit-2-rows">Rows</label>
+            <input id="edit-2-rows" type="number" min="1" max="26" value="6">
+          </div>
+          <div class="studio-field">
+            <label for="edit-2-seats">Seats per row</label>
+            <input id="edit-2-seats" type="number" min="1" max="30" value="10">
+          </div>
+          <div class="studio-field">
+            <label for="edit-2-aisle">Aisle after seat <svg class="studio-label-icon" viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="2.2"/><path d="M8 1.8v1.7M8 12.5v1.7M1.8 8h1.7M12.5 8h1.7M3.6 3.6l1.2 1.2M11.2 11.2l1.2 1.2M3.6 12.4l1.2-1.2M11.2 4.8l1.2-1.2"/></svg></label>
+            <input id="edit-2-aisle" type="number" min="0" max="30" value="5">
+            <small class="studio-field-hint">0 = no aisle</small>
+          </div>
+        </div>
+        </div>
+        <div class="studio-field">
+          <span class="studio-label">Seat layout preview</span>
+          <div class="seat-map" aria-hidden="true">
+          <div class="seat-row"><span>A</span><i></i><i></i><i></i><i></i><i></i><b></b><i></i><i></i><i></i><i></i><i></i></div>
+          <div class="seat-row"><span>B</span><i></i><i></i><i></i><i></i><i></i><b></b><i></i><i></i><i></i><i></i><i></i></div>
+          <div class="seat-row"><span>C</span><i></i><i></i><i></i><i></i><i></i><b></b><i></i><i></i><i></i><i></i><i></i></div>
+          <div class="seat-row"><span>D</span><i></i><i></i><i></i><i></i><i></i><b></b><i></i><i></i><i></i><i></i><i></i></div>
+          <div class="seat-row"><span>E</span><i></i><i></i><i></i><i></i><i></i><b></b><i></i><i></i><i></i><i></i><i></i></div>
+          <div class="seat-row"><span>F</span><i></i><i></i><i></i><i></i><i></i><b></b><i></i><i></i><i></i><i></i><i></i></div>
+          <div class="seat-row for-studio-1"><span>G</span><i></i><i></i><i></i><i></i><i></i><b></b><i></i><i></i><i></i><i></i><i></i></div>
+          <div class="seat-row for-studio-1"><span>H</span><i></i><i></i><i></i><i></i><i></i><b></b><i></i><i></i><i></i><i></i><i></i></div>
+          </div>
+        </div>
+        <p class="studio-preview-hint for-studio-1">8 rows x 10 seats · 80 seats total · aisle after seat 5</p>
+        <p class="studio-preview-hint for-studio-2">6 rows x 10 seats · 60 seats total · aisle after seat 5</p>
+        <div class="studio-actions-bar">
+          <label class="studio-cancel" for="studio-dialog-close">Cancel</label>
+          <label class="studio-save" for="studio-dialog-close"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 2.8A.8.8 0 0 1 3.8 2h7.84L14 4.36v8.84a.8.8 0 0 1-.8.8H3.8a.8.8 0 0 1-.8-.8z"/><path d="M5.2 2v3.6h5V2M5.2 14v-4.4h5.6V14"/></svg>Save changes</label>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <div class="studio-added">
+    <button><img src="../asset/icons/icon-checklist-new.svg" alt="">Studio added.</button>
+  </div>
+
+  <footer>
+    <div class="footer">
+      <div class="content-footer">
+        <div class="logo-cinepop-footer">
+          <img src="../asset/icons/logo-footer.svg" alt="CinePop logo">
+          <h1>Cine<span>Pop</span></h1>
+        </div>
+        <p>Pick tonight's movie, choose your seat, and walk in with a ticket already in your pocket.</p>
+      </div>
+      <nav class="menu-1">
+        <a href="#">EXPLORE</a><a href="../public/home-page.html">Now Showing</a>
+        <a href="../public/browse-movie.html">Browse all movies</a><a href="./admin-dashboard.html">Admin dashboard</a>
+        <a href="../user/user-owened-ticket.html">Bookings</a><a href="../user/user-profile.html">Profile</a>
+      </nav>
+      <nav class="menu-2">
+        <a href="#">BOX OFFICE</a><a href="./admin-dashboard.html">Admin panel</a><a href="#">Schedules</a>
+      </nav>
+    </div>
+    <p class="copyright">© 2026 CinePop.</p>
+  </footer>
+</body>
+</html>
