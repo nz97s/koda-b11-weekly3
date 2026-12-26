@@ -1,0 +1,386 @@
+.admin-layout {
+  min-height: 0;
+  gap: 27px;
+  padding: 30px 48px 76px;
+}
+
+.movie-panel {
+  padding: 14px 22px 28px;
+  border-radius: 16px;
+}
+
+.movie-table {
+  border-spacing: 0 2px;
+  font-size: 14px;
+}
+
+.movie-table th {
+  height: 42px;
+  padding: 0 13px;
+  font-size: 11px;
+  letter-spacing: 1.2px;
+}
+
+.movie-table th:first-child {
+  border-radius: 10px 0 0 10px;
+}
+
+.movie-table th:last-child {
+  border-radius: 0 10px 10px 0;
+}
+
+.movie-table td {
+  height: 0;
+  padding: 10px 13px;
+  background: #D9D3C7;
+  font-size: 14px;
+}
+
+.movie-table tbody tr:hover td {
+  background: #D2CCBF;
+}
+
+.movie-table tbody td:first-child {
+  border-radius: 10px 0 0 10px;
+}
+
+.movie-table tbody td:last-child {
+  border-radius: 0 10px 10px 0;
+}
+
+.movie-info {
+  gap: 10px;
+}
+
+.movie-info > img {
+  flex-basis: 34px;
+  width: 34px;
+  height: 51px;
+  border-radius: 8px;
+}
+
+.movie-info strong {
+  font-size: 14px;
+  line-height: 20px;
+}
+
+.movie-info span {
+  font-size: 12px;
+  line-height: 16px;
+}
+
+.movie-info .visibility {
+  padding: 2px 6px;
+  border-radius: 999px;
+  font-size: 12px;
+  line-height: 16px;
+}
+
+.tags {
+  gap: 6px;
+}
+
+.tag {
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  line-height: 18px;
+}
+
+.showtime {
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  line-height: 18px;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.action {
+  min-height: 32px;
+  padding: 6px 12px;
+  border-radius: 999px;
+  font-size: 12px;
+  line-height: 18px;
+}
+
+.pagination {
+  gap: 8px;
+  margin-top: 16px;
+}
+
+.pagination a {
+  width: 32px;
+  height: 32px;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+.add-movie {
+  box-sizing: border-box;
+  height: 38px;
+  gap: 8px;
+  padding: 0 18px;
+  border-radius: 999px;
+  font-size: 14px;
+}
+
+.add-movie span {
+  font-size: 20px;
+  line-height: 1;
+}
+
+.admin-header .account-button {
+  height: 44px;
+  padding: 7px 14px 7px 8px;
+}
+
+.admin-header .avatar {
+  width: 34px;
+  height: 34px;
+  flex-basis: 34px;
+  font-size: 13.1px;
+}
+
+.admin-header .account-icon {
+  width: 16px;
+  flex: 0 1 16px;
+  margin-left: auto;
+}
+
+.admin-header .account-dropdown {
+  width: 322px;
+  padding: 16px;
+  border-radius: 16px;
+}
+
+.admin-header .account-dropdown > a {
+  height: 44px;
+  gap: 14px;
+  padding: 0 12px;
+  font-size: 18px;
+}
+
+.admin-header .account-dropdown > a img {
+  width: 11px;
+  height: 11px;
+}
+
+@media (max-width: 820px) {
+  .admin-layout {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 27px;
+    padding: 24px 20px 48px;
+  }
+
+  .movie-panel {
+    overflow-x: auto;
+  }
+
+  .movie-table {
+    min-width: 960px;
+  }
+}
+
+.movie-overlay {
+  padding: 24px;
+}
+
+.movie-dialog {
+  width: min(720px, calc(100vw - 48px));
+  max-height: calc(100vh - 48px);
+  padding: 24px;
+  border-radius: 16px;
+  font-size: 14px;
+}
+
+.movie-form {
+  gap: 12px;
+}
+
+.movie-dialog-head {
+  margin-bottom: 4px;
+}
+
+.movie-dialog-head h2 {
+  gap: 10px;
+  font-size: 24px;
+  line-height: 32px;
+}
+
+.movie-dialog-head h2 img {
+  width: 24px;
+  height: 24px;
+}
+
+.dialog-close {
+  width: 32px;
+  height: 32px;
+  font-size: 22px;
+}
+
+.movie-dialog label,
+.movie-dialog legend {
+  font-size: 14px;
+  line-height: 20px;
+}
+
+.dialog-field {
+  gap: 8px;
+}
+
+.movie-dialog input[type="text"],
+.movie-dialog input[type="number"],
+.movie-dialog input[type="url"],
+.movie-dialog input[type="file"],
+.movie-dialog select,
+.movie-dialog textarea {
+  min-height: 44px;
+  padding: 10px 12px;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+.movie-dialog textarea {
+  min-height: 92px;
+}
+
+.dialog-hint {
+  font-size: 12px;
+  line-height: 18px;
+}
+
+.movie-dialog-label {
+  font-size: 14px;
+  line-height: 20px;
+}
+
+.dialog-two-col {
+  gap: 16px;
+}
+
+.movie-categories legend {
+  margin-bottom: 8px;
+}
+
+.category-options {
+  gap: 10px 8px;
+}
+
+.category-options label,
+.show-on-home,
+.poster-source label {
+  gap: 8px;
+  font-size: 14px;
+  white-space: normal;
+}
+
+.movie-dialog input[type="checkbox"],
+.movie-dialog input[type="radio"] {
+  flex: 0 0 16px;
+  width: 16px;
+  height: 16px;
+}
+
+.poster-source {
+  gap: 10px;
+  margin: 8px 0;
+}
+
+.poster-source label {
+  padding: 8px 14px;
+  border-radius: 999px;
+}
+
+.poster-preview-label,
+.poster-icons-label,
+.poster-gradient-label {
+  margin: 8px 0 6px;
+}
+
+.poster-preview {
+  gap: 14px;
+  min-height: 76px;
+  padding: 12px;
+  border-radius: 12px;
+}
+
+.poster-art {
+  flex-basis: 48px;
+  width: 48px;
+  height: 64px;
+  border-radius: 8px;
+}
+
+.poster-art img {
+  width: 24px;
+  height: 24px;
+}
+
+.poster-art span::before {
+  font-size: 26px;
+}
+
+.poster-preview p {
+  font-size: 14px;
+  line-height: 20px;
+}
+
+.poster-icons {
+  gap: 8px;
+  padding: 8px;
+  border-radius: 12px;
+}
+
+.poster-icons label {
+  height: 40px;
+  border-radius: 8px;
+  font-size: 20px;
+}
+
+.poster-gradients {
+  gap: 8px;
+}
+
+.gradient-swatch {
+  width: 28px;
+  height: 28px;
+  border-radius: 6px;
+}
+
+.show-on-home {
+  margin-top: 6px;
+}
+
+.movie-dialog-actions {
+  gap: 12px;
+  margin-top: 8px;
+}
+
+.movie-dialog-actions label {
+  min-height: 40px;
+  padding: 8px 18px;
+  border-radius: 999px;
+  font-size: 14px;
+}
+
+@media (max-width: 520px) {
+  .movie-overlay {
+    padding: 16px;
+  }
+
+  .movie-dialog {
+    width: calc(100vw - 32px);
+    max-height: calc(100vh - 32px);
+    padding: 16px;
+  }
+
+  .category-options {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}

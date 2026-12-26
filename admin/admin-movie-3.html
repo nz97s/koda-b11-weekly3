@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400..800&family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../asset/css-template/css-header-footer/header.css">
+  <link rel="stylesheet" href="../asset/css-template/css-header-footer/footer.css">
+  <link rel="stylesheet" href="../asset/css-admin/admin-movie.css">
+  <link rel="stylesheet" href="../asset/css-admin/admin-dashboard.css">
+  <link rel="stylesheet" href="../asset/css-admin/admin-movie-page.css">
+  <title>Movies | CinePop Admin</title>
+</head>
+<body>
+  <header class="admin-header">
+    <a class="logo-cinepop" href="../public/home-page.html">
+      <img src="../asset/icons/logo-header.svg" alt="CinePop logo">
+      <h1>CinePop</h1>
+    </a>
+    <nav class="header">
+      <a href="../public/home-page.html"><img src="../asset/icons/icon-now-showing.svg" alt="">Now Showing</a>
+      <a href="../public/browse-movie.html"><img src="../asset/icons/icon-search-real.svg" alt="">Search movies</a>
+      <a href="./admin-dashboard.html" class="pill"><img src="../asset/icons/icon-admin-nav.svg" alt="">Admin panel</a>
+    </nav>
+    <details class="account-menu">
+      <summary class="account-button">
+        <span class="avatar">A</span>
+        <span class="account-text">
+          <strong>Administrator</strong>
+          <small>ADMIN</small>
+        </span>
+        <img class="account-icon" src="../asset/icons/icon-chevron-down.svg" alt="">
+      </summary>
+      <div class="account-dropdown">
+        <a href="../user/user-profile.html"><img src="../asset/icons/icon-user-n.svg" alt="">Profile</a>
+        <a href="../auth-page/auth-login.html"><img src="../asset/icons/icon-login.svg" alt="">Log out</a>
+      </div>
+    </details>
+  </header>
+
+  <input class="movie-modal-toggle" type="checkbox" id="movie-modal-toggle" aria-label="Show add movie dialog">
+  <div class="admin-layout">
+    <aside class="sidebar">
+      <div class="sidebar-brand">
+        <span>Box office</span>
+        <strong>CinePop</strong>
+      </div>
+      <nav class="side-nav" aria-label="Admin navigation">
+        <a href="./admin-dashboard.html"><img src="../asset/icons/icon-admin-dashboard-n.svg" alt="">Dashboard</a>
+        <a href="./admin-movie.html" class="active"><img src="../asset/icons/icon-admin-movies.svg" alt="">Movies<span class="count">50</span></a>
+        <a href="./admin-categories.html"><img src="../asset/icons/icon-admin-categories.svg" alt="">Categories<span class="count">10</span></a>
+        <a href="#"><img src="../asset/icons/icon-admin-studio-n.svg" alt="">Studios<span class="count">2</span></a>
+        <a href="#"><img src="../asset/icons/icon-admin-schedule.svg" alt="">Schedules<span class="count">38</span></a>
+        <a href="#"><img src="../asset/icons/icon-admin-promo-n.svg" alt="">Promos<span class="count">2</span></a>
+        <a href="#"><img src="../asset/icons/icon-admin-bookings.svg" alt="">Bookings<span class="count">4</span></a>
+        <a href="#"><img src="../asset/icons/icon-admin-users.svg" alt="">Users<span class="count">2</span></a>
+      </nav>
+      <p class="signed-as"><img src="../asset/icons/icon-sign-admin.svg" alt="">Signed in as admin</p>
+    </aside>
+
+    <main class="content">
+      <div class="page-head">
+        <div>
+          <h2>Movies</h2>
+          <p>Add new films to the marquee, edit their details, or hide them from customers.</p>
+        </div>
+        <label class="add-movie" for="movie-modal-toggle"><span aria-hidden="true">+</span> Add movie</label>
+      </div>
+
+      <section class="movie-panel" aria-labelledby="movie-list-title">
+        <div class="panel-head">
+          <div>
+            <h3 id="movie-list-title">All movies</h3>
+            <p>50 titles in the catalog</p>
+          </div>
+        </div>
+        <div class="table-wrap">
+          <table class="movie-table">
+            <thead>
+              <tr>
+                <th scope="col">Movie</th>
+                <th scope="col">Categories</th>
+                <th scope="col">Showtimes</th>
+                <th scope="col">Actions</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><div class="movie-info"><img src="../asset/images/batman.jpg" alt=""><div><strong>Batman: Knightfall Part 2</strong><span>PG-13 · 1h 50m</span><span class="visibility">Visible</span></div></div></td>
+                <td><div class="tags"><span class="tag green">Animation</span><span class="tag tan">Action</span><span class="tag">+1</span></div></td>
+                <td><span class="showtime upcoming">Upcoming</span></td>
+                <td><div class="actions"><a href="../public/browse-movie.html" class="action view">View page</a><a href="#" class="action edit">Edit</a><a href="#" class="action hide">Hide</a><a href="#" class="action delete">Delete</a></div></td>
+              </tr>
+              <tr>
+                <td><div class="movie-info"><img src="../asset/images/oppenheimer.jpg" alt=""><div><strong>Oppenheimer</strong><span>R · 3h 0m</span><span class="visibility">Visible</span></div></div></td>
+                <td><div class="tags"><span class="tag tan">Drama</span><span class="tag tan">Action</span></div></td>
+                <td><span class="showtime upcoming">Upcoming</span></td>
+                <td><div class="actions"><a href="../public/browse-movie.html" class="action view">View page</a><a href="#" class="action edit">Edit</a><a href="#" class="action hide">Hide</a><a href="#" class="action delete">Delete</a></div></td>
+              </tr>
+              <tr>
+                <td><div class="movie-info"><img src="../asset/images/you-can-see-everything.jpg" alt=""><div><strong>You Can See Everything</strong><span>PG-13 · 2h 26m</span><span class="visibility">Visible</span></div></div></td>
+                <td><div class="tags"><span class="tag tan">Drama</span></div></td>
+                <td><span class="showtime upcoming">Upcoming</span></td>
+                <td><div class="actions"><a href="../public/browse-movie.html" class="action view">View page</a><a href="#" class="action edit">Edit</a><a href="#" class="action hide">Hide</a><a href="#" class="action delete">Delete</a></div></td>
+              </tr>
+              <tr>
+                <td><div class="movie-info"><img src="../asset/images/interstellar.jpg" alt=""><div><strong>Interstellar</strong><span>PG-13 · 2h 49m</span><span class="visibility">Visible</span></div></div></td>
+                <td><div class="tags"><span class="tag green">Adventure</span><span class="tag tan">Drama</span></div></td>
+                <td><span class="showtime none">No showtimes</span></td>
+                <td><div class="actions"><a href="../public/browse-movie.html" class="action view">View page</a><a href="#" class="action edit">Edit</a><a href="#" class="action hide">Hide</a><a href="#" class="action delete">Delete</a></div></td>
+              </tr>
+              <tr>
+                <td><div class="movie-info"><img src="../asset/images/jumbo.jpg" alt=""><div><strong>Jumbo</strong><span>PG · 1h 44m</span><span class="visibility">Visible</span></div></div></td>
+                <td><div class="tags"><span class="tag green">Comedy</span><span class="tag tan">Thriller</span></div></td>
+                <td><span class="showtime upcoming">Upcoming</span></td>
+                <td><div class="actions"><a href="../public/browse-movie.html" class="action view">View page</a><a href="#" class="action edit">Edit</a><a href="#" class="action hide">Hide</a><a href="#" class="action delete">Delete</a></div></td>
+              </tr>
+              <tr>
+                <td><div class="movie-info"><img src="../asset/images/prasert.jpg" alt=""><div><strong>Prasert</strong><span>R · 1h 50m</span><span class="visibility">Visible</span></div></div></td>
+                <td><div class="tags"><span class="tag tan">Action</span><span class="tag green">Drama</span><span class="tag">+1</span></div></td>
+                <td><span class="showtime upcoming">Upcoming</span></td>
+                <td><div class="actions"><a href="../public/browse-movie.html" class="action view">View page</a><a href="#" class="action edit">Edit</a><a href="#" class="action hide">Hide</a><a href="#" class="action delete">Delete</a></div></td>
+              </tr>
+              <tr>
+                <td><div class="movie-info"><img src="../asset/images/the-man-with-the-bag.jpg" alt=""><div><strong>The Man with the Bag</strong><span>PG · 1h 54m</span><span class="visibility">Visible</span></div></div></td>
+                <td><div class="tags"><span class="tag green">Adventure</span><span class="tag green">Comedy</span><span class="tag">+1</span></div></td>
+                <td><span class="showtime upcoming">Upcoming</span></td>
+                <td><div class="actions"><a href="../public/browse-movie.html" class="action view">View page</a><a href="#" class="action edit">Edit</a><a href="#" class="action hide">Hide</a><a href="#" class="action delete">Delete</a></div></td>
+              </tr>
+              <tr>
+                <td><div class="movie-info"><img src="../asset/images/war-of-the-worlds.jpg" alt=""><div><strong>War of the Worlds</strong><span>PG-13 · 1h 31m</span><span class="visibility">Visible</span></div></div></td>
+                <td><div class="tags"><span class="tag green">Sci-Fi</span><span class="tag tan">Thriller</span><span class="tag">+1</span></div></td>
+                <td><span class="showtime upcoming">Upcoming</span></td>
+                <td><div class="actions"><a href="../public/browse-movie.html" class="action view">View page</a><a href="#" class="action edit">Edit</a><a href="#" class="action hide">Hide</a><a href="#" class="action delete">Delete</a></div></td>
+              </tr>
+              <tr>
+                <td><div class="movie-info"><img src="../asset/images/i-play-rocky.jpg" alt=""><div><strong>I Play Rocky</strong><span>PG-13 · 2h 5m</span><span class="visibility">Visible</span></div></div></td>
+                <td><div class="tags"><span class="tag tan">Action</span><span class="tag green">Adventure</span></div></td>
+                <td><span class="showtime upcoming">Upcoming</span></td>
+                <td><div class="actions"><a href="../public/browse-movie.html" class="action view">View page</a><a href="#" class="action edit">Edit</a><a href="#" class="action hide">Hide</a><a href="#" class="action delete">Delete</a></div></td>
+              </tr>
+              <tr>
+                <td><div class="movie-info"><img src="../asset/images/dune.jpg" alt=""><div><strong>Dune</strong><span>PG-13 · 2h 15m</span><span class="visibility">Visible</span></div></div></td>
+                <td><div class="tags"><span class="tag green">Sci-Fi</span><span class="tag green">Adventure</span></div></td>
+                <td><span class="showtime none">No showtimes</span></td>
+                <td><div class="actions"><a href="../public/browse-movie.html" class="action view">View page</a><a href="#" class="action edit">Edit</a><a href="#" class="action hide">Hide</a><a href="#" class="action delete">Delete</a></div></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <nav class="pagination" aria-label="Movie pages">
+          <a href="./admin-movie-2.html" aria-label="Previous page">‹</a>
+          <a href="./admin-movie.html">1</a>
+          <a href="./admin-movie-2.html">2</a>
+          <a href="./admin-movie-3.html" class="current" aria-current="page">3</a>
+          <a href="#">4</a>
+          <a href="#">5</a>
+          <a href="#">6</a>
+          <a href="#" aria-label="Next page">›</a>
+        </nav>
+      </section>
+    </main>
+  </div>
+
+  <footer>
+    <div class="footer">
+      <div class="content-footer">
+        <div class="logo-cinepop-footer">
+          <img src="../asset/icons/logo-footer.svg" alt="CinePop logo">
+          <h1>Cine<span>Pop</span></h1>
+        </div>
+        <p>Pick tonight's movie, choose your seat, and walk in with a ticket already in your pocket.</p>
+      </div>
+      <nav class="menu-1">
+        <a href="#">EXPLORE</a>
+        <a href="../public/home-page.html">Now Showing</a>
+        <a href="../public/browse-movie.html">Browse all movies</a>
+        <a href="./admin-dashboard.html">Admin dashboard</a>
+        <a href="../user/user-owened-ticket.html">Bookings</a>
+        <a href="../user/user-profile.html">Profile</a>
+      </nav>
+      <nav class="menu-2">
+        <a href="#">BOX OFFICE</a>
+        <a href="./admin-dashboard.html">Admin panel</a>
+        <a href="#">Schedules</a>
+      </nav>
+    </div>
+    <p class="copyright">© 2026 CinePop.</p>
+  </footer>
+  <div class="movie-overlay">
+    <label class="movie-backdrop" for="movie-modal-toggle" aria-label="Close add movie dialog"></label>
+    <section class="movie-dialog" role="dialog" aria-modal="true" aria-labelledby="add-movie-title">
+    <div class="movie-form">
+      <div class="movie-dialog-head">
+        <h2 id="add-movie-title"><img src="../asset/icons/icon-admin-movies.svg" alt="">Add movie</h2>
+        <label class="dialog-close" for="movie-modal-toggle" aria-label="Close dialog">×</label>
+      </div>
+      <div class="dialog-field">
+        <label for="movie-title">Title</label>
+        <input id="movie-title" name="title" type="text" placeholder="e.g. Midnight at Studio 9" required>
+      </div>
+      <div class="dialog-field">
+        <label for="movie-synopsis">Synopsis</label>
+        <textarea id="movie-synopsis" name="synopsis" maxlength="800" placeholder="A short hook customers will read on the movie card."></textarea>
+        <p class="dialog-hint">Max 800 characters.</p>
+      </div>
+      <div class="dialog-two-col">
+        <div class="dialog-field">
+          <label for="movie-duration">Duration (minutes)</label>
+          <input id="movie-duration" name="duration" type="number" min="1" placeholder="e.g. 112">
+        </div>
+        <div class="dialog-field">
+          <label for="movie-rating">Age rating</label>
+          <select id="movie-rating" name="rating">
+            <option>PG-13</option>
+            <option>PG</option>
+            <option>R</option>
+            <option>G</option>
+          </select>
+        </div>
+      </div>
+      <fieldset class="movie-categories">
+        <legend>Categories</legend>
+        <div class="category-options">
+          <label><input type="checkbox" name="category" value="Action">Action</label>
+          <label><input type="checkbox" name="category" value="Comedy">Comedy</label>
+          <label><input type="checkbox" name="category" value="Sci-Fi">Sci-Fi</label>
+          <label><input type="checkbox" name="category" value="Drama">Drama</label>
+          <label><input type="checkbox" name="category" value="Horror">Horror</label>
+          <label><input type="checkbox" name="category" value="Animation">Animation</label>
+          <label><input type="checkbox" name="category" value="Adventure">Adventure</label>
+          <label><input type="checkbox" name="category" value="Romance">Romance</label>
+          <label><input type="checkbox" name="category" value="Thriller">Thriller</label>
+          <label><input type="checkbox" name="category" value="Crime">Crime</label>
+        </div>
+      </fieldset>
+      <div class="poster-options">
+        <span class="poster-preview-label movie-dialog-label">Poster image</span>
+        <div class="poster-source">
+          <input class="poster-source-radio" type="radio" name="poster-source" id="poster-source-url" checked>
+          <label for="poster-source-url">Image URL</label>
+          <input class="poster-source-radio" type="radio" name="poster-source" id="poster-source-upload">
+          <label for="poster-source-upload">Upload image</label>
+        </div>
+        <p class="dialog-hint">The chosen image replaces the poster icon and gradient.</p>
+        <div class="poster-url-panel">
+          <div class="dialog-field">
+            <label for="poster-url">Poster image URL <span>(optional)</span></label>
+            <input id="poster-url" name="poster" type="url" placeholder="https://example.com/poster.jpg">
+          </div>
+        </div>
+        <div class="poster-upload-panel">
+          <div class="dialog-field">
+            <label for="poster-file">Upload image</label>
+            <input id="poster-file" type="file" accept="image/*">
+          </div>
+        </div>
+      </div>
+      <div>
+        <span class="poster-preview-label movie-dialog-label">Poster preview</span>
+        <div class="poster-preview">
+          <div class="poster-art"><span aria-hidden="true">▣</span></div>
+          <p><strong>Title</strong> on the selected gradient.</p>
+        </div>
+      </div>
+      <div>
+        <span class="poster-icons-label movie-dialog-label">Poster icon</span>
+        <div class="poster-icons">
+          <input class="poster-icon-radio" type="radio" name="poster-icon" id="poster-icon-1" checked><label for="poster-icon-1" aria-label="Movie icon">▣</label>
+          <input class="poster-icon-radio" type="radio" name="poster-icon" id="poster-icon-2"><label for="poster-icon-2" aria-label="Star icon">★</label>
+          <input class="poster-icon-radio" type="radio" name="poster-icon" id="poster-icon-3"><label for="poster-icon-3" aria-label="Heart icon">♥</label>
+          <input class="poster-icon-radio" type="radio" name="poster-icon" id="poster-icon-4"><label for="poster-icon-4" aria-label="Moon icon">☾</label>
+          <input class="poster-icon-radio" type="radio" name="poster-icon" id="poster-icon-5"><label for="poster-icon-5" aria-label="Music icon">♫</label>
+          <input class="poster-icon-radio" type="radio" name="poster-icon" id="poster-icon-6"><label for="poster-icon-6" aria-label="Spark icon">✦</label>
+          <input class="poster-icon-radio" type="radio" name="poster-icon" id="poster-icon-7"><label for="poster-icon-7" aria-label="Eye icon">◉</label>
+          <input class="poster-icon-radio" type="radio" name="poster-icon" id="poster-icon-8"><label for="poster-icon-8" aria-label="Face icon">☻</label>
+          <input class="poster-icon-radio" type="radio" name="poster-icon" id="poster-icon-9"><label for="poster-icon-9" aria-label="Diamond icon">◆</label>
+          <input class="poster-icon-radio" type="radio" name="poster-icon" id="poster-icon-10"><label for="poster-icon-10" aria-label="Chess icon">♟</label>
+          <input class="poster-icon-radio" type="radio" name="poster-icon" id="poster-icon-11"><label for="poster-icon-11" aria-label="Flower icon">✿</label>
+          <input class="poster-icon-radio" type="radio" name="poster-icon" id="poster-icon-12"><label for="poster-icon-12" aria-label="Lightning icon">ϟ</label>
+          <input class="poster-icon-radio" type="radio" name="poster-icon" id="poster-icon-13"><label for="poster-icon-13" aria-label="Circle icon">●</label>
+          <input class="poster-icon-radio" type="radio" name="poster-icon" id="poster-icon-14"><label for="poster-icon-14" aria-label="Triangle icon">▲</label>
+          <input class="poster-icon-radio" type="radio" name="poster-icon" id="poster-icon-15"><label for="poster-icon-15" aria-label="Mask icon">◈</label>
+          <input class="poster-icon-radio" type="radio" name="poster-icon" id="poster-icon-16"><label for="poster-icon-16" aria-label="Home icon">⌂</label>
+          <input class="poster-icon-radio" type="radio" name="poster-icon" id="poster-icon-17"><label for="poster-icon-17" aria-label="Cloud icon">☁</label>
+          <input class="poster-icon-radio" type="radio" name="poster-icon" id="poster-icon-18"><label for="poster-icon-18" aria-label="Cross icon">✚</label>
+          <input class="poster-icon-radio" type="radio" name="poster-icon" id="poster-icon-19"><label for="poster-icon-19" aria-label="Tower icon">♜</label>
+          <input class="poster-icon-radio" type="radio" name="poster-icon" id="poster-icon-20"><label for="poster-icon-20" aria-label="Anchor icon">⚓</label>
+          <input class="poster-icon-radio" type="radio" name="poster-icon" id="poster-icon-21"><label for="poster-icon-21" aria-label="Notes icon">♬</label>
+        </div>
+      </div>
+      <div>
+        <span class="poster-gradient-label movie-dialog-label">Poster gradient</span>
+        <div class="poster-gradients">
+          <input class="poster-gradient-radio" type="radio" name="poster-gradient" id="poster-gradient-1" checked><label class="gradient-swatch sunset" for="poster-gradient-1" aria-label="Sunset gradient"></label>
+          <input class="poster-gradient-radio" type="radio" name="poster-gradient" id="poster-gradient-2"><label class="gradient-swatch purple" for="poster-gradient-2" aria-label="Purple gradient"></label>
+          <input class="poster-gradient-radio" type="radio" name="poster-gradient" id="poster-gradient-3"><label class="gradient-swatch blue" for="poster-gradient-3" aria-label="Blue gradient"></label>
+          <input class="poster-gradient-radio" type="radio" name="poster-gradient" id="poster-gradient-4"><label class="gradient-swatch green" for="poster-gradient-4" aria-label="Green gradient"></label>
+          <input class="poster-gradient-radio" type="radio" name="poster-gradient" id="poster-gradient-5"><label class="gradient-swatch red" for="poster-gradient-5" aria-label="Red gradient"></label>
+          <input class="poster-gradient-radio" type="radio" name="poster-gradient" id="poster-gradient-6"><label class="gradient-swatch pink" for="poster-gradient-6" aria-label="Pink gradient"></label>
+          <input class="poster-gradient-radio" type="radio" name="poster-gradient" id="poster-gradient-7"><label class="gradient-swatch indigo" for="poster-gradient-7" aria-label="Indigo gradient"></label>
+        </div>
+      </div>
+      <label class="show-on-home"><input type="checkbox" name="visible" checked>Show on Now Showing (visible to customers)</label>
+      <div class="movie-dialog-actions">
+        <label class="cancel-movie" for="movie-modal-toggle">Cancel</label>
+        <label class="save-movie" for="movie-modal-toggle">Done</label>
+      </div>
+    </div>
+    </section>
+  </div>
+</body>
+</html>

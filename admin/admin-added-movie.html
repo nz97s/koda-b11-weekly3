@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400..800&family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../asset/css-template/css-header-footer/header.css">
+  <link rel="stylesheet" href="../asset/css-template/css-header-footer/footer.css">
+  <link rel="stylesheet" href="../asset/css-admin/admin-movie.css">
+  <title>Movies | CinePop Admin</title>
+</head>
+<body>
+  <header class="admin-header">
+    <a class="logo-cinepop" href="../public/home-page.html">
+      <img src="../asset/icons/logo-header.svg" alt="CinePop logo">
+      <h1>CinePop</h1>
+    </a>
+    <nav class="header">
+      <a href="../public/home-page.html"><img src="../asset/icons/icon-now-showing.svg" alt="">Now Showing</a>
+      <a href="../public/browse-movie.html"><img src="../asset/icons/icon-search-real.svg" alt="">Search movies</a>
+      <a href="./admin-dashboard.html" class="pill"><img src="../asset/icons/icon-admin-nav.svg" alt="">Admin panel</a>
+    </nav>
+    <details class="account-menu">
+      <summary class="account-button">
+        <span class="avatar">A</span>
+        <span class="account-text"><strong>Administrator</strong><small>ADMIN</small></span>
+        <img class="account-icon" src="../asset/icons/icon-chevron-down.svg" alt="">
+      </summary>
+      <div class="account-dropdown">
+        <a href="../user/user-profile.html"><img src="../asset/icons/icon-user-n.svg" alt="">Profile</a>
+        <a href="../auth-page/auth-login.html"><img src="../asset/icons/icon-login.svg" alt="">Log out</a>
+      </div>
+    </details>
+  </header>
+
+  <div class="admin-layout">
+    <aside class="sidebar">
+      <div class="sidebar-brand"><span>Box office</span><strong>CinePop</strong></div>
+      <nav class="side-nav" aria-label="Admin navigation">
+        <a href="./admin-dashboard.html"><img src="../asset/icons/icon-admin-dashboard-n.svg" alt="">Dashboard</a>
+        <a href="./admin-added-movie.html" class="active"><img src="../asset/icons/icon-admin-movies.svg" alt="">Movies<span class="count">51</span></a>
+        <a href="./admin-categories.html"><img src="../asset/icons/icon-admin-categories.svg" alt="">Categories<span class="count">10</span></a>
+        <a href="#"><img src="../asset/icons/icon-admin-studio-n.svg" alt="">Studios<span class="count">2</span></a>
+        <a href="#"><img src="../asset/icons/icon-admin-schedule.svg" alt="">Schedules<span class="count">38</span></a>
+        <a href="#"><img src="../asset/icons/icon-admin-promo-n.svg" alt="">Promos<span class="count">2</span></a>
+        <a href="#"><img src="../asset/icons/icon-admin-bookings.svg" alt="">Bookings<span class="count">4</span></a>
+        <a href="#"><img src="../asset/icons/icon-admin-users.svg" alt="">Users<span class="count">2</span></a>
+      </nav>
+      <p class="signed-as"><img src="../asset/icons/icon-sign-admin.svg" alt="">Signed in as admin</p>
+    </aside>
+
+    <main class="content">
+      <div class="page-head">
+        <div>
+          <h2>Movies</h2>
+          <p>Add new films to the marquee, edit their details, or hide them from customers.</p>
+        </div>
+        <a class="add-movie" href="./admin-movie.html"><span aria-hidden="true">+</span> Add movie</a>
+      </div>
+
+      <section class="movie-panel" aria-labelledby="movie-list-title">
+        <div class="panel-head">
+          <div>
+            <h3 id="movie-list-title">All movies</h3>
+            <p>51 titles in the catalog</p>
+          </div>
+        </div>
+        <div class="table-wrap">
+          <table class="movie-table">
+            <thead>
+              <tr><th scope="col">Movie</th><th scope="col">Categories</th><th scope="col">Showtimes</th><th scope="col">Actions</th></tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><div class="movie-info"><img src="../asset/images/jumbo.jpg" alt=""><div><strong>Jumbo</strong><span>PG · 1h 40m</span><span class="visibility">Visible</span></div></div></td>
+                <td><div class="tags"><span class="tag green">Animation</span><span class="tag">+1</span></div></td>
+                <td><span class="showtime none">No showtimes</span></td>
+                <td><div class="actions"><a href="./admin-created-movie.html" class="action view">View page</a><a href="#" class="action edit">Edit</a><a href="#" class="action hide">Hide</a><a href="#" class="action delete">Delete</a></div></td>
+              </tr>
+              <tr>
+                <td><div class="movie-info"><img src="../asset/images/hope.jpg" alt=""><div><strong>Hope</strong><span>PG · 1h 42m</span><span class="visibility">Visible</span></div></div></td>
+                <td><div class="tags"><span class="tag green">Sci-Fi</span><span class="tag green">Thriller</span><span class="tag">+1</span></div></td>
+                <td><span class="showtime none">No showtimes</span></td>
+                <td><div class="actions"><a href="../public/browse-movie.html" class="action view">View page</a><a href="#" class="action edit">Edit</a><a href="#" class="action hide">Hide</a><a href="#" class="action delete">Delete</a></div></td>
+              </tr>
+              <tr>
+                <td><div class="movie-info"><img src="../asset/images/harry-potter-philosophers-stone.jpg" alt=""><div><strong>Harry Potter and the Philosopher's Stone</strong><span>PG · 2h 32m</span><span class="visibility">Visible</span></div></div></td>
+                <td><div class="tags"><span class="tag green">Adventure</span><span class="tag green">Fantasy</span></div></td>
+                <td><span class="showtime upcoming">1 upcoming</span></td>
+                <td><div class="actions"><a href="../public/browse-movie.html" class="action view">View page</a><a href="#" class="action edit">Edit</a><a href="#" class="action hide">Hide</a><a href="#" class="action delete">Delete</a></div></td>
+              </tr>
+              <tr>
+                <td><div class="movie-info"><img src="../asset/images/hexed.jpg" alt=""><div><strong>Hexed</strong><span>PG · 1h 36m</span><span class="visibility">Visible</span></div></div></td>
+                <td><div class="tags"><span class="tag green">Animation</span><span class="tag green">Adventure</span><span class="tag">+1</span></div></td>
+                <td><span class="showtime upcoming">1 upcoming</span></td>
+                <td><div class="actions"><a href="../public/browse-movie.html" class="action view">View page</a><a href="#" class="action edit">Edit</a><a href="#" class="action hide">Hide</a><a href="#" class="action delete">Delete</a></div></td>
+              </tr>
+              <tr>
+                <td><div class="movie-info"><img src="../asset/images/godzilla-minus-zero.jpg" alt=""><div><strong>Godzilla Minus Zero</strong><span>R · 2h 12m</span><span class="visibility">Visible</span></div></div></td>
+                <td><div class="tags"><span class="tag green">Sci-Fi</span><span class="tag green">Horror</span></div></td>
+                <td><span class="showtime upcoming">1 upcoming</span></td>
+                <td><div class="actions"><a href="../public/browse-movie.html" class="action view">View page</a><a href="#" class="action edit">Edit</a><a href="#" class="action hide">Hide</a><a href="#" class="action delete">Delete</a></div></td>
+              </tr>
+              <tr>
+                <td><div class="movie-info"><img src="../asset/images/inherit.jpg" alt=""><div><strong>Inherit</strong><span>R · 1h 56m</span><span class="visibility">Visible</span></div></div></td>
+                <td><div class="tags"><span class="tag green">Crime</span><span class="tag green">Thriller</span></div></td>
+                <td><span class="showtime upcoming">1 upcoming</span></td>
+                <td><div class="actions"><a href="../public/browse-movie.html" class="action view">View page</a><a href="#" class="action edit">Edit</a><a href="#" class="action hide">Hide</a><a href="#" class="action delete">Delete</a></div></td>
+              </tr>
+              <tr>
+                <td><div class="movie-info"><img src="../asset/images/avengers-endgame.jpg" alt=""><div><strong>Avengers: Endgame</strong><span>PG-13 · 3h 1m</span><span class="visibility">Visible</span></div></div></td>
+                <td><div class="tags"><span class="tag green">Adventure</span><span class="tag green">Sci-Fi</span><span class="tag">+1</span></div></td>
+                <td><span class="showtime none">No showtimes</span></td>
+                <td><div class="actions"><a href="../public/browse-movie.html" class="action view">View page</a><a href="#" class="action edit">Edit</a><a href="#" class="action hide">Hide</a><a href="#" class="action delete">Delete</a></div></td>
+              </tr>
+              <tr>
+                <td><div class="movie-info"><img src="../asset/images/fantastic-4-first-steps.jpg" alt=""><div><strong>The Fantastic 4: First Steps</strong><span>PG-13 · 1h 55m</span><span class="visibility">Visible</span></div></div></td>
+                <td><div class="tags"><span class="tag green">Sci-Fi</span><span class="tag green">Adventure</span></div></td>
+                <td><span class="showtime upcoming">1 upcoming</span></td>
+                <td><div class="actions"><a href="../public/browse-movie.html" class="action view">View page</a><a href="#" class="action edit">Edit</a><a href="#" class="action hide">Hide</a><a href="#" class="action delete">Delete</a></div></td>
+              </tr>
+              <tr>
+                <td><div class="movie-info"><img src="../asset/images/ramayana-rise-of-a-legend.jpg" alt=""><div><strong>Ramayana: Rise of a Legend</strong><span>PG-13 · 2h 10m</span><span class="visibility">Visible</span></div></div></td>
+                <td><div class="tags"><span class="tag tan">Action</span><span class="tag green">Adventure</span></div></td>
+                <td><span class="showtime upcoming">1 upcoming</span></td>
+                <td><div class="actions"><a href="../public/browse-movie.html" class="action view">View page</a><a href="#" class="action edit">Edit</a><a href="#" class="action hide">Hide</a><a href="#" class="action delete">Delete</a></div></td>
+              </tr>
+              <tr>
+                <td><div class="movie-info"><img src="../asset/images/sex-and-the-single-girl.jpg" alt=""><div><strong>Sex and the Single Girl</strong><span>PG-13 · 1h 44m</span><span class="visibility">Visible</span></div></div></td>
+                <td><div class="tags"><span class="tag green">Comedy</span><span class="tag tan">Romance</span></div></td>
+                <td><span class="showtime upcoming">1 upcoming</span></td>
+                <td><div class="actions"><a href="../public/browse-movie.html" class="action view">View page</a><a href="#" class="action edit">Edit</a><a href="#" class="action hide">Hide</a><a href="#" class="action delete">Delete</a></div></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <nav class="pagination" aria-label="Movie pages">
+          <a href="./admin-movie.html" aria-label="Previous page">‹</a>
+          <a href="./admin-added-movie.html" class="current" aria-current="page">1</a>
+          <a href="./admin-movie-2.html">2</a>
+          <a href="./admin-movie-3.html">3</a>
+          <a href="#">4</a><a href="#">5</a><a href="#">6</a>
+          <a href="./admin-movie-2.html" aria-label="Next page">›</a>
+        </nav>
+      </section>
+    </main>
+  </div>
+
+  <footer>
+    <div class="footer">
+      <div class="content-footer">
+        <div class="logo-cinepop-footer">
+          <img src="../asset/icons/logo-footer.svg" alt="CinePop logo">
+          <h1>Cine<span>Pop</span></h1>
+        </div>
+        <p>Pick tonight's movie, choose your seat, and walk in with a ticket already in your pocket.</p>
+      </div>
+      <nav class="menu-1">
+        <a href="#">EXPLORE</a><a href="../public/home-page.html">Now Showing</a>
+        <a href="../public/browse-movie.html">Browse all movies</a><a href="./admin-dashboard.html">Admin dashboard</a>
+        <a href="../user/user-owened-ticket.html">Bookings</a><a href="../user/user-profile.html">Profile</a>
+      </nav>
+      <nav class="menu-2">
+        <a href="#">BOX OFFICE</a><a href="./admin-dashboard.html">Admin panel</a><a href="#">Schedules</a>
+      </nav>
+    </div>
+    <p class="copyright">© 2026 CinePop.</p>
+  </footer>
+</body>
+</html>

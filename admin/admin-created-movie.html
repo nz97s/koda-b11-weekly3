@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400..800&family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../asset/css-template/css-header-footer/header.css">
+  <link rel="stylesheet" href="../asset/css-template/css-header-footer/footer.css">
+  <link rel="stylesheet" href="../asset/css-admin/admin-movie.css">
+  <link rel="stylesheet" href="../asset/css-admin/admin-created-movie.css">
+  <title>Jumbo | CinePop</title>
+</head>
+<body>
+  <header class="admin-header">
+    <a class="logo-cinepop" href="../public/home-page.html">
+      <img src="../asset/icons/logo-header.svg" alt="CinePop logo">
+      <h1>CinePop</h1>
+    </a>
+    <nav class="header">
+      <a href="../public/home-page.html" class="now-showing"><img src="../asset/icons/icon-now-showing.svg" alt="">Now Showing</a>
+      <a href="../public/browse-movie.html"><img src="../asset/icons/icon-search-real.svg" alt="">Search movies</a>
+      <a href="./admin-dashboard.html"><img src="../asset/icons/icon-admin-nav.svg" alt="">Admin panel</a>
+    </nav>
+    <details class="account-menu">
+      <summary class="account-button">
+        <span class="avatar">A</span>
+        <span class="account-text"><strong>Administrator</strong><small>ADMIN</small></span>
+        <img class="account-icon" src="../asset/icons/icon-chevron-down.svg" alt="">
+      </summary>
+      <div class="account-dropdown">
+        <a href="../user/user-profile.html"><img src="../asset/icons/icon-user-n.svg" alt="">Profile</a>
+        <a href="../auth-page/auth-login.html"><img src="../asset/icons/icon-login.svg" alt="">Log out</a>
+      </div>
+    </details>
+  </header>
+
+  <main class="created-page">
+    <section class="movie-hero">
+      <div class="movie-poster">
+        <img src="../asset/images/jumbo.jpg" alt="Jumbo movie poster">
+        <span class="poster-rating">PG</span>
+      </div>
+      <div class="movie-details">
+        <a class="back-link" href="../public/home-page.html"><img src="../asset/icons/icon-arrow-left-sm.svg" alt="">Now Showing</a>
+        <div class="movie-genres"><span><img src="../asset/icons/icon-animation.svg" alt="">Animation</span></div>
+        <h1>Jumbo</h1>
+        <div class="movie-facts">
+          <span><img src="../asset/icons/icon-star.svg" alt="">Rated PG</span>
+          <span><img src="../asset/icons/icon-clock.svg" alt="">1h 40m</span>
+          <span><img src="../asset/icons/icon-admin-schedules.svg" alt="">0 upcoming showtimes</span>
+        </div>
+        <p class="movie-synopsis">Don, a chubby boy bullied as “Jumbo”, encounters Meri, a spirit seeking help to reunite with her troubled family of spirits. Their journey unfolds.</p>
+        <a class="browse-button" href="../public/browse-movie.html"><img src="../asset/icons/icon-search-real.svg" alt="">Browse movies</a>
+      </div>
+    </section>
+
+    <section class="showtimes-section">
+      <h2>Showtimes</h2>
+      <p class="section-note">Upcoming screenings for this film.</p>
+      <div class="empty-showtimes">
+        <img src="../asset/icons/icon-upcoming.svg" alt="">
+        <strong>No upcoming showtimes</strong>
+        <p>This movie has no scheduled screenings right now.<br>Check back soon or explore another film.</p>
+        <a href="../public/browse-movie.html"><img src="../asset/icons/icon-search-real.svg" alt="">Browse movies</a>
+      </div>
+    </section>
+
+    <section class="more-movies">
+      <h2>More on the marquee</h2>
+      <p class="section-note">Other films playing at the palace.</p>
+      <div class="movie-cards">
+        <article class="movie-card">
+          <img src="../asset/images/batman.jpg" alt="Batman: Knightfall Part 2 poster">
+          <div><h3>Batman: Knightfall Part 2: Knightquest</h3><p>1h 50m · From Rp 50.000</p><a href="../public/browse-movie.html">View film <img src="../asset/icons/icon-arrow.svg" alt=""></a></div>
+        </article>
+        <article class="movie-card">
+          <img src="../asset/images/hexed.jpg" alt="Hexed poster">
+          <div><h3>Hexed</h3><p>1h 36m · From Rp 60.000</p><a href="../public/browse-movie.html">View film <img src="../asset/icons/icon-arrow.svg" alt=""></a></div>
+        </article>
+        <article class="movie-card">
+          <img src="../asset/images/steps.jpg" alt="Steps poster">
+          <div><h3>Steps</h3><p>1h 47m · From Rp 60.000</p><a href="../public/browse-movie.html">View film <img src="../asset/icons/icon-arrow.svg" alt=""></a></div>
+        </article>
+        <article class="movie-card">
+          <img src="../asset/images/wildwood.jpg" alt="Wildwood poster">
+          <div><h3>Wildwood</h3><p>1h 45m · From Rp 60.000</p><a href="../public/browse-movie.html">View film <img src="../asset/icons/icon-arrow.svg" alt=""></a></div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer">
+      <div class="content-footer">
+        <div class="logo-cinepop-footer">
+          <img src="../asset/icons/logo-footer.svg" alt="CinePop logo">
+          <h1>Cine<span>Pop</span></h1>
+        </div>
+        <p>Pick tonight's movie, choose your seat, and walk in with a ticket already in your pocket.</p>
+      </div>
+      <nav class="menu-1">
+        <a href="#">EXPLORE</a><a href="../public/home-page.html">Now Showing</a>
+        <a href="../public/browse-movie.html">Browse all movies</a><a href="./admin-dashboard.html">Admin dashboard</a>
+        <a href="../user/user-owened-ticket.html">Bookings</a><a href="../user/user-profile.html">Profile</a>
+      </nav>
+      <nav class="menu-2">
+        <a href="#">BOX OFFICE</a><a href="./admin-dashboard.html">Admin panel</a><a href="#">Schedules</a>
+      </nav>
+    </div>
+    <p class="copyright">© 2026 CinePop.</p>
+  </footer>
+</body>
+</html>

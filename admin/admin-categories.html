@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400..800&family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../asset/css-template/css-header-footer/header.css">
+  <link rel="stylesheet" href="../asset/css-template/css-header-footer/footer.css">
+  <link rel="stylesheet" href="../asset/css-admin/admin-movie.css">
+  <link rel="stylesheet" href="../asset/css-admin/admin-dashboard.css">
+  <link rel="stylesheet" href="../asset/css-admin/admin-categories.css">
+  <title>Categories | CinePop Admin</title>
+</head>
+<body>
+  <header class="admin-header">
+    <a class="logo-cinepop" href="../public/home-page.html">
+      <img src="../asset/icons/logo-header.svg" alt="CinePop logo">
+      <h1>CinePop</h1>
+    </a>
+    <nav class="header">
+      <a href="../public/home-page.html"><img src="../asset/icons/icon-now-showing.svg" alt="">Now Showing</a>
+      <a href="../public/browse-movie.html"><img src="../asset/icons/icon-search-real.svg" alt="">Search movies</a>
+      <a href="./admin-dashboard.html" class="pill"><img src="../asset/icons/icon-admin-nav.svg" alt="">Admin panel</a>
+    </nav>
+    <details class="account-menu">
+      <summary class="account-button">
+        <span class="avatar">A</span>
+        <span class="account-text"><strong>Administrator</strong><small>ADMIN</small></span>
+        <img class="account-icon" src="../asset/icons/icon-chevron-down.svg" alt="">
+      </summary>
+      <div class="account-dropdown">
+        <a href="../user/user-profile.html"><img src="../asset/icons/icon-user-n.svg" alt="">Profile</a>
+        <a href="../auth-page/auth-login.html"><img src="../asset/icons/icon-login.svg" alt="">Log out</a>
+      </div>
+    </details>
+  </header>
+
+  <input class="category-modal-toggle" type="checkbox" id="category-modal-toggle" aria-label="Show add category dialog">
+  <div class="admin-layout categories-layout">
+    <aside class="sidebar">
+      <div class="sidebar-brand">
+        <span>Box office</span>
+        <strong>CinePop</strong>
+      </div>
+      <nav class="side-nav" aria-label="Admin navigation">
+        <a href="./admin-dashboard.html"><img src="../asset/icons/icon-admin-dashboard-n.svg" alt="">Dashboard</a>
+        <a href="./admin-movie.html"><img src="../asset/icons/icon-admin-movies.svg" alt="">Movies<span class="count">51</span></a>
+        <a href="./admin-categories.html" class="active"><img src="../asset/icons/icon-admin-categories.svg" alt="">Categories<span class="count">10</span></a>
+        <a href="#"><img src="../asset/icons/icon-admin-studio-n.svg" alt="">Studios<span class="count">2</span></a>
+        <a href="#"><img src="../asset/icons/icon-admin-schedule.svg" alt="">Schedules<span class="count">38</span></a>
+        <a href="#"><img src="../asset/icons/icon-admin-promo-n.svg" alt="">Promos<span class="count">2</span></a>
+        <a href="#"><img src="../asset/icons/icon-admin-bookings.svg" alt="">Bookings<span class="count">4</span></a>
+        <a href="#"><img src="../asset/icons/icon-admin-users.svg" alt="">Users<span class="count">2</span></a>
+      </nav>
+      <p class="signed-as"><img src="../asset/icons/icon-sign-admin.svg" alt="">Signed in as admin</p>
+    </aside>
+
+    <main class="content">
+      <div class="page-head">
+        <div>
+          <h2>Categories</h2>
+          <p>Manage and organize movie categories used across your catalog.</p>
+        </div>
+        <label class="add-movie" for="category-modal-toggle"><span aria-hidden="true">+</span> Add category</label>
+      </div>
+
+      <section class="movie-panel category-panel" aria-labelledby="category-list-title">
+        <div class="panel-head">
+          <div>
+            <h3 id="category-list-title">All categories</h3>
+            <p>10 categories</p>
+          </div>
+        </div>
+        <div class="table-wrap">
+          <table class="movie-table category-table">
+            <thead>
+              <tr>
+                <th scope="col">Category</th>
+                <th scope="col">Used by</th>
+                <th scope="col">Status</th>
+                <th scope="col">Actions</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td><span class="tag tan">Action</span></td><td><span class="tag tan">2 movies</span></td><td><span class="tag green">Active</span></td><td><div class="category-actions"><a href="#" class="action edit">✎ Edit</a><a href="#" class="action delete">Delete</a></div></td></tr>
+              <tr><td><span class="tag green">Adventure</span></td><td><span class="tag tan">24 movies</span></td><td><span class="tag green">Active</span></td><td><div class="category-actions"><a href="#" class="action edit">✎ Edit</a><a href="#" class="action delete">Delete</a></div></td></tr>
+              <tr><td><span class="tag green">Animation</span></td><td><span class="tag tan">5 movies</span></td><td><span class="tag green">Active</span></td><td><div class="category-actions"><a href="#" class="action edit">✎ Edit</a><a href="#" class="action delete">Delete</a></div></td></tr>
+              <tr><td><span class="tag green">Comedy</span></td><td><span class="tag tan">4 movies</span></td><td><span class="tag green">Active</span></td><td><div class="category-actions"><a href="#" class="action edit">✎ Edit</a><a href="#" class="action delete">Delete</a></div></td></tr>
+              <tr><td><span class="tag green">Crime</span></td><td><span class="tag tan">4 movies</span></td><td><span class="tag green">Active</span></td><td><div class="category-actions"><a href="#" class="action edit">✎ Edit</a><a href="#" class="action delete">Delete</a></div></td></tr>
+              <tr><td><span class="tag green">Drama</span></td><td><span class="tag tan">4 movies</span></td><td><span class="tag green">Active</span></td><td><div class="category-actions"><a href="#" class="action edit">✎ Edit</a><a href="#" class="action delete">Delete</a></div></td></tr>
+              <tr><td><span class="tag tan">Horror</span></td><td><span class="tag tan">3 movies</span></td><td><span class="tag green">Active</span></td><td><div class="category-actions"><a href="#" class="action edit">✎ Edit</a><a href="#" class="action delete">Delete</a></div></td></tr>
+              <tr><td><span class="tag tan">Romance</span></td><td><span class="tag tan">3 movies</span></td><td><span class="tag green">Active</span></td><td><div class="category-actions"><a href="#" class="action edit">✎ Edit</a><a href="#" class="action delete">Delete</a></div></td></tr>
+              <tr><td><span class="tag green">Sci-Fi</span></td><td><span class="tag tan">10 movies</span></td><td><span class="tag green">Active</span></td><td><div class="category-actions"><a href="#" class="action edit">✎ Edit</a><a href="#" class="action delete">Delete</a></div></td></tr>
+              <tr><td><span class="tag green">Thriller</span></td><td><span class="tag tan">15 movies</span></td><td><span class="tag green">Active</span></td><td><div class="category-actions"><a href="#" class="action edit">✎ Edit</a><a href="#" class="action delete">Delete</a></div></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <div class="category-overlay">
+    <label class="category-backdrop" for="category-modal-toggle" aria-label="Close add category dialog"></label>
+    <section class="category-dialog" role="dialog" aria-modal="true" aria-labelledby="add-category-title">
+    <div class="category-form">
+      <div class="category-dialog-head">
+        <h2 id="add-category-title"><img src="../asset/icons/icon-admin-categories.svg" alt="">Add category</h2>
+        <label class="category-close" for="category-modal-toggle" aria-label="Close dialog">x</label>
+      </div>
+      <div class="category-field">
+        <label for="category-name">Name</label>
+        <input id="category-name" name="name" type="text" maxlength="30" placeholder="e.g. Documentary" required>
+      </div>
+      <div class="category-preview-wrap">
+        <label>Preview</label>
+        <div class="category-preview">
+          <button><img src="../asset/icons/icon-tickets-new.svg" alt="">Category name</button>
+          <p>How this category looks on movie cards and filters.</p>
+        </div>
+      </div>
+      <fieldset class="category-choice">
+        <legend>Icon</legend>
+        <div class="category-icon-options">
+          <input class="category-radio" type="radio" name="category-icon" id="category-icon-1" value="▣" checked><label for="category-icon-1" aria-label="Movie icon"><img src="../asset/icons/icon-movie-b.svg" alt="movie-icon"></label>
+          <input class="category-radio" type="radio" name="category-icon" id="category-icon-2" value="◈"><label for="category-icon-2" aria-label="Diamond icon"><img src="../asset/icons/icon-action-tag.svg" alt="action-icon"></label>
+          <input class="category-radio" type="radio" name="category-icon" id="category-icon-3" value="♡"><label for="category-icon-3" aria-label="Heart icon"><img src="../asset/icons/icon-comedy.svg" alt="comedy-icon"></label>
+          <input class="category-radio" type="radio" name="category-icon" id="category-icon-4" value="◇"><label for="category-icon-4" aria-label="Outline diamond icon"><img src="../asset/icons/icon-romance.svg" alt="romance-icon"></label>
+          <input class="category-radio" type="radio" name="category-icon" id="category-icon-5" value="◉"><label for="category-icon-5" aria-label="Target icon"><img src="../asset/icons/icon-adventure.svg" alt="adventure.svg"></label>
+          <input class="category-radio" type="radio" name="category-icon" id="category-icon-6" value="☾"><label for="category-icon-6" aria-label="Moon icon"><img src="../asset/icons/icon-horror.svg" alt="horror-icon"></label>
+          <input class="category-radio" type="radio" name="category-icon" id="category-icon-7" value="☼"><label for="category-icon-7" aria-label="Sun icon"><img src="../asset/icons/icon-animation.svg" alt="anim-icon"></label>
+          <input class="category-radio" type="radio" name="category-icon" id="category-icon-8" value="◎"><label for="category-icon-8" aria-label="Circle icon"><img src="../asset/icons/icon-eye.svg" alt="eye.icon"></label>
+          <input class="category-radio" type="radio" name="category-icon" id="category-icon-9" value="▤"><label for="category-icon-9" aria-label="Books icon"><img src="../asset/icons/icon-map-tag.svg" alt="map-icon"></label>
+          <input class="category-radio" type="radio" name="category-icon" id="category-icon-10" value="♧"><label for="category-icon-10" aria-label="Leaf icon"><img src="../asset/icons/icon-home-tag.svg" alt="home-icon"></label>
+          <input class="category-radio" type="radio" name="category-icon" id="category-icon-11" value="⌕"><label for="category-icon-11" aria-label="Search icon"><img src="../asset/icons/icon-cloud-tag.svg" alt="cloud-icon"></label>
+          <input class="category-radio" type="radio" name="category-icon" id="category-icon-12" value="▧"><label for="category-icon-12" aria-label="Frames icon"><img src="../asset/icons/icon-music-tag.svg" alt="music.tag"></label>
+          <input class="category-radio" type="radio" name="category-icon" id="category-icon-13" value="▣"><label for="category-icon-13" aria-label="Screen icon"><img src="../asset/icons/icon-book-tag.svg" alt="book-icon"></label>
+          <input class="category-radio" type="radio" name="category-icon" id="category-icon-14" value="⌂"><label for="category-icon-14" aria-label="Home icon"><img src="../asset/icons/icon-search-b.svg" alt="search-icon"></label>
+          <input class="category-radio" type="radio" name="category-icon" id="category-icon-15" value="✦"><label for="category-icon-15" aria-label="Spark icon"><img src="../asset/icons/icon-medal-tag.svg" alt="medal-icon"></label>
+          <input class="category-radio" type="radio" name="category-icon" id="category-icon-16" value="♬"><label for="category-icon-16" aria-label="Music icon"><img src="../asset/icons/icon-drama.svg" alt="drama-icon"></label>
+          <input class="category-radio" type="radio" name="category-icon" id="category-icon-17" value="✿"><label for="category-icon-17" aria-label="Flower icon"><img src="../asset/icons/icon-scifi-tag.svg" alt="sci-fi-icon"></label>
+          <input class="category-radio" type="radio" name="category-icon" id="category-icon-18" value="⚓"><label for="category-icon-18" aria-label="Anchor icon"><img src="../asset/icons/icon-cam-tag.svg" alt="cam-icon"></label>
+          <input class="category-radio" type="radio" name="category-icon" id="category-icon-19" value="♜"><label for="category-icon-19" aria-label="Tower icon"><img src="../asset/icons/icon-cloud-tag.svg" alt="clock-icon"></label>
+          <input class="category-radio" type="radio" name="category-icon" id="category-icon-20" value="✚"><label for="category-icon-20" aria-label="Cross icon"><img src="../asset/icons/icon-headphone-tag.svg" alt="headphone-icon"></label>
+          <input class="category-radio" type="radio" name="category-icon" id="category-icon-21" value="⚒"><label for="category-icon-21" aria-label="Tools icon"><img src="../asset/icons/icon-thriller.svg" alt="thriller-icon"></label>
+          <input class="category-radio" type="radio" name="category-icon" id="category-icon-22" value="☁"><label for="category-icon-22" aria-label="Cloud icon"><img src="../asset/icons/icon-anchor.svg" alt="anchor-icon"></label>
+          <input class="category-radio" type="radio" name="category-icon" id="category-icon-23" value="☻"><label for="category-icon-23" aria-label="Face icon"><img src="../asset/icons/icon-anime.svg" alt="anime-icon"></label>
+          <input class="category-radio" type="radio" name="category-icon" id="category-icon-24" value="△"><label for="category-icon-24" aria-label="Triangle icon"><img src="../asset/icons/icon-live.svg" alt="live.svg"></label>
+        </div>
+      </fieldset>
+      <fieldset class="category-choice">
+        <legend>Color</legend>
+        <div class="category-color-options">
+          <input class="category-radio" type="radio" name="category-color" id="category-color-1" value="neutral" checked><label class="category-swatch neutral" for="category-color-1" aria-label="Warm gray"></label>
+          <input class="category-radio" type="radio" name="category-color" id="category-color-2" value="tan"><label class="category-swatch tan" for="category-color-2" aria-label="Tan"></label>
+          <input class="category-radio" type="radio" name="category-color" id="category-color-3" value="sage"><label class="category-swatch sage" for="category-color-3" aria-label="Sage"></label>
+          <input class="category-radio" type="radio" name="category-color" id="category-color-4" value="blue"><label class="category-swatch blue" for="category-color-4" aria-label="Blue gray"></label>
+          <input class="category-radio" type="radio" name="category-color" id="category-color-5" value="green"><label class="category-swatch green" for="category-color-5" aria-label="Green"></label>
+          <input class="category-radio" type="radio" name="category-color" id="category-color-6" value="gray"><label class="category-swatch gray" for="category-color-6" aria-label="Gray"></label>
+          <input class="category-radio" type="radio" name="category-color" id="category-color-7" value="rose"><label class="category-swatch rose" for="category-color-7" aria-label="Rose"></label>
+          <input class="category-radio" type="radio" name="category-color" id="category-color-8" value="coral"><label class="category-swatch coral" for="category-color-8" aria-label="Coral"></label>
+          <input class="category-radio" type="radio" name="category-color" id="category-color-9" value="brown"><label class="category-swatch brown" for="category-color-9" aria-label="Brown"></label>
+          <input class="category-radio" type="radio" name="category-color" id="category-color-10" value="sand"><label class="category-swatch sand" for="category-color-10" aria-label="Sand"></label>
+        </div>
+      </fieldset>
+      <div class="category-dialog-actions">
+        <label class="category-cancel" for="category-modal-toggle">Cancel</label>
+        <label class="category-save" for="category-modal-toggle">Add category</label>
+      </div>
+    </div>
+    </section>
+  </div>
+
+  <footer>
+    <div class="footer">
+      <div class="content-footer">
+        <div class="logo-cinepop-footer">
+          <img src="../asset/icons/logo-footer.svg" alt="CinePop logo">
+          <h1>Cine<span>Pop</span></h1>
+        </div>
+        <p>Pick tonight's movie, choose your seat, and walk in with a ticket already in your pocket.</p>
+      </div>
+      <nav class="menu-1">
+        <a href="#">EXPLORE</a><a href="../public/home-page.html">Now Showing</a>
+        <a href="../public/browse-movie.html">Browse all movies</a><a href="./admin-dashboard.html">Admin dashboard</a>
+        <a href="../user/user-owened-ticket.html">Bookings</a><a href="../user/user-profile.html">Profile</a>
+      </nav>
+      <nav class="menu-2">
+        <a href="#">BOX OFFICE</a><a href="./admin-dashboard.html">Admin panel</a><a href="#">Schedules</a>
+      </nav>
+    </div>
+    <p class="copyright">© 2026 CinePop.</p>
+  </footer>
+</body>
+</html>
