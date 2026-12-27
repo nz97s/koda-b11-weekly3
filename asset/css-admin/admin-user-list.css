@@ -1,0 +1,267 @@
+﻿.admin-layout.users-layout {
+  min-height: 0;
+  gap: 9px;
+  padding: 0 15px 22px;
+}
+
+.content {
+  gap: 8px;
+}
+
+.user-panel {
+  padding: 8px 8px 6px;
+}
+
+.user-panel .panel-head {
+  margin-bottom: 4px;
+}
+
+.user-table th:nth-child(1) { width: 28%; }
+.user-table th:nth-child(2) { width: 15%; }
+.user-table th:nth-child(3) { width: 19%; }
+.user-table th:nth-child(4) { width: 18%; }
+.user-table th:nth-child(5) { width: 20%; }
+
+.user-table td {
+  height: 34px;
+  padding: 1px 4px;
+  background: #D9D3C7;
+  font-size: 6px;
+  vertical-align: middle;
+}
+
+.user-table tbody tr:hover td {
+  background: #D2CCBF;
+}
+
+.user-table tbody td:first-child {
+  border-radius: 4px 0 0 4px;
+}
+
+.user-table tbody td:nth-child(3) {
+  font-weight: 600;
+}
+.user-table tbody td:last-child {
+  border-radius: 0 4px 4px 0;
+}
+
+.user-info {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  min-width: 0;
+}
+
+.user-avatar {
+  display: grid;
+  place-items: center;
+  flex: 0 0 16px;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  font-size: 6px;
+  font-weight: 700;
+}
+
+.user-avatar.admin {
+  color: #3F4E4F;
+  background-color: #DCD7C9;
+}
+
+.user-avatar.customer {
+  background-color: #A27B5C;
+  color: #2C3639;
+}
+
+.user-table .stack {
+  min-width: 0;
+}
+
+.user-table .stack strong,
+.user-table .stack span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.user-table .stack strong {
+  font-size: 6px;
+  line-height: 8px;
+}
+
+.user-table .stack span {
+  margin-top: 0.5px;
+  color: #6F7570;
+  font-size: 5px;
+  line-height: 7px;
+}
+
+.user-table .tag.role {
+  display: inline-flex;
+  align-items: center;
+  gap: 3px;
+  padding: 1px 6px;
+  border-radius: 999px;
+  font-size: 5px;
+  font-weight: 500;
+  line-height: 8px;
+}
+
+.user-table .tag.role img {
+  width: 6px;
+  height: 6px;
+}
+
+.user-table .tag.role.admin {
+  background: #2C3639;
+  color: #DCD7C9;
+}
+
+.user-table .tag.role.customer {
+  background: #D9C8B5;
+  color: #6F523A;
+}
+
+.user-table .muted {
+  color: #6F7570;
+}
+
+.user-table .spend {
+  font-weight: 600;
+}
+
+@media (min-width: 700px) {
+  .admin-layout.users-layout {
+    gap: 27px;
+    padding: 30px 48px 76px;
+  }
+
+  .content {
+    gap: 27px;
+  }
+
+  .user-panel {
+    padding: 14px 22px 28px;
+    border-radius: 16px;
+  }
+
+  .user-panel .panel-head {
+    margin-bottom: 22px;
+  }
+
+  .user-table th {
+    height: 42px;
+    padding: 0 13px;
+    font-size: 11px;
+    letter-spacing: 1.2px;
+  }
+
+  .user-table th:first-child {
+    border-radius: 10px 0 0 10px;
+  }
+
+  .user-table th:last-child {
+    border-radius: 0 10px 10px 0;
+  }
+
+  .user-table td {
+    height: 70px;
+    padding: 8px 13px;
+    font-size: 14px;
+  }
+
+  .user-table tbody td:first-child {
+    border-radius: 10px 0 0 10px;
+  }
+
+  .user-table tbody td:last-child {
+    border-radius: 0 10px 10px 0;
+  }
+
+  .user-info {
+    gap: 12px;
+  }
+
+  .user-avatar {
+    flex-basis: 36px;
+    width: 36px;
+    height: 36px;
+    font-size: 13px;
+  }
+
+  .user-table .stack strong {
+    font-size: 14px;
+    line-height: 20px;
+  }
+
+  .user-table .stack span {
+    margin-top: 2px;
+    font-size: 12px;
+    line-height: 16px;
+  }
+
+  .user-table .tag.role {
+    gap: 6px;
+    padding: 4px 10px;
+    font-size: 12px;
+    line-height: 18px;
+  }
+
+  .user-table .tag.role img {
+    width: 12px;
+    height: 12px;
+  }
+}
+
+.admin-header .account-button {
+  height: 44px;
+  padding: 7px 14px 7px 8px;
+}
+
+.admin-header .avatar {
+  width: 34px;
+  height: 34px;
+  flex-basis: 34px;
+  font-size: 13.1px;
+}
+
+.admin-header .account-icon {
+  width: 16px;
+  flex: 0 1 16px;
+  margin-left: auto;
+}
+
+.admin-header .account-dropdown {
+  width: 322px;
+  padding: 16px;
+  border-radius: 16px;
+}
+
+.admin-header .account-dropdown > a {
+  height: 44px;
+  gap: 14px;
+  padding: 0 12px;
+  font-size: 18px;
+}
+
+.admin-header .account-dropdown > a img {
+  width: 11px;
+  height: 11px;
+}
+
+@media (max-width: 820px) {
+  .admin-layout.users-layout {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 27px;
+    padding: 24px 20px 48px;
+  }
+
+  .user-panel {
+    overflow-x: auto;
+  }
+
+  .user-table {
+    min-width: 680px;
+  }
+}

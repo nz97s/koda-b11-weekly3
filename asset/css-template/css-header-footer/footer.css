@@ -47,13 +47,13 @@ div.content-footer > p {
   color: #C1C4BC;
 }
 
-.footer > nav.menu-1,nav.menu-2 {
+.footer > nav.menu {
   display: flex;
   flex-direction: column;
   gap: 10px;
 }
 
-nav.menu-1 > a ,nav.menu-2 > a {
+nav.menu > a {
   text-decoration: none;
   color: #C1C4BC;
   font-family: 'Space Grotesk',bold;

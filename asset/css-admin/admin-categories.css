@@ -531,6 +531,10 @@
   font-size: 14px;
 }
 
+.category-table td span.tag img {
+  gap: 5px;
+}
+
 .category-table tbody tr:hover td {
   background: #D2CCBF;
 }

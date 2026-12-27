@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400..800&family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../asset/css-template/css-header-footer/header.css">
+  <link rel="stylesheet" href="../asset/css-template/css-header-footer/footer.css">
+  <link rel="stylesheet" href="../asset/css-admin/admin-movie.css">
+  <link rel="stylesheet" href="../asset/css-admin/admin-dashboard.css">
+  <link rel="stylesheet" href="../asset/css-admin/admin-user-list.css">
+  <title>Users | CinePop Admin</title>
+</head>
+<body>
+  <header class="admin-header">
+  <a class="logo-cinepop" href="../public/home-page.html">
+      <img src="../asset/icons/logo-header.svg" alt="CinePop logo">
+      <h1>CinePop</h1>
+  </a>
+    <nav class="header">
+      <a href="../public/home-page.html"><img src="../asset/icons/icon-now-showing.svg" alt="">Now Showing</a>
+      <a href="../public/browse-movie.html"><img src="../asset/icons/icon-search-real.svg" alt="">Search movies</a>
+      <a href="./admin-dashboard.html" class="pill"><img src="../asset/icons/icon-admin-nav.svg" alt="">Admin panel</a>
+    </nav>
+    <details class="account-menu">
+      <summary class="account-button">
+        <span class="avatar">A</span>
+        <span class="account-text"><strong>Administrator</strong><small>ADMIN</small></span>
+        <img class="account-icon" src="../asset/icons/icon-chevron-down.svg" alt="">
+      </summary>
+      <div class="account-dropdown">
+        <a href="../user/user-profile.html"><img src="../asset/icons/icon-user-n.svg" alt="">Profile</a>
+        <a href="../auth-page/auth-login.html"><img src="../asset/icons/icon-login.svg" alt="">Log out</a>
+      </div>
+    </details>
+  </header>
+
+  <div class="admin-layout users-layout">
+    <aside class="sidebar">
+      <div class="sidebar-brand">
+        <span>Box office</span>
+        <strong>CinePop</strong>
+      </div>
+      <nav class="side-nav" aria-label="Admin navigation">
+        <a href="./admin-dashboard.html"><img src="../asset/icons/icon-admin-dashboard-n.svg" alt="">Dashboard</a>
+        <a href="./admin-movie.html"><img src="../asset/icons/icon-admin-movies.svg" alt="">Movies<span class="count">51</span></a>
+        <a href="./admin-categories.html"><img src="../asset/icons/icon-admin-categories.svg" alt="">Categories<span class="count">10</span></a>
+        <a href="./admin-manage-studio.html"><img src="../asset/icons/icon-admin-studio-n.svg" alt="">Studios<span class="count">2</span></a>
+        <a href="#"><img src="../asset/icons/icon-admin-schedule.svg" alt="">Schedules<span class="count">38</span></a>
+        <a href="#"><img src="../asset/icons/icon-admin-promo-n.svg" alt="">Promos<span class="count">2</span></a>
+        <a href="#"><img src="../asset/icons/icon-admin-bookings.svg" alt="">Bookings<span class="count">4</span></a>
+        <a href="./admin-user-list.html" class="active"><img src="../asset/icons/icon-admin-users.svg" alt="">Users<span class="count">2</span></a>
+      </nav>
+      <p class="signed-as"><img src="../asset/icons/icon-sign-admin.svg" alt="">Signed in as admin</p>
+    </aside>
+
+    <main class="content">
+      <div class="page-head">
+        <div>
+          <h2>Users</h2>
+          <p>Accounts registered in this browser. Passwords are stored as hashes and are never shown here.</p>
+        </div>
+      </div>
+
+      <section class="movie-panel user-panel" aria-labelledby="user-list-title">
+        <div class="panel-head">
+          <div>
+            <h3 id="user-list-title">All accounts</h3>
+            <p>2 accounts · 1 customer · 1 admin</p>
+          </div>
+        </div>
+        <div class="table-wrap">
+          <table class="movie-table user-table">
+            <thead>
+              <tr>
+                <th scope="col">User</th>
+                <th scope="col">Role</th>
+                <th scope="col">Joined</th>
+                <th scope="col">Bookings</th>
+                <th scope="col">Confirmed spend</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>
+                  <div class="user-info">
+                    <span class="user-avatar admin">A</span>
+                    <div class="stack">
+                      <strong>Administrator(you)</strong>
+                      <span>admin@cinepop.net</span>
+                    </div>
+                  </div>
+                </td>
+                <td><span class="tag role admin"><img src="../asset/icons/icon-sign-admin.svg" alt="">Admin</span></td>
+                <td>Thu, 17 Dec 2026</td>
+                <td><span class="muted">No bookings yet</span></td>
+                <td class="spend">Rp 0</td>
+              </tr>
+              <tr>
+                <td>
+                  <div class="user-info">
+                    <span class="user-avatar customer">B</span>
+                    <div class="stack">
+                      <strong>Bruce</strong>
+                      <span>bruce@cinepop.net</span>
+                    </div>
+                  </div>
+                </td>
+                <td><span class="tag role customer"><img src="../asset/icons/icon-user-n.svg" alt="">Customer</span></td>
+                <td>Thu, 17 Dec 2026</td>
+                <td>
+                  <div class="stack">
+                    <strong>4 bookings</strong>
+                    <span>4 confirmed · 6 seats</span>
+                  </div>
+                </td>
+                <td class="spend">Rp 352.000</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+  </div>
+  
+  <footer>
+    <div class="footer">
+      <div class="content-footer">
+        <div class="logo-cinepop-footer">
+          <img src="../asset/icons/logo-footer.svg" alt="CinePop logo">
+          <h1>Cine<span>Pop</span></h1>
+        </div>
+        <p>Pick tonight's movie, choose your seat, and walk in with a ticket already in your pocket.</p>
+      </div>
+      <nav class="menu">
+        <a href="#">EXPLORE</a>
+        <a href="../public/home-page.html">Now Showing</a>
+        <a href="../public/browse-movie.html">Browse all movies</a>
+        <a href="./admin-dashboard.html">Admin dashboard</a>
+        <a href="../user/user-owened-ticket.html">Bookings</a>
+        <a href="../user/user-profile.html">Profile</a>
+      </nav>
+      <nav class="menu">
+        <a href="#">BOX OFFICE</a>
+        <a href="./admin-dashboard.html">Admin panel</a>
+        <a href="#">Schedules</a>
+      </nav>
+    </div>
+    <p class="copyright">© 2026 CinePop.</p>
+  </footer>
+</body>
+</html>
