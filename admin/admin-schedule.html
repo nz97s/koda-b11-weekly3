@@ -1,0 +1,759 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400..800&family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <script src="https://cdn.jsdelivr.net/npm/jquery@4.1.0/dist/jquery.min.js"></script>
+  <style type="text/tailwindcss">
+    @theme {
+      --color-ink: #2C3639;
+      --color-ink-soft: #3F4E4F;
+      --color-night: #20282A;
+      --color-cream: #DCD7C9;
+      --color-cream-row: #D9D3C7;
+      --color-cream-hover: #D2CCBF;
+      --color-cream-field: #E4E0D6;
+      --color-stone: #C9C2B3;
+      --color-muted: #C1C4BC;
+      --color-grey: #6F7570;
+      --color-accent: #A27B5C;
+      --color-danger: #A64E3D;
+      --color-danger-text: #FFF7E8;
+      --font-display: "Baloo 2", sans-serif;
+      --font-body: "Space Grotesk", sans-serif;
+    }
+
+    body {
+      @apply m-0 bg-ink font-body text-cream;
+    }
+
+    /* ---------- Header ---------- */
+    .admin-header {
+      @apply box-border flex h-[100px] items-center gap-2 border-b border-[#DCD7C929] bg-[#2C3639F7] px-12 text-muted;
+    }
+    .admin-header .logo-cinepop {
+      @apply ml-0 flex items-center gap-[19px] font-display font-bold text-cream;
+    }
+    .admin-header .logo-cinepop img {
+      @apply size-10;
+    }
+    .admin-header .logo-cinepop h1 {
+      @apply m-0 text-2xl leading-none;
+    }
+    .admin-header nav.header {
+      @apply ml-auto flex items-center justify-end gap-[18px];
+    }
+    .admin-header nav.header a {
+      @apply flex h-auto min-w-0 items-center gap-[10px] rounded-full px-0 text-[15px] font-bold text-muted no-underline;
+    }
+    .admin-header nav.header a img {
+      @apply size-[15px];
+    }
+    .admin-header nav.header a.pill {
+      @apply box-border h-11 min-w-[141px] border border-accent bg-[#DCD7C90F] px-3.5 text-cream;
+    }
+    .admin-header nav.header a.pill img {
+      @apply brightness-0 invert opacity-75;
+    }
+
+    .admin-header .account-menu {
+      @apply relative ml-0;
+    }
+    .admin-header .account-button {
+      @apply box-border flex h-11 w-[168px] list-none items-center gap-3 rounded-[32px] border border-accent bg-[#A27B5C42] py-0 pr-3.5 pl-2 text-cream;
+    }
+    .admin-header .account-button::-webkit-details-marker {
+      @apply hidden;
+    }
+    .admin-header .avatar {
+      @apply grid size-[34px] shrink-0 place-items-center rounded-full bg-accent text-center text-[13.1px] leading-none font-bold text-night;
+    }
+    .admin-header .account-text {
+      @apply flex flex-col text-left font-semibold;
+    }
+    .admin-header .account-text strong {
+      @apply text-[14px];
+    }
+    .admin-header .account-text small {
+      @apply mt-[3px] text-[9px] tracking-[1.5px] text-muted;
+    }
+    .admin-header .account-icon {
+      @apply ml-auto w-4;
+    }
+    .admin-header .account-menu[open] .account-icon {
+      transform: rotate(180deg);
+    }
+    .admin-header .account-dropdown {
+      @apply absolute top-[72px] right-0 z-10 box-border flex w-[322px] flex-col gap-1 rounded-2xl border border-[#A27B5C42] bg-night p-4;
+    }
+    .admin-header .account-dropdown a {
+      @apply flex h-11 items-center gap-3.5 rounded-lg px-3 text-lg text-cream no-underline;
+    }
+    .admin-header .account-dropdown a img {
+      @apply size-5;
+    }
+
+    /* ---------- Layout ---------- */
+    .dashboard {
+      @apply flex items-start gap-[27px] px-12 pt-[30px] pb-[76px];
+    }
+    .content {
+      @apply flex min-w-0 flex-1 flex-col gap-[27px];
+    }
+
+    .sidebar {
+      @apply sticky top-[30px] box-border flex-[0_0_255px] rounded-2xl bg-ink-soft pt-5 pr-4 pb-0 pl-[19px];
+    }
+    .sidebar-brand {
+      @apply pl-4;
+    }
+    .sidebar-brand span {
+      @apply block text-[11px] leading-[14px] font-medium tracking-[1.6px] text-muted uppercase;
+    }
+    .sidebar-brand strong {
+      @apply mt-3.5 block pb-5 font-display text-xl leading-7 font-bold text-cream;
+    }
+    .side-nav {
+      @apply flex flex-col gap-0.5;
+    }
+    .side-nav a {
+      @apply flex h-[47px] items-center gap-2.5 rounded-xl pr-[17px] pl-4 text-sm text-muted no-underline transition-colors duration-150;
+    }
+    .side-nav a img {
+      @apply size-[15px];
+    }
+    .side-nav a:hover {
+      @apply bg-[#DCD7C91A] text-cream;
+    }
+    .side-nav .count {
+      @apply ml-auto rounded-full bg-[#DCD7C91F] px-[7px] text-[11px] leading-[17px] text-muted;
+    }
+    .side-nav a.active,
+    .side-nav a.active:hover {
+      @apply bg-accent font-semibold text-night;
+    }
+    .side-nav a.active .count {
+      @apply bg-[#20282A33] text-night;
+    }
+    .signed-as {
+      @apply m-0 mt-3 flex items-center gap-2 border-t border-[#DCD7C929] pt-3.5 pr-0 pb-8 pl-4 text-xs text-muted;
+    }
+    .signed-as img {
+      @apply size-3;
+    }
+
+    /* ---------- Page head ---------- */
+    .page-head {
+      @apply flex items-end justify-between gap-4;
+    }
+    .page-head h2 {
+      @apply m-0 font-display text-4xl leading-[1.2] font-bold text-cream;
+    }
+    .page-head p {
+      @apply m-0 mt-1 text-[15px] leading-5 text-muted;
+    }
+    .page-actions {
+      @apply -mb-2.5 flex gap-3.5;
+    }
+    .btn {
+      @apply inline-flex h-[38px] items-center gap-2 rounded-full px-[18px] text-sm font-semibold no-underline transition-[filter] duration-150;
+    }
+    .btn:hover {
+      filter: brightness(1.08);
+    }
+    .btn-accent {
+      @apply bg-accent text-night;
+    }
+
+    /* ---------- Panel ---------- */
+    .panel {
+      @apply rounded-2xl bg-cream px-[22px] pt-3.5 pb-7 text-ink;
+    }
+    .panel-head {
+      @apply m-0;
+    }
+    .filters {
+      @apply flex flex-wrap items-end gap-2;
+    }
+    .filters label {
+      @apply flex flex-1 flex-col gap-1 text-[11px] font-medium tracking-[1.2px] text-grey uppercase;
+    }
+    .filters select,
+    .filters input[type="date"] {
+      @apply box-border h-8 w-full rounded-lg border border-stone bg-cream-field px-2.5 font-body text-sm font-normal tracking-normal text-ink normal-case;
+    }
+    .filters .reset {
+      @apply inline-flex h-8 items-center gap-1.5 rounded-lg border border-stone bg-cream-field px-3 text-sm font-semibold tracking-normal text-ink no-underline normal-case;
+    }
+    .filters .reset img {
+      @apply size-3.5 invert;
+    }
+
+    /* ---------- Table ---------- */
+    .table-wrap {
+      @apply mt-4 overflow-x-auto;
+    }
+    .schedules {
+      @apply w-full table-fixed border-separate border-spacing-x-0 border-spacing-y-0.5 text-sm;
+    }
+    .schedules th {
+      @apply h-9 bg-stone px-3.5 text-left text-[11px] font-medium tracking-[1.2px] text-grey uppercase;
+    }
+    .schedules th:first-child {
+      @apply rounded-l-[10px];
+    }
+    .schedules th:last-child {
+      @apply rounded-r-[10px];
+    }
+    .schedules td {
+      @apply bg-cream-row px-3.5 py-2 align-middle;
+    }
+    .schedules th:nth-child(1),
+    .schedules td:nth-child(1) {
+      @apply w-[30%];
+    }
+    .schedules th:nth-child(2),
+    .schedules td:nth-child(2) {
+      @apply w-[28%];
+    }
+    .schedules th:nth-child(3),
+    .schedules td:nth-child(3) {
+      @apply w-[18%];
+    }
+    .schedules tbody tr:hover td {
+      @apply bg-cream-hover;
+    }
+    .schedules td:first-child {
+      @apply rounded-l-[10px];
+    }
+    .schedules td:last-child {
+      @apply rounded-r-[10px];
+    }
+
+    .movie {
+      @apply flex items-center gap-2.5;
+    }
+    .movie img {
+      @apply h-[51px] w-[34px] flex-none rounded-lg object-cover;
+    }
+    .movie div {
+      @apply flex min-w-0 flex-col;
+    }
+    .movie strong {
+      @apply truncate text-sm leading-5 font-semibold;
+    }
+    .movie span {
+      @apply mt-0.5 text-xs leading-4 text-grey;
+    }
+    .stack {
+      @apply flex flex-col;
+    }
+    .stack strong {
+      @apply text-sm leading-5 font-semibold;
+    }
+    .stack span {
+      @apply mt-0.5 text-xs leading-4 text-grey;
+    }
+    .occupancy {
+      @apply flex items-center gap-2 text-xs text-grey;
+    }
+    .bar {
+      @apply h-1.5 max-w-[78px] flex-1 rounded-full bg-stone;
+    }
+    .bar i {
+      @apply block h-full rounded-full bg-accent;
+    }
+    .actions {
+      @apply flex flex-wrap gap-2;
+    }
+    .action {
+      @apply inline-flex min-h-8 cursor-pointer items-center gap-1.5 rounded-full px-3 text-xs leading-4 no-underline transition-[filter] duration-150;
+    }
+    .action img,
+    .action svg {
+      @apply size-3.5;
+    }
+    .action svg {
+      fill: none;
+      stroke: #2C3639;
+      stroke-width: 1.2;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+    .action:hover {
+      filter: brightness(0.94);
+    }
+    .action.edit {
+      @apply bg-stone text-ink;
+    }
+    .action.delete {
+      @apply bg-danger text-danger-text;
+    }
+    .action.delete img {
+      @apply brightness-0 invert;
+    }
+
+    /* ---------- Pagination ---------- */
+    .pagination {
+      @apply mt-4 flex justify-center gap-2;
+    }
+    .pagination a {
+      @apply grid size-8 place-items-center rounded-full bg-cream-field text-sm text-ink no-underline;
+    }
+    .pagination a img {
+      @apply size-3.5;
+    }
+    .pagination a:hover {
+      @apply bg-stone;
+    }
+    .pagination a.current,
+    .pagination a.current:hover {
+      @apply bg-accent text-night;
+    }
+
+    /* ---------- Add showtime dialog ---------- */
+    .showtime-dialog-state {
+      @apply absolute m-[-1px] size-px overflow-hidden whitespace-nowrap;
+      clip-path: inset(50%);
+    }
+    .showtime-overlay {
+      @apply fixed inset-0 z-20 box-border hidden items-center justify-center p-5;
+    }
+    #showtime-dialog-add:checked ~ .showtime-overlay {
+      @apply flex;
+    }
+    .showtime-backdrop {
+      @apply absolute inset-0 block bg-[#182124D9];
+    }
+    .showtime-dialog {
+      @apply relative z-10 max-h-[calc(100vh-40px)] w-[min(560px,calc(100vw-40px))] box-border overflow-y-auto rounded-2xl bg-cream p-6 text-sm text-ink shadow-[0_16px_40px_#00000040];
+    }
+    .showtime-form {
+      @apply flex flex-col gap-4;
+    }
+    .showtime-dialog-head,
+    .showtime-actions-bar {
+      @apply flex items-center justify-between;
+    }
+    .showtime-dialog-head h2 {
+      @apply m-0 flex items-center gap-2.5 font-display text-xl leading-7 font-semibold;
+    }
+    .showtime-dialog-head h2 svg {
+      @apply size-5;
+      fill: none;
+      stroke: #4E5B5B;
+      stroke-width: 1.3;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+    .showtime-close {
+      @apply grid size-7 cursor-pointer place-items-center rounded-full bg-stone text-lg leading-none text-[#555A55];
+    }
+    .showtime-field {
+      @apply flex min-w-0 flex-col gap-2;
+    }
+    .showtime-field label {
+      @apply flex items-center gap-1 text-xs leading-4 font-medium text-[#4F5B5B];
+    }
+    .showtime-field input,
+    .showtime-field select {
+      @apply box-border h-11 w-full rounded-lg border border-[#CBC5B7] bg-[#EEE9DD] px-3 text-sm text-ink outline-none;
+    }
+    .showtime-field input:focus,
+    .showtime-field select:focus {
+      @apply border-accent shadow-[0_0_0_1px_#A27B5C40];
+    }
+    .showtime-field input::-webkit-outer-spin-button,
+    .showtime-field input::-webkit-inner-spin-button {
+      @apply m-0 appearance-none;
+    }
+    .showtime-field input[type="number"] {
+      appearance: textfield;
+    }
+    .showtime-field-row {
+      @apply grid grid-cols-2 gap-4;
+    }
+    .showtime-hint {
+      @apply m-0 text-xs leading-4 text-grey;
+    }
+    .showtime-actions-bar {
+      @apply justify-end gap-2.5;
+    }
+    .showtime-actions-bar button {
+      @apply inline-flex min-h-9 cursor-pointer items-center justify-center gap-1.5 rounded-full border-0 px-3.5 text-[13px] font-semibold whitespace-nowrap;
+    }
+    .showtime-cancel {
+      @apply bg-stone text-ink;
+    }
+    .showtime-save {
+      @apply bg-accent text-night;
+    }
+    .showtime-save svg {
+      @apply size-3.5;
+      fill: none;
+      stroke: #20282A;
+      stroke-width: 1.3;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    /* ---------- Delete showtime dialog ---------- */
+    #delete-dialog-open:checked ~ .showtime-overlay {
+      @apply flex;
+    }
+    .showtime-dialog.is-confirm {
+      @apply w-[min(400px,calc(100vw-40px))];
+    }
+    .showtime-dialog.is-confirm .showtime-dialog-head h2 svg {
+      @apply size-[22px];
+    }
+    .showtime-confirm-text {
+      @apply m-0 my-4 text-sm leading-5 text-ink;
+    }
+    .showtime-actions-bar.is-centered {
+      @apply justify-center;
+    }
+    .showtime-confirm-delete {
+      @apply bg-danger text-danger-text;
+    }
+
+    /* ---------- Footer ---------- */
+    footer {
+      @apply border-t border-[#DCD7C929] bg-night;
+    }
+    footer .footer {
+      @apply mx-12 grid grid-cols-[2.3fr_1fr_1fr] justify-items-start gap-[30px] border-b border-[#DCD7C929] pt-12 pb-[22px];
+    }
+    footer .content-footer {
+      @apply flex flex-col;
+    }
+    footer .logo-cinepop-footer {
+      @apply flex items-center gap-2.5 font-display font-bold text-cream;
+    }
+    footer .logo-cinepop-footer img {
+      @apply size-[38px];
+    }
+    footer .logo-cinepop-footer h1 {
+      @apply m-0 text-2xl leading-[38px];
+    }
+    footer .logo-cinepop-footer h1 span {
+      @apply text-[#D9C8B5];
+    }
+    footer .content-footer p {
+      @apply m-0 mt-[18px] w-[min(344.79px,100%)] text-[14.1px] leading-6 text-muted;
+    }
+    footer .menu {
+      @apply flex flex-col gap-[11px];
+    }
+    footer .menu a {
+      @apply text-[15px] leading-6 font-normal text-muted no-underline;
+    }
+    footer .menu a:first-child {
+      @apply text-xs tracking-[1.2px] text-[#9DA5A0];
+    }
+    footer .copyright {
+      @apply m-0 mx-12 pt-4 pb-[30px] text-[12.5px] text-[#9DA5A0];
+    }
+
+    /* ---------- Responsive ---------- */
+    @media (max-width: 820px) {
+      .dashboard {
+        @apply flex-col px-5 pt-6 pb-12;
+      }
+      .sidebar {
+        @apply static w-full flex-none;
+      }
+      .admin-header {
+        @apply px-5;
+      }
+      .admin-header nav.header a:not(.pill) {
+        @apply hidden;
+      }
+      .page-head {
+        @apply flex-col items-start;
+      }
+      .page-actions {
+        @apply mb-0;
+      }
+      .schedules {
+        @apply min-w-[760px];
+      }
+      footer .footer {
+        @apply mx-5 grid-cols-1;
+      }
+      footer .copyright {
+        @apply mx-5;
+      }
+    }
+
+    @media (max-width: 520px) {
+      .admin-header .logo-cinepop h1,
+      .admin-header .account-text {
+        @apply hidden;
+      }
+    }
+  </style>
+  <title>Admin Schedule</title>
+</head>
+<body>
+
+  <div class="dashboard">
+    <aside class="sidebar">
+      <div class="sidebar-brand">
+        <span>Box office</span>
+        <strong>CinePop</strong>
+      </div>
+      <nav class="side-nav">
+        <a href="./admin-dashboard.html"><img src="../asset/icons/icon-admin-dashboard-n.svg" alt="">Dashboard</a>
+        <a href="./admin-movie.html"><img src="../asset/icons/icon-admin-movies.svg" alt="">Movies<span class="count">50</span></a>
+        <a href="./admin-categories.html"><img src="../asset/icons/icon-admin-categories.svg" alt="">Categories<span class="count">10</span></a>
+        <a href="./admin-manage-studio.html"><img src="../asset/icons/icon-admin-studio-n.svg" alt="">Studios<span class="count">2</span></a>
+        <a href="./admin-schedule.html" class="active"><img src="../asset/icons/icon-admin-schedule.svg" alt="">Schedules<span class="count">38</span></a>
+        <a href="#"><img src="../asset/icons/icon-admin-promo-n.svg" alt="">Promos<span class="count">2</span></a>
+        <a href="#"><img src="../asset/icons/icon-admin-bookings.svg" alt="">Bookings<span class="count">4</span></a>
+        <a href="./admin-user-list.html"><img src="../asset/icons/icon-admin-users.svg" alt="">Users<span class="count">2</span></a>
+      </nav>
+      <p class="signed-as"><img src="../asset/icons/icon-sign-admin.svg" alt="">Signed in as admin</p>
+    </aside>
+
+    <main class="content">
+      <div class="page-head">
+        <div>
+          <h2>Schedules</h2>
+          <p>Plan showtimes across studios. Overlapping slots in the same studio are blocked automatically.</p>
+        </div>
+        <div class="page-actions">
+          <label class="btn btn-accent" for="showtime-dialog-add">+ Add schedule</label>
+        </div>
+      </div>
+
+      <section class="panel" aria-labelledby="schedule-list-title">
+        <h3 id="schedule-list-title" class="sr-only">All schedules</h3>
+        <div class="panel-head filters">
+          <label>Movie
+            <select>
+              <option>All movies</option>
+              <option>Wildwood</option>
+              <option>Steps</option>
+              <option>Proxies</option>
+            </select>
+          </label>
+          <label>Studio
+            <select>
+              <option>All studios</option>
+              <option>Studio 1 - Popcorn Hall</option>
+              <option>Studio 2 - Velvet Room</option>
+            </select>
+          </label>
+          <label>Period
+            <select>
+              <option>Upcoming only</option>
+              <option>All showtimes</option>
+              <option>Past only</option>
+            </select>
+          </label>
+          <label>Exact date
+            <input type="date">
+          </label>
+          <a href="#" class="reset"><img src="../asset/icons/icon-clear.svg" alt="">Clear</a>
+        </div>
+
+        <div class="table-wrap">
+          <table class="schedules">
+            <thead>
+              <tr>
+                <th scope="col">Movie</th>
+                <th scope="col">When</th>
+                <th scope="col">Occupancy</th>
+                <th scope="col">Actions</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><div class="movie"><img src="../asset/images/wildwood.jpg" alt="Wildwood poster"><div><strong>Wildwood</strong><span>Studio 1 · Popcorn Hall · 1h 45m</span></div></div></td>
+                <td><div class="stack"><strong>Today · 19:00</strong><span>Thu, 17 Dec 2026 · Rp 56.000</span></div></td>
+                <td><div class="occupancy"><span class="bar"><i style="width: 0"></i></span><span>0/90</span></div></td>
+                <td><div class="actions"><a href="#" class="action edit"><svg viewBox="0 0 14 14" aria-hidden="true"><path d="M9.6 2.1a1.3 1.3 0 0 1 1.84 1.84L4.9 10.48 2.5 11.1l.62-2.4z"/><path d="M8.6 3.1l1.84 1.84"/></svg>Edit</a><label class="action delete" for="delete-dialog-open"><img src="../asset/icons/icon-delete.svg" alt="">Delete</label></div></td>
+              </tr>
+              <tr>
+                <td><div class="movie"><img src="../asset/images/steps.jpg" alt="Steps poster"><div><strong>Steps</strong><span>Studio 1 · Popcorn Hall · 1h 47m</span></div></div></td>
+                <td><div class="stack"><strong>Today · 21:00</strong><span>Thu, 17 Dec 2026 · Rp 50.000</span></div></td>
+                <td><div class="occupancy"><span class="bar"><i style="width: 0"></i></span><span>0/90</span></div></td>
+                <td><div class="actions"><a href="#" class="action edit"><svg viewBox="0 0 14 14" aria-hidden="true"><path d="M9.6 2.1a1.3 1.3 0 0 1 1.84 1.84L4.9 10.48 2.5 11.1l.62-2.4z"/><path d="M8.6 3.1l1.84 1.84"/></svg>Edit</a><label class="action delete" for="delete-dialog-open"><img src="../asset/icons/icon-delete.svg" alt="">Delete</label></div></td>
+              </tr>
+              <tr>
+                <td><div class="movie"><img src="../asset/images/recep-ivedik-8.jpg" alt="Recep Ivedik 8 poster"><div><strong>Recep Ivedik 8 - Part 1: On Tab</strong><span>Studio 2 · Velvet Room · 1h 28m</span></div></div></td>
+                <td><div class="stack"><strong>Today · 19:30</strong><span>Thu, 17 Dec 2026 · Rp 50.000</span></div></td>
+                <td><div class="occupancy"><span class="bar"><i style="width: 0"></i></span><span>0/90</span></div></td>
+                <td><div class="actions"><a href="#" class="action edit"><svg viewBox="0 0 14 14" aria-hidden="true"><path d="M9.6 2.1a1.3 1.3 0 0 1 1.84 1.84L4.9 10.48 2.5 11.1l.62-2.4z"/><path d="M8.6 3.1l1.84 1.84"/></svg>Edit</a><label class="action delete" for="delete-dialog-open"><img src="../asset/icons/icon-delete.svg" alt="">Delete</label></div></td>
+              </tr>
+              <tr>
+                <td><div class="movie"><img src="../asset/images/bad-day.jpg" alt="Bad Day poster"><div><strong>Bad Day</strong><span>Studio 1 · Popcorn Hall · 1h 43m</span></div></div></td>
+                <td><div class="stack"><strong>Tomorrow · 11:00</strong><span>Fri, 18 Dec 2026 · Rp 50.000</span></div></td>
+                <td><div class="occupancy"><span class="bar"><i style="width: 0"></i></span><span>0/90</span></div></td>
+                <td><div class="actions"><a href="#" class="action edit"><svg viewBox="0 0 14 14" aria-hidden="true"><path d="M9.6 2.1a1.3 1.3 0 0 1 1.84 1.84L4.9 10.48 2.5 11.1l.62-2.4z"/><path d="M8.6 3.1l1.84 1.84"/></svg>Edit</a><label class="action delete" for="delete-dialog-open"><img src="../asset/icons/icon-delete.svg" alt="">Delete</label></div></td>
+              </tr>
+              <tr>
+                <td><div class="movie"><img src="../asset/images/proxies.jpg" alt="Proxies poster"><div><strong>Proxies</strong><span>Studio 1 · Popcorn Hall · 2h 8m</span></div></div></td>
+                <td><div class="stack"><strong>Tomorrow · 16:00</strong><span>Fri, 18 Dec 2026 · Rp 50.000</span></div></td>
+                <td><div class="occupancy"><span class="bar"><i style="width: 0"></i></span><span>0/90</span></div></td>
+                <td><div class="actions"><a href="#" class="action edit"><svg viewBox="0 0 14 14" aria-hidden="true"><path d="M9.6 2.1a1.3 1.3 0 0 1 1.84 1.84L4.9 10.48 2.5 11.1l.62-2.4z"/><path d="M8.6 3.1l1.84 1.84"/></svg>Edit</a><label class="action delete" for="delete-dialog-open"><img src="../asset/icons/icon-delete.svg" alt="">Delete</label></div></td>
+              </tr>
+              <tr>
+                <td><div class="movie"><img src="../asset/images/clayface.jpg" alt="Clayface poster"><div><strong>Clayface</strong><span>Studio 1 · Popcorn Hall · 2h 10m</span></div></div></td>
+                <td><div class="stack"><strong>Tomorrow · 16:00</strong><span>Fri, 18 Dec 2026 · Rp 50.000</span></div></td>
+                <td><div class="occupancy"><span class="bar"><i style="width: 0"></i></span><span>0/90</span></div></td>
+                <td><div class="actions"><a href="#" class="action edit"><svg viewBox="0 0 14 14" aria-hidden="true"><path d="M9.6 2.1a1.3 1.3 0 0 1 1.84 1.84L4.9 10.48 2.5 11.1l.62-2.4z"/><path d="M8.6 3.1l1.84 1.84"/></svg>Edit</a><label class="action delete" for="delete-dialog-open"><img src="../asset/icons/icon-delete.svg" alt="">Delete</label></div></td>
+              </tr>
+              <tr>
+                <td><div class="movie"><img src="../asset/images/home-alone.jpg" alt="Home Alone poster"><div><strong>Home Alone</strong><span>Studio 1 · Popcorn Hall · 1h 43m</span></div></div></td>
+                <td><div class="stack"><strong>Tomorrow · 23:00</strong><span>Fri, 18 Dec 2026 · Rp 50.000</span></div></td>
+                <td><div class="occupancy"><span class="bar"><i style="width: 0"></i></span><span>0/90</span></div></td>
+                <td><div class="actions"><a href="#" class="action edit"><svg viewBox="0 0 14 14" aria-hidden="true"><path d="M9.6 2.1a1.3 1.3 0 0 1 1.84 1.84L4.9 10.48 2.5 11.1l.62-2.4z"/><path d="M8.6 3.1l1.84 1.84"/></svg>Edit</a><label class="action delete" for="delete-dialog-open"><img src="../asset/icons/icon-delete.svg" alt="">Delete</label></div></td>
+              </tr>
+              <tr>
+                <td><div class="movie"><img src="../asset/images/operation-kabul.jpg" alt="Operation Kabul poster"><div><strong>Operation Kabul</strong><span>Studio 2 · Velvet Room · 1h 27m</span></div></div></td>
+                <td><div class="stack"><strong>Tomorrow · 13:30</strong><span>Fri, 18 Dec 2026 · Rp 50.000</span></div></td>
+                <td><div class="occupancy"><span class="bar"><i style="width: 0"></i></span><span>0/90</span></div></td>
+                <td><div class="actions"><a href="#" class="action edit"><svg viewBox="0 0 14 14" aria-hidden="true"><path d="M9.6 2.1a1.3 1.3 0 0 1 1.84 1.84L4.9 10.48 2.5 11.1l.62-2.4z"/><path d="M8.6 3.1l1.84 1.84"/></svg>Edit</a><label class="action delete" for="delete-dialog-open"><img src="../asset/icons/icon-delete.svg" alt="">Delete</label></div></td>
+              </tr>
+              <tr>
+                <td><div class="movie"><img src="../asset/images/dune-part-two.jpg" alt="Dune: Part Two poster"><div><strong>Dune: Part Two</strong><span>Studio 2 · Velvet Room · 2h 46m</span></div></div></td>
+                <td><div class="stack"><strong>Tomorrow · 16:00</strong><span>Fri, 18 Dec 2026 · Rp 50.000</span></div></td>
+                <td><div class="occupancy"><span class="bar"><i style="width: 0"></i></span><span>0/90</span></div></td>
+                <td><div class="actions"><a href="#" class="action edit"><svg viewBox="0 0 14 14" aria-hidden="true"><path d="M9.6 2.1a1.3 1.3 0 0 1 1.84 1.84L4.9 10.48 2.5 11.1l.62-2.4z"/><path d="M8.6 3.1l1.84 1.84"/></svg>Edit</a><label class="action delete" for="delete-dialog-open"><img src="../asset/icons/icon-delete.svg" alt="">Delete</label></div></td>
+              </tr>
+              <tr>
+                <td><div class="movie"><img src="../asset/images/between-2-families.jpg" alt="Between 2 Families poster"><div><strong>Between 2 Families</strong><span>Studio 1 · Popcorn Hall · 1h 52m</span></div></div></td>
+                <td><div class="stack"><strong>Tomorrow · 15:00</strong><span>Fri, 18 Dec 2026 · Rp 50.000</span></div></td>
+                <td><div class="occupancy"><span class="bar"><i style="width: 0"></i></span><span>0/90</span></div></td>
+                <td><div class="actions"><a href="#" class="action edit"><svg viewBox="0 0 14 14" aria-hidden="true"><path d="M9.6 2.1a1.3 1.3 0 0 1 1.84 1.84L4.9 10.48 2.5 11.1l.62-2.4z"/><path d="M8.6 3.1l1.84 1.84"/></svg>Edit</a><label class="action delete" for="delete-dialog-open"><img src="../asset/icons/icon-delete.svg" alt="">Delete</label></div></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <nav class="pagination" aria-label="Schedule pages">
+          <a href="#"><img src="../asset/icons/icon-arrow-left-b.svg" alt="Previous page"></a>
+          <a href="#" class="current" aria-current="page">1</a>
+          <a href="#">2</a>
+          <a href="#">3</a>
+          <a href="#">4</a>
+          <a href="#"><img src="../asset/icons/icon-arrow-r.svg" alt="Next page"></a>
+        </nav>
+      </section>
+      
+    </main>
+  </div>
+
+  <div class="add-showtime">
+    <input class="showtime-dialog-state" type="radio" name="showtime-dialog" id="showtime-dialog-close" checked>
+    <input class="showtime-dialog-state" type="radio" name="showtime-dialog" id="showtime-dialog-add">
+
+    <div class="showtime-overlay">
+      <label class="showtime-backdrop" for="showtime-dialog-close" aria-label="Close add showtime dialog"></label>
+      <section class="showtime-dialog" role="dialog" aria-modal="true" aria-labelledby="add-showtime-title">
+        <div class="showtime-form">
+          <div class="showtime-dialog-head">
+            <h2 id="add-showtime-title"><svg viewBox="0 0 16 16" aria-hidden="true"><rect x="2" y="3" width="12" height="11" rx="1.5"/><path d="M5.5 1.5v3M10.5 1.5v3M2 6.5h12"/></svg>Add showtime</h2>
+            <label class="showtime-close" for="showtime-dialog-close" aria-label="Close dialog">×</label>
+          </div>
+
+          <form class="showtime-field">
+            <div class="showtime-field-row">
+              <div class="showtime-field">
+                <label for="showtime-movie">Movie</label>
+                <select name="movie" id="showtime-movie">
+                  <option value="" selected>Choose a movie</option>
+                  <option value="Avangers:Doomsday">Avangers:Doomsday</option>
+                </select>
+              </div>
+              <div class="showtime-field">
+                <label for="showtime-studio">Studio</label>
+                <select name="studio" id="showtime-studio">
+                  <option value="" selected>Choose a studio</option>
+                  <option value="Studio 1 - Popcorn Hall">Studio 1 - Popcorn Hall</option>
+                </select>
+              </div>
+            </div>
+            <div class="showtime-field-row">
+              <div class="showtime-field">
+                <label for="showtime-date">Date</label>
+                <input name="date" id="showtime-date" type="date">
+              </div>
+              <div class="showtime-field">
+                <label name="showtime-time" for="showtime-time">Start time</label>
+                <input name="time" id="showtime-time" type="time">
+              </div>
+            </div>
+            <div class="showtime-field">
+              <label for="showtimeprice">Ticket price (Rp)</label>
+              <input name="price" id="showtime-price" type="number" min="0" step="500">
+            </div>
+            <p class="showtime-hint">A showtime blocks its studio for the movie's full duration. Slots may run back-to-back, but may not overlap.</p>
+            <div class="showtime-actions-bar">
+              <button type="button" class="showtime-cancel">Cancel</button>
+              <button type="submit" class="showtime-save"><svg viewBox="0 0 16 16" aria-hidden="true"><rect x="2.5" y="3" width="11" height="10.5" rx="1.2"/><path d="M5.5 3v3.6h5V3M5.5 13.5V9.8h5.3v3.7"/></svg>Add showtime</button>
+            </div>
+          </form>
+        </div>
+      </section>
+    </div>
+  </div>
+
+  <div class="delete-confirm">
+    <input class="showtime-dialog-state" type="radio" name="showtime-dialog" id="delete-dialog-open">
+
+    <div class="showtime-overlay">
+      <label class="showtime-backdrop" for="showtime-dialog-close" aria-label="Close delete showtime dialog"></label>
+      <section class="showtime-dialog is-confirm" role="dialog" aria-modal="true" aria-labelledby="delete-showtime-title">
+        <div class="showtime-form">
+          <div class="showtime-dialog-head">
+            <h2 id="delete-showtime-title"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6 4.5h4M3 4.5h10M5.5 4.5V3a1 1 0 0 1 1-1h3a1 1 0 0 1 1 1v1.5M4 4.5l.6 8.5a1 1 0 0 0 1 .9h4.8a1 1 0 0 0 1-.9l.6-8.5M6.6 7v4M9.4 7v4"/></svg>Delete showtime?</h2>
+            <label class="showtime-close" for="showtime-dialog-close" aria-label="Close dialog">×</label>
+          </div>
+          <p class="showtime-confirm-text">Delete <strong>Avengers: Doomsday</strong> at <strong>19:00</strong> on <strong>Wed, 30 Dec 2026</strong> (Studio 1 - Popcorn Hall)? This cannot be undone. Past cancelled bookings keep their ticket history.</p>
+          <div class="showtime-actions-bar is-centered">
+            <button type="button" class="showtime-cancel">Cancel</button>
+            <button type="button" class="showtime-confirm-delete">Delete showtime</button>
+          </div>
+        </div>
+      </section>
+    </div>
+  </div>
+
+  <footer>
+    <div class="footer">
+      <div class="content-footer">
+        <div class="logo-cinepop-footer">
+          <img src="../asset/icons/logo-footer.svg" alt="CinePop logo">
+          <h1>Cine<span>Pop</span></h1>
+        </div>
+        <p>Pick tonight's movie, choose your seat, and walk in with a ticket already in your pocket.</p>
+      </div>
+      <nav class="menu">
+        <a href="#">EXPLORE</a>
+        <a href="../public/home-page.html">Now Showing</a>
+        <a href="../public/browse-movie.html">Browse all movies</a>
+        <a href="./admin-dashboard.html">Admin dashboard</a>
+        <a href="../user/user-owened-ticket.html">Bookings</a>
+        <a href="../user/user-profile.html">Profile</a>
+      </nav>
+      <nav class="menu">
+        <a href="#">BOX OFFICE</a>
+        <a href="./admin-dashboard.html">Admin panel</a>
+        <a href="./admin-schedule.html">Schedules</a>
+      </nav>
+    </div>
+    <p class="copyright">© 2026 CinePop.</p>
+  </footer>
+  <script src="../asset/script/admin-pages/header-admin.js"></script>
+  <script src="../asset/script/admin-pages/footer-admin.js"></script>
+  <script src="../asset/script/admin-pages/add-schedule.js"></script>
+</body>
+</html>
