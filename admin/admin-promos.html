@@ -1,0 +1,739 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400..800&family=Space+Grotesk:wght@300..700&display=swap" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <script src="https://cdn.jsdelivr.net/npm/jquery@4.1.0/dist/jquery.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/moment@2.31.0/moment.min.js"></script>
+  <style type="text/tailwindcss">
+    @theme {
+      --color-ink: #2C3639;
+      --color-ink-soft: #3F4E4F;
+      --color-night: #20282A;
+      --color-cream: #DCD7C9;
+      --color-cream-row: #D9D3C7;
+      --color-cream-hover: #D2CCBF;
+      --color-stone: #C9C2B3;
+      --color-muted: #C1C4BC;
+      --color-grey: #6F7570;
+      --color-accent: #A27B5C;
+      --color-danger: #A64E3D;
+      --color-danger-text: #FFF7E8;
+      --color-live: #D2DBD2;
+      --color-live-text: #3D5646;
+      --font-display: "Baloo 2", sans-serif;
+      --font-body: "Space Grotesk", sans-serif;
+    }
+
+    body {
+      @apply m-0 bg-ink font-body text-cream;
+    }
+
+    /* ---------- Header ---------- */
+    .admin-header {
+      @apply box-border flex h-[100px] items-center gap-2 border-b border-[#DCD7C929] bg-[#2C3639F7] px-12 text-muted;
+    }
+    .admin-header .logo-cinepop {
+      @apply ml-0 flex items-center gap-[19px] font-display font-bold text-cream;
+    }
+    .admin-header .logo-cinepop img {
+      @apply size-10;
+    }
+    .admin-header .logo-cinepop h1 {
+      @apply m-0 text-2xl leading-none;
+    }
+    .admin-header nav.header {
+      @apply ml-auto flex items-center justify-end gap-[18px];
+    }
+    .admin-header nav.header a {
+      @apply flex h-auto min-w-0 items-center gap-[10px] rounded-full px-0 text-[15px] font-bold text-muted no-underline;
+    }
+    .admin-header nav.header a img {
+      @apply size-[15px];
+    }
+    .admin-header nav.header a.pill {
+      @apply box-border h-11 min-w-[141px] border border-accent bg-[#DCD7C90F] px-3.5 text-cream;
+    }
+    .admin-header nav.header a.pill img {
+      @apply brightness-0 invert opacity-75;
+    }
+
+    .admin-header .account-menu {
+      @apply relative ml-0;
+    }
+    .admin-header .account-button {
+      @apply box-border flex h-11 w-[168px] list-none items-center gap-3 rounded-[32px] border border-accent bg-[#A27B5C42] py-0 pr-3.5 pl-2 text-cream;
+    }
+    .admin-header .account-button::-webkit-details-marker {
+      @apply hidden;
+    }
+    .admin-header .avatar {
+      @apply grid size-[34px] shrink-0 place-items-center rounded-full bg-accent text-center text-[13.1px] leading-none font-bold text-night;
+    }
+    .admin-header .account-text {
+      @apply flex flex-col text-left font-semibold;
+    }
+    .admin-header .account-text strong {
+      @apply text-[14px];
+    }
+    .admin-header .account-text small {
+      @apply mt-[3px] text-[9px] tracking-[1.5px] text-muted;
+    }
+    .admin-header .account-icon {
+      @apply ml-auto w-4;
+    }
+    .admin-header .account-menu[open] .account-icon {
+      transform: rotate(180deg);
+    }
+    .admin-header .account-dropdown {
+      @apply absolute top-[72px] right-0 z-10 box-border flex w-[322px] flex-col gap-1 rounded-2xl border border-[#A27B5C42] bg-night p-4;
+    }
+    .admin-header .account-dropdown a {
+      @apply flex h-11 items-center gap-3.5 rounded-lg px-3 text-lg text-cream no-underline;
+    }
+    .admin-header .account-dropdown a img {
+      @apply size-5;
+    }
+
+    /* ---------- Layout ---------- */
+    .dashboard {
+      @apply flex items-start gap-[27px] px-12 pt-[30px] pb-[76px];
+    }
+    .content {
+      @apply flex min-w-0 flex-1 flex-col gap-[27px];
+    }
+
+    .sidebar {
+      @apply sticky top-[30px] box-border flex-[0_0_255px] rounded-2xl bg-ink-soft pt-5 pr-4 pb-0 pl-[19px];
+    }
+    .sidebar-brand {
+      @apply pl-4;
+    }
+    .sidebar-brand span {
+      @apply block text-[11px] leading-[14px] font-medium tracking-[1.6px] text-muted uppercase;
+    }
+    .sidebar-brand strong {
+      @apply mt-3.5 block pb-5 font-display text-xl leading-7 font-bold text-cream;
+    }
+    .side-nav {
+      @apply flex flex-col gap-0.5;
+    }
+    .side-nav a {
+      @apply flex h-[47px] items-center gap-2.5 rounded-xl pr-[17px] pl-4 text-sm text-muted no-underline transition-colors duration-150;
+    }
+    .side-nav a img {
+      @apply size-[15px];
+    }
+    .side-nav a:hover {
+      @apply bg-[#DCD7C91A] text-cream;
+    }
+    .side-nav .count {
+      @apply ml-auto rounded-full bg-[#DCD7C91F] px-[7px] text-[11px] leading-[17px] text-muted;
+    }
+    .side-nav a.active,
+    .side-nav a.active:hover {
+      @apply bg-accent font-semibold text-night;
+    }
+    .side-nav a.active .count {
+      @apply bg-[#20282A33] text-night;
+    }
+    .signed-as {
+      @apply m-0 mt-3 flex items-center gap-2 border-t border-[#DCD7C929] pt-3.5 pr-0 pb-8 pl-4 text-xs text-muted;
+    }
+    .signed-as img {
+      @apply size-3;
+    }
+
+    /* ---------- Page head ---------- */
+    .page-head {
+      @apply flex items-end justify-between gap-4;
+    }
+    .page-head h2 {
+      @apply m-0 font-display text-4xl leading-[1.2] font-bold text-cream;
+    }
+    .page-head p {
+      @apply m-0 mt-1 text-[15px] leading-5 text-muted;
+    }
+    .page-actions {
+      @apply -mb-2.5 flex gap-3.5;
+    }
+    .btn {
+      @apply inline-flex h-[38px] items-center gap-2 rounded-full px-[18px] text-sm font-semibold no-underline transition-[filter] duration-150;
+    }
+    .btn:hover {
+      filter: brightness(1.08);
+    }
+    .btn-accent {
+      @apply bg-accent text-night;
+    }
+
+    /* ---------- Panel ---------- */
+    .panel {
+      @apply rounded-2xl bg-cream px-[22px] pt-3.5 pb-7 text-ink;
+    }
+    .panel-head {
+      @apply mb-[22px] flex items-start justify-between gap-3;
+    }
+    .panel-head h3 {
+      @apply m-0 font-display text-[25px] leading-[30px] font-bold;
+    }
+    .panel-head p {
+      @apply m-0 mt-1 text-sm leading-5 text-grey;
+    }
+
+    /* ---------- Table ---------- */
+    .table-wrap {
+      @apply overflow-x-auto;
+    }
+    .promos {
+      @apply w-full table-fixed border-separate border-spacing-x-0 border-spacing-y-0.5 text-sm;
+    }
+    .promos th {
+      @apply h-9 bg-stone px-3.5 text-left text-[11px] font-medium tracking-[1.2px] text-grey uppercase;
+    }
+    .promos th:first-child {
+      @apply rounded-l-[10px];
+    }
+    .promos th:last-child {
+      @apply rounded-r-[10px];
+    }
+    .promos td {
+      @apply bg-cream-row px-3.5 py-3.5 align-middle;
+    }
+    .promos th:nth-child(1),
+    .promos td:nth-child(1) {
+      @apply w-[26%];
+    }
+    .promos th:nth-child(2),
+    .promos td:nth-child(2) {
+      @apply w-[18%];
+    }
+    .promos th:nth-child(3),
+    .promos td:nth-child(3) {
+      @apply w-[18%];
+    }
+    .promos th:nth-child(4),
+    .promos td:nth-child(4) {
+      @apply w-[12%];
+    }
+    .promos tbody tr:hover td {
+      @apply bg-cream-hover;
+    }
+    .promos td:first-child {
+      @apply rounded-l-[10px];
+    }
+    .promos td:last-child {
+      @apply rounded-r-[10px];
+    }
+
+    .code-row {
+      @apply flex flex-wrap items-center gap-2;
+    }
+    .code-row strong {
+      @apply text-sm leading-5 font-semibold;
+    }
+    .status {
+      @apply inline-flex h-[26px] items-center gap-1.5 rounded-full py-0 pr-3 pl-2 text-xs leading-none font-medium;
+    }
+    .status img,
+    .status svg {
+      @apply size-3.5;
+    }
+    .status svg {
+      fill: none;
+      stroke-width: 1.4;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+    .status.active svg {
+      stroke: #3D5646;
+    }
+    .status.paused {
+      @apply bg-stone text-grey;
+    }
+    .status.active {
+      @apply bg-live text-live-text;
+    }
+    .cell-note {
+      @apply m-0 text-xs leading-4 text-grey;
+    }
+    .stack {
+      @apply flex flex-col;
+    }
+    .stack strong {
+      @apply text-sm leading-5 font-semibold;
+    }
+    .stack span {
+      @apply mt-0.5 text-xs leading-4 text-grey;
+    }
+    .actions {
+      @apply flex flex-wrap gap-2;
+    }
+    .action {
+      @apply inline-flex min-h-8 items-center gap-1.5 rounded-full px-3 text-xs leading-4 no-underline transition-[filter] duration-150;
+    }
+    .action img,
+    .action svg {
+      @apply size-3.5;
+    }
+    .action svg {
+      fill: none;
+      stroke: #2C3639;
+      stroke-width: 1.2;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+    .action:hover {
+      filter: brightness(0.94);
+    }
+    .action.neutral {
+      @apply bg-stone text-ink;
+    }
+    .action.delete {
+      @apply bg-danger text-danger-text;
+    }
+    .action.delete svg {
+      stroke: #FFF7E8;
+    }
+
+    /* ---------- Footer ---------- */
+    footer {
+      @apply border-t border-[#DCD7C929] bg-night;
+    }
+    footer .footer {
+      @apply mx-12 grid grid-cols-[2.3fr_1fr_1fr] justify-items-start gap-[30px] border-b border-[#DCD7C929] pt-12 pb-[22px];
+    }
+    footer .content-footer {
+      @apply flex flex-col;
+    }
+    footer .logo-cinepop-footer {
+      @apply flex items-center gap-2.5 font-display font-bold text-cream;
+    }
+    footer .logo-cinepop-footer img {
+      @apply size-[38px];
+    }
+    footer .logo-cinepop-footer h1 {
+      @apply m-0 text-2xl leading-[38px];
+    }
+    footer .logo-cinepop-footer h1 span {
+      @apply text-[#D9C8B5];
+    }
+    footer .content-footer p {
+      @apply m-0 mt-[18px] w-[min(344.79px,100%)] text-[14.1px] leading-6 text-muted;
+    }
+    footer .menu {
+      @apply flex flex-col gap-[11px];
+    }
+    footer .menu a {
+      @apply text-[15px] leading-6 font-normal text-muted no-underline;
+    }
+    footer .menu a:first-child {
+      @apply text-xs tracking-[1.2px] text-[#9DA5A0];
+    }
+    footer .copyright {
+      @apply m-0 mx-12 pt-4 pb-[30px] text-[12.5px] text-[#9DA5A0];
+    }
+
+    /* ---------- Responsive ---------- */
+    @media (max-width: 820px) {
+      .dashboard {
+        @apply flex-col px-5 pt-6 pb-12;
+      }
+      .sidebar {
+        @apply static w-full flex-none;
+      }
+      .admin-header {
+        @apply px-5;
+      }
+      .admin-header nav.header a:not(.pill) {
+        @apply hidden;
+      }
+      .page-head {
+        @apply flex-col items-start;
+      }
+      .page-actions {
+        @apply mb-0;
+      }
+      .promos {
+        @apply min-w-[760px];
+      }
+      footer .footer {
+        @apply mx-5 grid-cols-1;
+      }
+      footer .copyright {
+        @apply mx-5;
+      }
+    }
+
+    @media (max-width: 520px) {
+      .admin-header .logo-cinepop h1,
+      .admin-header .account-text {
+        @apply hidden;
+      }
+    }
+
+    .promo-modal-toggle {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0 0 0 0);
+      clip-path: inset(50%);
+      white-space: nowrap;
+    }
+    .promo-modal-toggle:focus-visible ~ .dashboard .add-promo {
+      outline: 2px solid #DCD7C9;
+      outline-offset: 3px;
+    }
+    .promo-overlay {
+      position: fixed;
+      inset: 0;
+      z-index: 20;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      box-sizing: border-box;
+      padding: 20px;
+    }
+    .promo-modal-toggle:checked ~ .promo-overlay {
+      display: flex;
+    }
+    .promo-backdrop {
+      position: absolute;
+      inset: 0;
+      background: #182124D9;
+      cursor: pointer;
+    }
+    .promo-dialog {
+      position: relative;
+      z-index: 1;
+      width: min(560px, calc(100vw - 40px));
+      max-height: calc(100vh - 40px);
+      box-sizing: border-box;
+      overflow-y: auto;
+      border-radius: 16px;
+      background: #DCD7C9;
+      color: #2C3639;
+      box-shadow: 0 16px 40px #00000040;
+      font: 14px "Space Grotesk", sans-serif;
+    }
+    .promo-form {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      padding: 20px;
+    }
+    .promo-dialog-head,
+    .promo-dialog-actions {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .promo-dialog-head {
+      margin: -20px -20px 0;
+      padding: 16px 20px;
+      border-bottom: 1px solid #C9C2B3;
+    }
+    .promo-dialog-head h2 {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin: 0;
+      font: 600 20px/28px "Baloo 2", sans-serif;
+    }
+    .promo-percent-icon {
+      font: 700 20px/1 "Space Grotesk", sans-serif;
+    }
+    .promo-close {
+      display: grid;
+      width: 28px;
+      height: 28px;
+      place-items: center;
+      border-radius: 50%;
+      background: #C9C2B3;
+      color: #555A55;
+      font-size: 18px;
+      cursor: pointer;
+    }
+    .promo-field-row {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+    }
+    .promo-field {
+      display: flex;
+      min-width: 0;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .promo-field label {
+      color: #4F5B5B;
+      font-size: 12px;
+      font-weight: 500;
+      line-height: 16px;
+    }
+    .promo-field label span {
+      color: #6F7570;
+      font-weight: 400;
+    }
+    .promo-field input,
+    .promo-field select {
+      width: 100%;
+      height: 42px;
+      box-sizing: border-box;
+      padding: 0 12px;
+      border: 1px solid #CBC5B7;
+      border-radius: 8px;
+      outline: 0;
+      background: #EEE9DD;
+      color: #2C3639;
+      font: 14px "Space Grotesk", sans-serif;
+    }
+    .promo-field input:focus,
+    .promo-field select:focus {
+      border-color: #A27B5C;
+      box-shadow: 0 0 0 1px #A27B5C40;
+    }
+    .promo-field-hint {
+      margin: 0;
+      color: #6F7570;
+      font-size: 11px;
+      line-height: 14px;
+    }
+    .promo-dialog-actions {
+      justify-content: flex-end;
+      gap: 10px;
+      margin: 0 -20px -20px;
+      padding: 14px 20px;
+      border-top: 1px solid #C9C2B3;
+    }
+    .promo-dialog-actions label {
+      display: inline-flex;
+      min-height: 38px;
+      align-items: center;
+      justify-content: center;
+      box-sizing: border-box;
+      padding: 0 16px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .promo-cancel {
+      background: #C9C2B3;
+      color: #2C3639;
+    }
+    .promo-create {
+      background: #A27B5C;
+      color: #20282A;
+    }
+    @media (max-width: 520px) {
+      .promo-overlay {
+        padding: 12px;
+      }
+      .promo-dialog {
+        width: calc(100vw - 24px);
+        max-height: calc(100vh - 24px);
+      }
+      .promo-form {
+        gap: 12px;
+        padding: 16px;
+      }
+      .promo-dialog-head {
+        margin: -16px -16px 0;
+        padding: 12px 16px;
+      }
+      .promo-dialog-actions {
+        margin: 0 -16px -16px;
+        padding: 12px 16px;
+      }
+      .promo-field-row {
+        gap: 10px;
+      }
+    }
+  </style>
+  <title>Admin Promos</title>
+</head>
+<body>
+
+  <input class="promo-modal-toggle" type="checkbox" id="promo-modal-toggle" aria-label="Show add promo dialog">
+  <div class="dashboard">
+    <aside class="sidebar">
+      <div class="sidebar-brand">
+        <span>Box office</span>
+        <strong>CinePop</strong>
+      </div>
+      <nav class="side-nav">
+        <a href="./admin-dashboard.html"><img src="../asset/icons/icon-admin-dashboard-n.svg" alt="">Dashboard</a>
+        <a href="./admin-movie.html"><img src="../asset/icons/icon-admin-movies.svg" alt="">Movies<span class="count">51</span></a>
+        <a href="./admin-categories.html"><img src="../asset/icons/icon-admin-categories.svg" alt="">Categories<span class="count">10</span></a>
+        <a href="./admin-manage-studio.html"><img src="../asset/icons/icon-admin-studio-n.svg" alt="">Studios<span class="count">2</span></a>
+        <a href="./admin-schedule.html"><img src="../asset/icons/icon-admin-schedule.svg" alt="">Schedules<span class="count">42</span></a>
+        <a href="./admin-promos.html" class="active"><img src="../asset/icons/icon-admin-promo-n.svg" alt="">Promos<span class="count">3</span></a>
+        <a href="#"><img src="../asset/icons/icon-admin-bookings.svg" alt="">Bookings<span class="count">4</span></a>
+        <a href="./admin-user-list.html"><img src="../asset/icons/icon-admin-users.svg" alt="">Users<span class="count">2</span></a>
+      </nav>
+      <p class="signed-as"><img src="../asset/icons/icon-sign-admin.svg" alt="">Signed in as admin</p>
+    </aside>
+
+    <main class="content">
+      <div class="page-head">
+        <div>
+          <h2>Promos</h2>
+          <p>Create discount codes, cap their value, and control when they can be redeemed.</p>
+        </div>
+        <div class="page-actions">
+          <label for="promo-modal-toggle" class="btn btn-accent add-promo">+ Add promo</label>
+        </div>
+      </div>
+
+      <section class="panel" aria-labelledby="promo-list-title">
+        <div class="panel-head">
+          <div>
+            <h3 id="promo-list-title">All promos</h3>
+            <p>3 codes configured</p>
+          </div>
+        </div>
+
+        <div class="table-wrap">
+          <table class="promos">
+            <thead>
+              <tr>
+                <th scope="col">Promo</th>
+                <th scope="col">Discount</th>
+                <th scope="col">Validity</th>
+                <th scope="col">Usage</th>
+                <th scope="col">Actions</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>
+                  <div class="code-row"><strong>FLASH20</strong><span class="status paused"><img src="../asset/icons/icon-important.svg" alt="">Paused</span></div>
+                  <p class="cell-note">20% off any order, no minimum.<br>Currently paused</p>
+                </td>
+                <td><div class="stack"><strong>20% off</strong><span>Max Rp 25.000</span></div></td>
+                <td><div class="stack"><strong>Until Thu, 7 Jan 2027</strong><span>Already started</span></div></td>
+                <td><div class="stack"><strong>0 used</strong><span>No usage limit</span></div></td>
+                <td>
+                  <div class="actions">
+                    <a href="#" class="action neutral"><img src="../asset/icons/icon-edit.svg" alt="">Edit</a>
+                    <a href="#" class="action neutral"><img src="../asset/icons/icon-active.svg" alt="active-icon">Activate</a>
+                    <a href="#" class="action delete"><img src="../asset/icons/icon-delete-w.svg" alt="delete-icon">Delete</a>
+                  </div>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <div class="code-row"><strong>HEMAT15</strong><span class="status active"><img src="../asset/icons/icon-checklist-new.svg" alt="checked-icon">Active</span></div>
+                  <p class="cell-note">Rp 15.000 off orders over Rp 80.000</p>
+                </td>
+                <td><div class="stack"><strong>Rp 15.000 off</strong><span>Min. Rp 80.000</span></div></td>
+                <td><div class="stack"><strong>Until Thu, 31 Dec 2026</strong><span>Starts Thu, 17 Dec 2026</span></div></td>
+                <td><div class="stack"><strong>0 used</strong><span>Limit 50</span></div></td>
+                <td>
+                  <div class="actions">
+                    <a href="#" class="action neutral"><img src="../asset/icons/icon-edit.svg" alt="edit-icon">Edit</a>
+                    <a href="#" class="action neutral"><img src="../asset/icons/icon-active.svg" alt="pause-icon">Pause</a>
+                    <a href="#" class="action delete"><img src="../asset/icons/icon-delete-w.svg" alt="delete-icon">Delete</a>
+                  </div>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <div class="code-row"><strong>POPCORN10</strong><span class="status active"><img src="../asset/icons/icon-checklist-new.svg" alt="checked-icon">Active</span></div>
+                  <p class="cell-note">10% off any booking, up to Rp 20.000</p>
+                </td>
+                <td><div class="stack"><strong>10% off</strong><span>Max Rp 20.000 · Min. Rp 50.000</span></div></td>
+                <td><div class="stack"><strong>Until Sat, 16 Jan 2027</strong><span>Starts Thu, 17 Dec 2026</span></div></td>
+                <td><div class="stack"><strong>2 used</strong><span>Limit 100</span></div></td>
+                <td>
+                  <div class="actions">
+                    <a href="#" class="action neutral"><img src="../asset/icons/icon-edit.svg" alt="edit-icon">Edit</a>
+                    <a href="#" class="action neutral"><img src="../asset/icons/icon-pause.svg" alt="pause-icon">Pause</a>
+                    <a href="#" class="action delete"><img src="../asset/icons/icon-delete-w.svg" alt="delete-icon">Delete</a>
+                  </div>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <div class="promo-overlay">
+    <label class="promo-backdrop" for="promo-modal-toggle" aria-label="Close add promo dialog"></label>
+    <section class="promo-dialog" role="dialog" aria-modal="true" aria-labelledby="add-promo-title">
+      <form class="promo-form">
+        <div class="promo-dialog-head">
+          <h2 id="add-promo-title"><span class="promo-percent-icon" aria-hidden="true">%</span>Add promo</h2>
+          <label class="promo-close" for="promo-modal-toggle" aria-label="Close dialog">×</label>
+        </div>
+        <div class="promo-field-row">
+          <div class="promo-field">
+            <label for="promo-code">Promo code</label>
+            <input id="promo-code" name="code" type="text" minlength="3" maxlength="28" placeholder="E.G. POPCORN10">
+            <p class="promo-field-hint">3-28 characters: letters, numbers, dashes, underscores.</p>
+          </div>
+          <div class="promo-field">
+            <label for="promo-type">Discount type</label>
+            <select id="promo-type" name="discount-type">
+              <option value="percentage">Percentage (%)</option>
+              <option value="fixed">Fixed amount (Rp)</option>
+            </select>
+          </div>
+        </div>
+        <div class="promo-field">
+          <label for="promo-description">Description <span>optional, shown on promo chips</span></label>
+          <input id="promo-description" name="description" type="text" maxlength="80" placeholder="Leave blank to auto-generate">
+        </div>
+        <div class="promo-field-row">
+          <div class="promo-field">
+            <label for="promo-discount">Discount (%)</label>
+            <input id="promo-discount" name="discount" type="number" min="1" value="10">
+          </div>
+          <div class="promo-field">
+            <label for="promo-max">Max discount cap (Rp) <span>optional</span></label>
+            <input id="promo-max" name="max-discount" type="number" min="0" value="20000">
+          </div>
+        </div>
+        <div class="promo-field-row">
+          <div class="promo-field">
+            <label for="promo-minimum">Minimum spend (Rp)</label>
+            <input id="promo-minimum" name="minimum-spend" type="number" min="0" value="50000">
+            <p class="promo-field-hint">0 = no minimum.</p>
+          </div>
+          <div class="promo-field">
+            <label for="promo-limit">Usage limit <span>optional</span></label>
+            <input id="promo-limit" name="usage-limit" type="number" min="1" placeholder="Unlimited">
+          </div>
+        </div>
+        <div class="promo-field-row">
+          <div class="promo-field">
+            <label for="promo-valid-from">Valid from <span>optional</span></label>
+            <input id="promo-valid-from" name="valid-from" type="date">
+          </div>
+          <div class="promo-field">
+            <label for="promo-valid-until">Valid until <span>optional</span></label>
+            <input id="promo-valid-until" name="valid-until" type="date">
+          </div>
+        </div>
+        <div class="promo-dialog-actions">
+          <button type="button"><label class="promo-cancel" for="promo-modal-toggle">Cancel</label></button>
+          <button type="submit"><label class="promo-create" for="promo-modal-toggle">Create promo</label></button>
+        </div>
+      </form>
+    </section>
+  </div>
+
+  <script src="../asset/script/admin-pages/header-admin.js"></script>
+  <script src="../asset/script/admin-pages/footer-admin.js"></script>
+  <script src="../asset/script/admin-pages/add-promos.js"></script>
+</body>
+</html>
